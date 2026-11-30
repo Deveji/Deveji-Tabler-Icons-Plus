@@ -1,5 +1,5 @@
 /*!
- * Tabler Icons 3.53.0 by tabler - https://tabler.io
+ * Tabler Icons 3.54.0 by tabler - https://tabler.io
  * License - https://github.com/tabler/tabler-icons/blob/main/LICENSE
  */
 @font-face {
@@ -55,8 +55,8 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.vehicles.woff2?hdb025c87") format("woff2");
-  unicode-range: U+EA36, U+EB6F, U+EB99-EB9A, U+EBE4, U+EBE8-EBE9, U+EBF0, U+EBF5, U+EC0D, U+EC6C, U+EC7B-EC7D, U+EC83-EC84, U+ECAA-ECAB, U+ECBC, U+ECC1-ECC2, U+ED79, U+ED7C, U+ED86, U+ED8D-ED8E, U+ED93-ED97, U+EDFE, U+EE07, U+EE1D, U+EE26, U+EE7E, U+EEB6, U+EF00, U+EF03, U+EF25, U+EF27, U+EF7E, U+EF98, U+EF9C, U+EFA4, U+F0A2, U+F0B8, U+F0C7, U+F109, U+F120, U+F137, U+F170, U+F17A, U+F1DB, U+F1ED, U+F23E, U+F270, U+F2D4, U+F3CE, U+F3F1, U+F423, U+F425, U+F42A-F42B, U+F431, U+F43E-F43F, U+F4A6, U+F4CC, U+F4FD, U+F5F7, U+FA25, U+FC89, U+FC8B, U+FDB3-FDB8, U+10074, U+10221, U+10229, U+1022F-10230, U+10244, U+1024F-10250, U+103FD, U+10402, U+10404-10405, U+10409;
+  src: url("./fonts/tabler-icons.vehicles.woff2?hc40f4217") format("woff2");
+  unicode-range: U+EA36, U+EB6F, U+EB99-EB9A, U+EBE4, U+EBE8-EBE9, U+EBF0, U+EBF5, U+EC0D, U+EC6C, U+EC7B-EC7D, U+EC83-EC84, U+ECAA-ECAB, U+ECBC, U+ECC1-ECC2, U+ED79, U+ED7C, U+ED86, U+ED8D-ED8E, U+ED93-ED97, U+EDFE, U+EE07, U+EE1D, U+EE26, U+EE7E, U+EEB6, U+EF00, U+EF03, U+EF25, U+EF27, U+EF7E, U+EF98, U+EF9C, U+EFA4, U+F0A2, U+F0B8, U+F0C7, U+F109, U+F120, U+F137, U+F170, U+F17A, U+F1DB, U+F1ED, U+F23E, U+F270, U+F2D4, U+F3CE, U+F3F1, U+F423, U+F425, U+F42A-F42B, U+F431, U+F43E-F43F, U+F4A6, U+F4CC, U+F4FD, U+F5F7, U+FA25, U+FC89, U+FC8B, U+FDB3-FDB8, U+10074, U+10221, U+10229, U+1022F-10230, U+10244, U+1024F-10250, U+103FD, U+10402, U+10404-10405, U+10409, U+1040B, U+10412, U+10415;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -69,8 +69,8 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.document.woff2?h8b885127") format("woff2");
-  unicode-range: U+EA6E-EA6F, U+EA9E-EAA1, U+EAA3, U+EAAA-EAAC, U+EAAE, U+EB6D, U+EB70, U+EB96, U+EBB0, U+EBC0, U+EBD0, U+EC81, U+ECDC, U+ECED, U+ECF1-ECF2, U+ED08, U+ED14, U+ED2A-ED2B, U+ED4D-ED4E, U+ED53, U+ED5D, U+ED7B, U+EDBD, U+EDE6-EDEA, U+EDEC-EDEE, U+EDFA-EDFC, U+EEC3, U+EECC, U+EECE, U+EF54-EF55, U+EF84, U+EFA8, U+EFB2, U+EFE0-EFE1, U+F029, U+F032-F043, U+F070-F071, U+F073, U+F0AD, U+F0BC-F0BE, U+F0CB-F0CC, U+F0CE, U+F133, U+F153, U+F167, U+F169-F16A, U+F183, U+F18F, U+F1B2, U+F299, U+F2A1, U+F2D7-F2DA, U+F34D-F34F, U+F3BF, U+F3D1, U+F415, U+F501-F503, U+F53D-F540, U+F563, U+F5AA-F5AB, U+F90C-F91C, U+FA27, U+FA5A, U+FA5E-FA61, U+FB07-FB0F, U+FB11-FB1A, U+FB1C-FB1D, U+FC8A, U+FD22-FD24, U+FD43, U+FD67, U+FD9A, U+FEAB-FEAC, U+FEF2-FEF3, U+FFA0-FFA1, U+FFB8-FFB9, U+10098, U+100F2, U+1029B-1029C, U+102B0-102B1, U+102BA-102BB, U+102D6, U+102D8, U+1036E-10383, U+103E1-103F0;
+  src: url("./fonts/tabler-icons.document.woff2?h390f7d0d") format("woff2");
+  unicode-range: U+EA6E-EA6F, U+EA9E-EAA1, U+EAA3, U+EAAA-EAAC, U+EAAE, U+EB6D, U+EB70, U+EB96, U+EBB0, U+EBC0, U+EBD0, U+EC81, U+ECDC, U+ECED, U+ECF1-ECF2, U+ED08, U+ED14, U+ED2A-ED2B, U+ED4D-ED4E, U+ED53, U+ED5D, U+ED7B, U+EDBD, U+EDE6-EDEA, U+EDEC-EDEE, U+EDFA-EDFC, U+EEC3, U+EECC, U+EECE, U+EF54-EF55, U+EF84, U+EFA8, U+EFB2, U+EFE0-EFE1, U+F029, U+F032-F043, U+F070-F071, U+F073, U+F0AD, U+F0BC-F0BE, U+F0CB-F0CC, U+F0CE, U+F133, U+F153, U+F167, U+F169-F16A, U+F183, U+F18F, U+F1B2, U+F299, U+F2A1, U+F2D7-F2DA, U+F34D-F34F, U+F3BF, U+F3D1, U+F415, U+F501-F503, U+F53D-F540, U+F563, U+F5AA-F5AB, U+F90C-F91C, U+FA27, U+FA5A, U+FA5E-FA61, U+FB07-FB0F, U+FB11-FB1A, U+FB1C-FB1D, U+FC8A, U+FD22-FD24, U+FD43, U+FD67, U+FD9A, U+FEAB-FEAC, U+FEF2-FEF3, U+FFA0-FFA1, U+FFB8-FFB9, U+10098, U+100F2, U+1029B-1029C, U+102B0-102B1, U+102BA-102BB, U+102D6, U+102D8, U+1036E-10383, U+103E1-103F0, U+10414;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -167,8 +167,8 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.media.woff2?hf291eb35") format("woff2");
-  unicode-range: U+EA56, U+EAEA, U+EAF1, U+EAFA, U+EB4F-EB50, U+EB71, U+EC3A-EC3C, U+ECEE, U+ECF6, U+ED16, U+ED1D, U+ED1F-ED21, U+ED30, U+ED35, U+ED43-ED44, U+ED47-ED49, U+ED4B-ED4C, U+EEC0, U+EF2C-EF2D, U+EFBC, U+EFE4, U+F009, U+F022, U+F0AF, U+F0C6, U+F0C9, U+F15F, U+F164, U+F166, U+F17F, U+F18E, U+F1C3, U+F35D-F367, U+F38B, U+F3B9, U+F3F6, U+F40D, U+F420, U+F576, U+F582-F585, U+F833-F843, U+F990-F998, U+FA32, U+FABA-FAC9, U+FBD5-FBD9, U+FBDB-FBE8, U+FC62-FC63, U+FEA0, U+FEA5, U+FFA6-FFA8, U+FFB0, U+FFBC, U+1019D, U+101A1-101A4, U+10240-10241, U+10262, U+1028F-10290, U+102BC-102BE, U+102C6, U+102DF-102E0, U+102EF-102F0, U+10345-10347;
+  src: url("./fonts/tabler-icons.media.woff2?habcb2ff1") format("woff2");
+  unicode-range: U+EA56, U+EAEA, U+EAF1, U+EAFA, U+EB4F-EB50, U+EB71, U+EC3A-EC3C, U+ECEE, U+ECF6, U+ED16, U+ED1D, U+ED1F-ED21, U+ED30, U+ED35, U+ED43-ED44, U+ED47-ED49, U+ED4B-ED4C, U+EEC0, U+EF2C-EF2D, U+EFBC, U+EFE4, U+F009, U+F022, U+F0AF, U+F0C6, U+F0C9, U+F15F, U+F164, U+F166, U+F17F, U+F18E, U+F1C3, U+F35D-F367, U+F38B, U+F3B9, U+F3F6, U+F40D, U+F420, U+F576, U+F582-F585, U+F833-F843, U+F990-F998, U+FA32, U+FABA-FAC9, U+FBD5-FBD9, U+FBDB-FBE8, U+FC62-FC63, U+FEA0, U+FEA5, U+FFA6-FFA8, U+FFB0, U+FFBC, U+1019D, U+101A1-101A4, U+10240-10241, U+10262, U+1028F-10290, U+102BC-102BE, U+102C6, U+102DF-102E0, U+102EF-102F0, U+10345-10347, U+10413;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -181,22 +181,22 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.health.woff2?h4944397c") format("woff2");
-  unicode-range: U+EA8F, U+EB74, U+EB7A, U+EBA9, U+EBAF, U+EBCE, U+EBD2, U+EC44, U+ECB9-ECBA, U+ECC3-ECC4, U+ED23, U+ED66-ED67, U+EE7D, U+EE84, U+EE89-EE8A, U+EEB1, U+EEB9, U+EEBE, U+EF04, U+EF5A-EF67, U+EF69, U+EF92, U+EF99, U+EFB5, U+F025, U+F05D, U+F0A7, U+F0DB, U+F10C, U+F110, U+F117, U+F119-F11A, U+F126-F127, U+F12F-F130, U+F178, U+F1BC, U+F239, U+F292, U+F29B, U+F3C4, U+F3E9, U+F3ED, U+F405, U+F40E, U+F432, U+F439, U+F4B4-F4B5, U+F50F, U+F545, U+F5D2, U+F5F4, U+FB70, U+FBA3, U+FCB5, U+FD58-FD59, U+FEAD, U+FF3B, U+FF3D, U+101AC, U+101AF, U+10232, U+10265;
+  src: url("./fonts/tabler-icons.health.woff2?h8055f4b0") format("woff2");
+  unicode-range: U+EA8F, U+EB74, U+EB7A, U+EBA9, U+EBAF, U+EBCE, U+EBD2, U+EC44, U+ECB9-ECBA, U+ECC3-ECC4, U+ED23, U+ED66-ED67, U+EE7D, U+EE84, U+EE89-EE8A, U+EEB1, U+EEB9, U+EEBE, U+EF04, U+EF5A-EF67, U+EF69, U+EF92, U+EF99, U+EFB5, U+F025, U+F05D, U+F0A7, U+F0DB, U+F10C, U+F110, U+F117, U+F119-F11A, U+F126-F127, U+F12F-F130, U+F178, U+F1BC, U+F239, U+F292, U+F29B, U+F3C4, U+F3E9, U+F3ED, U+F405, U+F40E, U+F432, U+F439, U+F4B4-F4B5, U+F50F, U+F545, U+F5D2, U+F5F4, U+FB70, U+FBA3, U+FCB5, U+FD58-FD59, U+FEAD, U+FF3B, U+FF3D, U+101AC, U+101AF, U+10232, U+10265, U+1041A;
 }
 @font-face {
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.text.woff2?h548a583c") format("woff2");
-  unicode-range: U+EA07-EA0A, U+EA2B, U+EA2D, U+EB26-EB27, U+EB46, U+EB7B, U+EB83, U+EB8B, U+EB91-EB94, U+EB9E-EBA0, U+EBA2, U+EBB1-EBB3, U+EBC5, U+EBC9, U+EBCF, U+EBDA, U+EBDD, U+EBE5, U+EC0C, U+EC41, U+EC79-EC7A, U+EC94-EC99, U+ECA7, U+ED13, U+EE09, U+EE42-EE43, U+EE6D, U+EE8F, U+EE9B, U+EEA2-EEA6, U+EEBB, U+EEE0, U+EEE2-EEE3, U+EEFC-EEFD, U+EF07-EF08, U+EF11, U+EF18-EF1B, U+EF1E, U+EF3F, U+EF77-EF78, U+EFB8, U+EFC4, U+EFD4-EFD5, U+F019, U+F024, U+F06E, U+F0A3, U+F0A6, U+F0B0-F0B1, U+F0BA, U+F0D0, U+F0D4, U+F0D8, U+F121, U+F13F, U+F144, U+F14E, U+F188, U+F1A5, U+F1AA, U+F1BA, U+F1CB-F1CC, U+F1DF-F1E1, U+F202-F204, U+F25F, U+F2A2, U+F2A4-F2A6, U+F2B1, U+F2DC, U+F312, U+F31F, U+F402, U+F407, U+F421, U+F427, U+F43B, U+F4A4, U+F4E0, U+F4FE-F4FF, U+F530-F53B, U+F54D-F550, U+F567, U+F5F6, U+F61A, U+F6D4-F6D6, U+F79F, U+F9F0-F9F2, U+FACB-FACF, U+FB1E, U+FD16-FD17, U+FD6D, U+FD7F-FD80, U+FDAD-FDB0, U+FEB2, U+FF00, U+FF2B-FF2F, U+101B0-101B1, U+10224, U+10248, U+10269-1026F, U+10271, U+1028E, U+102B2, U+102C1-102C5, U+1035D-1036D, U+103F7-103F8;
+  src: url("./fonts/tabler-icons.text.woff2?heda97c8c") format("woff2");
+  unicode-range: U+EA07-EA0A, U+EA2B, U+EA2D, U+EB26-EB27, U+EB46, U+EB7B, U+EB83, U+EB8B, U+EB91-EB94, U+EB9E-EBA0, U+EBA2, U+EBB1-EBB3, U+EBC5, U+EBC9, U+EBCF, U+EBDA, U+EBDD, U+EBE5, U+EC0C, U+EC41, U+EC79-EC7A, U+EC94-EC99, U+ECA7, U+ED13, U+EE09, U+EE42-EE43, U+EE6D, U+EE8F, U+EE9B, U+EEA2-EEA6, U+EEBB, U+EEE0, U+EEE2-EEE3, U+EEFC-EEFD, U+EF07-EF08, U+EF11, U+EF18-EF1B, U+EF1E, U+EF3F, U+EF77-EF78, U+EFB8, U+EFC4, U+EFD4-EFD5, U+F019, U+F024, U+F06E, U+F0A3, U+F0A6, U+F0B0-F0B1, U+F0BA, U+F0D0, U+F0D4, U+F0D8, U+F121, U+F13F, U+F144, U+F14E, U+F188, U+F1A5, U+F1AA, U+F1BA, U+F1CB-F1CC, U+F1DF-F1E1, U+F202-F204, U+F25F, U+F2A2, U+F2A4-F2A6, U+F2B1, U+F2DC, U+F312, U+F31F, U+F402, U+F407, U+F421, U+F427, U+F43B, U+F4A4, U+F4E0, U+F4FE-F4FF, U+F530-F53B, U+F54D-F550, U+F567, U+F5F6, U+F61A, U+F6D4-F6D6, U+F79F, U+F9F0-F9F2, U+FACB-FACF, U+FB1E, U+FD16-FD17, U+FD6D, U+FD7F-FD80, U+FDAD-FDB0, U+FEB2, U+FF00, U+FF2B-FF2F, U+101B0-101B1, U+10224, U+10248, U+10269-1026F, U+10271, U+1028E, U+102B2, U+102C1-102C5, U+1035D-1036D, U+103F7-103F8, U+1040C-10410, U+10416-10417;
 }
 @font-face {
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.development.woff2?h2aa844cd") format("woff2");
-  unicode-range: U+EA48, U+EB0F, U+EBEF, U+EC36, U+ECA0, U+ED52, U+EFFC-EFFD, U+F01E, U+F07A-F07B, U+F0AB-F0AC, U+F0C3, U+F0F8, U+F1A6, U+F1C0, U+F1CE, U+F24D, U+F26B, U+F3AF, U+F3C0, U+F43D, U+F4A2, U+F553, U+F662-F666, U+FC54, U+FEA7, U+FEE7, U+101E8, U+101EA-101F1, U+101F3-101F9, U+101FF-10200, U+1020B, U+10225, U+10267, U+10280-10282, U+1028C-1028D, U+102A6, U+102C7, U+102CC, U+102DB-102DC;
+  src: url("./fonts/tabler-icons.development.woff2?h1a32f6e8") format("woff2");
+  unicode-range: U+EA48, U+EB0F, U+EBEF, U+EC36, U+ECA0, U+ED52, U+EFFC-EFFD, U+F01E, U+F07A-F07B, U+F0AB-F0AC, U+F0C3, U+F0F8, U+F1A6, U+F1C0, U+F1CE, U+F24D, U+F26B, U+F3AF, U+F3C0, U+F43D, U+F4A2, U+F553, U+F662-F666, U+FC54, U+FEA7, U+FEE7, U+101E8, U+101EA-101F1, U+101F3-101F9, U+101FF-10200, U+1020B, U+10225, U+10267, U+10280-10282, U+1028C-1028D, U+102A6, U+102C7, U+102CC, U+102DB-102DC, U+10419;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -216,8 +216,8 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.charts.woff2?hbe3a3796") format("woff2");
-  unicode-range: U+EA57-EA58, U+EA5A-EA5B, U+EA5D, U+EC75, U+ED77, U+EE27-EE33, U+F097-F098, U+F381, U+F3D2-F3D3, U+F4C2, U+F618-F619, U+FD92-FD93, U+FEF5-FEF6, U+FFA4-FFA5, U+101FB;
+  src: url("./fonts/tabler-icons.charts.woff2?hccab049e") format("woff2");
+  unicode-range: U+EA57-EA58, U+EA5A-EA5B, U+EA5D, U+EC75, U+ED77, U+EE27-EE33, U+F097-F098, U+F381, U+F3D2-F3D3, U+F4C2, U+F618-F619, U+FD92-FD93, U+FEF5-FEF6, U+FFA4-FFA5, U+101FB, U+10418;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -258,8 +258,8 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.weather.woff2?h27f5c610") format("woff2");
-  unicode-range: U+EA72-EA74, U+EB36-EB38, U+EBED-EBEE, U+EC0B, U+EC30-EC31, U+EC34, U+EC76, U+ECD9, U+ECE2, U+ECE6-ECE7, U+ED3E, U+ED63, U+EDBC, U+EE8E, U+EF1C, U+EFAA, U+F162, U+F18A, U+F1A8, U+F1AF, U+F1C7, U+F237-F238, U+F23A, U+F24C, U+F3B2, U+F410, U+F433, U+F4A3, U+F51D, U+F84B-F85D, U+1024B, U+103A8-103AA;
+  src: url("./fonts/tabler-icons.weather.woff2?hff12d26f") format("woff2");
+  unicode-range: U+EA72-EA74, U+EB36-EB38, U+EBED-EBEE, U+EC0B, U+EC30-EC31, U+EC34, U+EC76, U+ECD9, U+ECE2, U+ECE6-ECE7, U+ED3E, U+ED63, U+EDBC, U+EE8E, U+EF1C, U+EFAA, U+F162, U+F18A, U+F1A8, U+F1AF, U+F1C7, U+F237-F238, U+F23A, U+F24C, U+F3B2, U+F410, U+F433, U+F4A3, U+F51D, U+F84B-F85D, U+1024B, U+103A8-103AA, U+10411;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -3050,6 +3050,14 @@
   content: "\f59f";
 }
 
+.ti-brain-ai:before {
+  content: "\1041a";
+}
+
+.ti-brain-circuit:before {
+  content: "\10419";
+}
+
 .ti-brand-4chan:before {
   content: "\f494";
 }
@@ -5838,6 +5846,10 @@
   content: "\fef5";
 }
 
+.ti-chart-gantt:before {
+  content: "\10418";
+}
+
 .ti-chart-grid-dots:before {
   content: "\f4c2";
 }
@@ -7342,8 +7354,16 @@
   content: "\f6d6";
 }
 
+.ti-columns-balanced:before {
+  content: "\10417";
+}
+
 .ti-columns-off:before {
   content: "\f0d4";
+}
+
+.ti-columns-unbalanced:before {
+  content: "\10416";
 }
 
 .ti-comet:before {
@@ -9410,6 +9430,10 @@
   content: "\10272";
 }
 
+.ti-drawbar-trailer:before {
+  content: "\10415";
+}
+
 .ti-drone:before {
   content: "\ed79";
 }
@@ -10912,6 +10936,10 @@
 
 .ti-folder-ai:before {
   content: "\102b1";
+}
+
+.ti-folder-arrow-right:before {
+  content: "\10414";
 }
 
 .ti-folder-bolt:before {
@@ -16678,6 +16706,10 @@
   content: "\f992";
 }
 
+.ti-photo-compare:before {
+  content: "\10413";
+}
+
 .ti-photo-dollar:before {
   content: "\f993";
 }
@@ -18370,6 +18402,10 @@
   content: "\eb1d";
 }
 
+.ti-semi-trailer:before {
+  content: "\10412";
+}
+
 .ti-send:before {
   content: "\eb1e";
 }
@@ -19086,6 +19122,10 @@
   content: "\f1a8";
 }
 
+.ti-snowflake-sun:before {
+  content: "\10411";
+}
+
 .ti-snowman:before {
   content: "\f26d";
 }
@@ -19154,6 +19194,10 @@
   content: "\ef19";
 }
 
+.ti-sort-ascending-off:before {
+  content: "\10410";
+}
+
 .ti-sort-ascending-shapes:before {
   content: "\fd94";
 }
@@ -19178,12 +19222,20 @@
   content: "\ef1b";
 }
 
+.ti-sort-descending-off:before {
+  content: "\1040f";
+}
+
 .ti-sort-descending-shapes:before {
   content: "\fd97";
 }
 
 .ti-sort-descending-small-big:before {
   content: "\fd96";
+}
+
+.ti-sort-off:before {
+  content: "\1040e";
 }
 
 .ti-sort-z-a:before {
@@ -20610,6 +20662,10 @@
   content: "\fd6d";
 }
 
+.ti-text-height:before {
+  content: "\1040d";
+}
+
 .ti-text-increase:before {
   content: "\f203";
 }
@@ -20668,6 +20724,10 @@
 
 .ti-text-spellcheck:before {
   content: "\f2a6";
+}
+
+.ti-text-width:before {
+  content: "\1040c";
 }
 
 .ti-text-wrap:before {
@@ -21536,6 +21596,10 @@
 
 .ti-users-x:before {
   content: "\102fa";
+}
+
+.ti-utility-trailer:before {
+  content: "\1040b";
 }
 
 .ti-uv-index:before {

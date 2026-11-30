@@ -1,5 +1,37 @@
 # Changelog
 
+## 3.54.0
+
+- 6,648 icons (5,589 outline + 1,059 filled)
+- Added 18 new icons
+
+### Tabler Icons release notes
+
+### 18 new icons:
+
+- `outline/brain-ai`
+- `outline/brain-circuit`
+- `outline/chart-gantt`
+- `outline/columns-balanced`
+- `outline/columns-unbalanced`
+- `outline/drawbar-trailer`
+- `outline/folder-arrow-right`
+- `outline/photo-compare`
+- `outline/semi-trailer`
+- `outline/snowflake-sun`
+- `outline/sort-ascending-off`
+- `outline/sort-descending-off`
+- `outline/sort-off`
+- `outline/text-height`
+- `outline/text-width`
+- `outline/utility-trailer`
+- `filled/parking`
+- `filled/photo-compare`
+
+### Fixes and improvements
+
+- **Sprite:** Fixed `icons` icon drawing nothing from `tabler-sprite.svg` and `tabler-sprite-nostroke.svg`. (#1780)
+
 ## 3.53.0
 
 - 6,630 icons (5,573 outline + 1,057 filled)
