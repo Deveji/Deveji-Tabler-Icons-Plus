@@ -1,20 +1,20 @@
 /*!
- * Tabler Icons 3.54.0 by tabler - https://tabler.io
+ * Tabler Icons 3.55.0 by tabler - https://tabler.io
  * License - https://github.com/tabler/tabler-icons/blob/main/LICENSE
  */
 @font-face {
   font-family: "tabler-icons-filled";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons-filled.core.woff2?hc489ab92") format("woff2");
-  unicode-range: U+20, U+EE80, U+F357, U+F669-F66A, U+F671, U+F673, U+F679-F67A, U+F67C, U+F680, U+F684, U+F689, U+F68D, U+F690-F691, U+F695, U+F698-F699, U+F69E-F69F, U+F6A6, U+F6A9, U+F6AB, U+F6AF, U+F6D8-F6D9, U+F6DF, U+F6EC-F6EE, U+F6F0-F6F1, U+F704, U+F71A, U+F71C, U+F725, U+F739-F73A, U+F73D, U+F746-F747, U+F749, U+F761, U+F763, U+F76D, U+F782-F784, U+F787, U+F7DA, U+F7E0, U+F7E6-F7E7, U+F7EA, U+F7F8, U+FA36-FA37, U+FA39, U+FA3C-FA3D, U+FA47-FA4B, U+FA82, U+FA87-FA88, U+FB26-FB27, U+FB2A, U+FB2E, U+FB30, U+FC21-FC22, U+FC27, U+FC3B-FC3C, U+FC3F-FC40, U+FD00, U+FD08, U+FD10-FD11, U+FD14, U+FD19-FD1A, U+FD74, U+FDC9, U+FDD3, U+FE0F, U+FE15, U+FE18, U+FE1C, U+FE1F, U+FE28, U+FE5F-FE60, U+FE80, U+FE84, U+FE8F, U+FECD, U+FECF-FED0, U+FEF9, U+FF02, U+FF06, U+FF62, U+10006, U+10019, U+10021, U+1004A, U+1004C, U+1006B, U+10085, U+10092, U+10094, U+1009B-1009D, U+1009F, U+100B7-100B9, U+100C6, U+100CE, U+100E9-100EA, U+100F3, U+10108, U+10114, U+1011B, U+1011E, U+10125, U+1012A, U+1012E, U+10190, U+10192, U+101B2-101B3, U+101B5-101B6, U+101C0, U+101C2-101C4, U+101C6-101E7, U+102B3;
+  src: url("./fonts/tabler-icons-filled.core.woff2?hcf780a03") format("woff2");
+  unicode-range: U+20, U+EE80, U+F357, U+F669-F66A, U+F671, U+F673, U+F679-F67A, U+F67C, U+F680, U+F684, U+F689, U+F68D, U+F690-F691, U+F695, U+F698-F699, U+F69E-F69F, U+F6A6, U+F6A9, U+F6AB, U+F6AF, U+F6D8-F6D9, U+F6DF, U+F6EC-F6EE, U+F6F0-F6F1, U+F704, U+F71A, U+F71C, U+F725, U+F739-F73A, U+F73D, U+F746-F747, U+F749, U+F761, U+F763, U+F76D, U+F782-F784, U+F787, U+F7DA, U+F7E0, U+F7E6-F7E7, U+F7EA, U+F7F8, U+FA36-FA37, U+FA39, U+FA3C-FA3D, U+FA47-FA4B, U+FA82, U+FA87-FA88, U+FB26-FB27, U+FB2A, U+FB2E, U+FB30, U+FC21-FC22, U+FC27, U+FC3B-FC3C, U+FC3F-FC40, U+FD00, U+FD08, U+FD10-FD11, U+FD14, U+FD19-FD1A, U+FD74, U+FDC9, U+FDD3, U+FE0F, U+FE15, U+FE18, U+FE1C, U+FE1F, U+FE28, U+FE5F-FE60, U+FE80, U+FE84, U+FE8F, U+FECD, U+FECF-FED0, U+FEF9, U+FF02, U+FF06, U+FF62, U+10006, U+10019, U+10021, U+1004A, U+1004C, U+1006B, U+10085, U+10092, U+10094, U+1009B-1009D, U+1009F, U+100B7-100B9, U+100C6, U+100CE, U+100E9-100EA, U+100F3, U+10108, U+10114, U+1011B, U+1011E, U+10125, U+1012A, U+1012E, U+10190, U+10192, U+101B2-101B3, U+101B5-101B6, U+101C0, U+101C2-101C4, U+101C6-101E7, U+102B3, U+10442, U+1045F-10460, U+10467, U+1046B, U+1048F, U+104AB, U+104B0, U+104D4, U+104D9, U+10542, U+10544;
 }
 @font-face {
   font-family: "tabler-icons-filled";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons-filled.rest.woff2?h0cf3e52b") format("woff2");
-  unicode-range: U+F667-F668, U+F66B-F670, U+F672, U+F674-F676, U+F678, U+F67B, U+F67D-F67F, U+F681, U+F683, U+F685-F688, U+F68A-F68C, U+F68E-F68F, U+F692-F694, U+F696-F697, U+F69A-F69D, U+F6A0-F6A5, U+F6A7-F6A8, U+F6AA, U+F6AC-F6AE, U+F6B0-F6B2, U+F6C5-F6D1, U+F6DA-F6DE, U+F6E0-F6EB, U+F6EF, U+F6F2, U+F6F4-F6F5, U+F6F7, U+F6FA, U+F6FC, U+F6FE-F6FF, U+F701, U+F705-F719, U+F71B, U+F71D-F724, U+F726-F738, U+F73B-F73C, U+F73E-F745, U+F748, U+F74A-F760, U+F762, U+F764-F76C, U+F76E-F781, U+F785-F786, U+F788-F78A, U+F7D3-F7D9, U+F7DB-F7DF, U+F7E1-F7E2, U+F7E4-F7E5, U+F7E9, U+F7EB, U+F7F2-F7F7, U+F7F9-F7FA, U+FA34-FA35, U+FA38, U+FA3A-FA3B, U+FA3E-FA46, U+FA83-FA86, U+FA89-FA93, U+FB1F-FB25, U+FB28-FB29, U+FB2B-FB2D, U+FB2F, U+FB31-FB42, U+FB6C, U+FC23-FC26, U+FC28-FC3A, U+FC3D-FC3E, U+FCFF, U+FD01-FD07, U+FD09-FD0C, U+FD0E-FD0F, U+FD12-FD13, U+FD15, U+FD18, U+FDBF-FDC8, U+FDCA-FDD2, U+FDD4-FE0E, U+FE10-FE14, U+FE16-FE17, U+FE19-FE1B, U+FE1D-FE1E, U+FE20-FE27, U+FE29-FE2A, U+FE2C-FE5E, U+FE61-FE7F, U+FE81-FE83, U+FE85-FE8E, U+FE90-FE9F, U+FEB1, U+FEBF-FEC3, U+FEC7-FECC, U+FECE, U+FED1-FED5, U+FF01, U+FF03-FF05, U+FF07-FF0B, U+FF41, U+FF53-FF61, U+FF63-FF65, U+10007-10018, U+1001A-10020, U+10022-10049, U+1004B, U+1004D, U+1006C-10071, U+10075-10084, U+10086-10091, U+10093, U+10095, U+1009A, U+1009E, U+100A0-100A7, U+100BE-100C5, U+100C7-100CD, U+100CF-100DD, U+100E8, U+100EB-100EF, U+100F4-10107, U+10109-10113, U+10115-1011A, U+1011C-1011D, U+1011F-10124, U+10126-10129, U+1012B-1012D, U+1012F-10137, U+10165-10189, U+1018B-1018F, U+10191, U+10193-1019C, U+101B4, U+101B7-101BF, U+101C1, U+101C5, U+1027B, U+1041B-1041C;
+  src: url("./fonts/tabler-icons-filled.rest.woff2?h8267dadf") format("woff2");
+  unicode-range: U+F667-F668, U+F66B-F670, U+F672, U+F674-F676, U+F678, U+F67B, U+F67D-F67F, U+F681, U+F683, U+F685-F688, U+F68A-F68C, U+F68E-F68F, U+F692-F694, U+F696-F697, U+F69A-F69D, U+F6A0-F6A5, U+F6A7-F6A8, U+F6AA, U+F6AC-F6AE, U+F6B0-F6B2, U+F6C5-F6D1, U+F6DA-F6DE, U+F6E0-F6EB, U+F6EF, U+F6F2, U+F6F4-F6F5, U+F6F7, U+F6FA, U+F6FC, U+F6FE-F6FF, U+F701, U+F705-F719, U+F71B, U+F71D-F724, U+F726-F738, U+F73B-F73C, U+F73E-F745, U+F748, U+F74A-F760, U+F762, U+F764-F76C, U+F76E-F781, U+F785-F786, U+F788-F78A, U+F7D3-F7D9, U+F7DB-F7DF, U+F7E1-F7E2, U+F7E4-F7E5, U+F7E9, U+F7EB, U+F7F2-F7F7, U+F7F9-F7FA, U+FA34-FA35, U+FA38, U+FA3A-FA3B, U+FA3E-FA46, U+FA83-FA86, U+FA89-FA93, U+FB1F-FB25, U+FB28-FB29, U+FB2B-FB2D, U+FB2F, U+FB31-FB42, U+FB6C, U+FC23-FC26, U+FC28-FC3A, U+FC3D-FC3E, U+FCFF, U+FD01-FD07, U+FD09-FD0C, U+FD0E-FD0F, U+FD12-FD13, U+FD15, U+FD18, U+FDBF-FDC8, U+FDCA-FDD2, U+FDD4-FE0E, U+FE10-FE14, U+FE16-FE17, U+FE19-FE1B, U+FE1D-FE1E, U+FE20-FE27, U+FE29-FE2A, U+FE2C-FE5E, U+FE61-FE7F, U+FE81-FE83, U+FE85-FE8E, U+FE90-FE9F, U+FEB1, U+FEBF-FEC3, U+FEC7-FECC, U+FECE, U+FED1-FED5, U+FF01, U+FF03-FF05, U+FF07-FF0B, U+FF41, U+FF53-FF61, U+FF63-FF65, U+10007-10018, U+1001A-10020, U+10022-10049, U+1004B, U+1004D, U+1006C-10071, U+10075-10084, U+10086-10091, U+10093, U+10095, U+1009A, U+1009E, U+100A0-100A7, U+100BE-100C5, U+100C7-100CD, U+100CF-100DD, U+100E8, U+100EB-100EF, U+100F4-10107, U+10109-10113, U+10115-1011A, U+1011C-1011D, U+1011F-10124, U+10126-10129, U+1012B-1012D, U+1012F-10137, U+10165-10189, U+1018B-1018F, U+10191, U+10193-1019C, U+101B4, U+101B7-101BF, U+101C1, U+101C5, U+1027B, U+1041B-10441, U+10443-1045E, U+10461-10466, U+10468-1046A, U+1046C-1048E, U+10490-104AA, U+104AC-104AF, U+104B1-104D3, U+104D5-104D8, U+104DA-10541, U+10543, U+10545-10559;
 }
 .ti {
   font-family: "tabler-icons-filled" !important;
@@ -61,6 +61,10 @@
   content: "\10100";
 }
 
+.ti-air-conditioning-disabled:before {
+  content: "\10559";
+}
+
 .ti-alarm:before {
   content: "\f709";
 }
@@ -75,6 +79,10 @@
 
 .ti-alarm-snooze:before {
   content: "\f70c";
+}
+
+.ti-album:before {
+  content: "\10558";
 }
 
 .ti-alert-circle:before {
@@ -117,8 +125,20 @@
   content: "\f710";
 }
 
+.ti-align-box-center-bottom:before {
+  content: "\10557";
+}
+
 .ti-align-box-center-middle:before {
   content: "\f7d4";
+}
+
+.ti-align-box-center-stretch:before {
+  content: "\10556";
+}
+
+.ti-align-box-center-top:before {
+  content: "\10555";
 }
 
 .ti-align-box-left-bottom:before {
@@ -127,6 +147,10 @@
 
 .ti-align-box-left-middle:before {
   content: "\f712";
+}
+
+.ti-align-box-left-stretch:before {
+  content: "\10554";
 }
 
 .ti-align-box-left-top:before {
@@ -139,6 +163,10 @@
 
 .ti-align-box-right-middle:before {
   content: "\f7d5";
+}
+
+.ti-align-box-right-stretch:before {
+  content: "\10553";
 }
 
 .ti-align-box-right-top:before {
@@ -159,6 +187,10 @@
 
 .ti-analyze:before {
   content: "\f719";
+}
+
+.ti-aperture:before {
+  content: "\10552";
 }
 
 .ti-app-window:before {
@@ -365,6 +397,10 @@
   content: "\1002a";
 }
 
+.ti-avocado:before {
+  content: "\10551";
+}
+
 .ti-award:before {
   content: "\f71c";
 }
@@ -381,12 +417,20 @@
   content: "\f667";
 }
 
+.ti-badge-2k:before {
+  content: "\10550";
+}
+
 .ti-badge-3d:before {
   content: "\fe9b";
 }
 
 .ti-badge-4k:before {
   content: "\fe9a";
+}
+
+.ti-badge-5k:before {
+  content: "\1054f";
 }
 
 .ti-badge-8k:before {
@@ -433,8 +477,24 @@
   content: "\f7dd";
 }
 
+.ti-ball-american-football:before {
+  content: "\1054e";
+}
+
+.ti-ball-basketball:before {
+  content: "\1054d";
+}
+
 .ti-ball-bowling:before {
   content: "\101c5";
+}
+
+.ti-ball-tennis:before {
+  content: "\1054c";
+}
+
+.ti-ball-volleyball:before {
+  content: "\1054b";
 }
 
 .ti-balloon:before {
@@ -443,6 +503,14 @@
 
 .ti-ballpen:before {
   content: "\fa85";
+}
+
+.ti-ban:before {
+  content: "\1054a";
+}
+
+.ti-banana:before {
+  content: "\10549";
 }
 
 .ti-bandage:before {
@@ -459,6 +527,10 @@
 
 .ti-basket:before {
   content: "\f7df";
+}
+
+.ti-bat:before {
+  content: "\10548";
 }
 
 .ti-bath:before {
@@ -507,6 +579,10 @@
 
 .ti-battery-vertical-4:before {
   content: "\10025";
+}
+
+.ti-battery-vertical-charging:before {
+  content: "\10547";
 }
 
 .ti-bed:before {
@@ -573,12 +649,20 @@
   content: "\f7e2";
 }
 
+.ti-bleach-chlorine:before {
+  content: "\10546";
+}
+
 .ti-blender:before {
   content: "\10022";
 }
 
 .ti-blob:before {
   content: "\feb1";
+}
+
+.ti-blur:before {
+  content: "\10545";
 }
 
 .ti-bolt:before {
@@ -599,6 +683,10 @@
 
 .ti-book:before {
   content: "\fa87";
+}
+
+.ti-book-2:before {
+  content: "\10544";
 }
 
 .ti-bookmark:before {
@@ -641,6 +729,10 @@
   content: "\fe87";
 }
 
+.ti-box:before {
+  content: "\10542";
+}
+
 .ti-box-align-bottom:before {
   content: "\fa8a";
 }
@@ -671,6 +763,10 @@
 
 .ti-box-align-top-right:before {
   content: "\fa91";
+}
+
+.ti-box-model-2:before {
+  content: "\10543";
 }
 
 .ti-box-multiple:before {
@@ -833,6 +929,10 @@
   content: "\fe82";
 }
 
+.ti-brightness-2:before {
+  content: "\10541";
+}
+
 .ti-brightness-auto:before {
   content: "\fe83";
 }
@@ -841,8 +941,24 @@
   content: "\fb23";
 }
 
+.ti-brightness-half:before {
+  content: "\10540";
+}
+
 .ti-brightness-up:before {
   content: "\fb24";
+}
+
+.ti-browser:before {
+  content: "\1053d";
+}
+
+.ti-browser-check:before {
+  content: "\1053f";
+}
+
+.ti-browser-x:before {
+  content: "\1053e";
 }
 
 .ti-bubble:before {
@@ -863,6 +979,10 @@
 
 .ti-building-broadcast-tower:before {
   content: "\fe81";
+}
+
+.ti-building-castle:before {
+  content: "\1053c";
 }
 
 .ti-bulb:before {
@@ -905,6 +1025,14 @@
   content: "\fa37";
 }
 
+.ti-camera-rotate:before {
+  content: "\1053b";
+}
+
+.ti-camera-selfie:before {
+  content: "\1053a";
+}
+
 .ti-campfire:before {
   content: "\fb28";
 }
@@ -939,6 +1067,10 @@
 
 .ti-car-crane:before {
   content: "\100fe";
+}
+
+.ti-car-door:before {
+  content: "\10539";
 }
 
 .ti-car-fan:before {
@@ -1005,6 +1137,14 @@
   content: "\fb2e";
 }
 
+.ti-category-2:before {
+  content: "\10538";
+}
+
+.ti-cell-signal-1:before {
+  content: "\10537";
+}
+
 .ti-charging-pile:before {
   content: "\1001b";
 }
@@ -1027,6 +1167,14 @@
 
 .ti-chart-donut:before {
   content: "\f66f";
+}
+
+.ti-chart-donut-2:before {
+  content: "\10536";
+}
+
+.ti-chart-donut-3:before {
+  content: "\10535";
 }
 
 .ti-chart-dots:before {
@@ -1063,6 +1211,10 @@
 
 .ti-chart-pie-4:before {
   content: "\100d8";
+}
+
+.ti-chart-treemap:before {
+  content: "\10534";
 }
 
 .ti-check:before {
@@ -1109,6 +1261,10 @@
   content: "\101e4";
 }
 
+.ti-chocolate:before {
+  content: "\10533";
+}
+
 .ti-christmas-tree:before {
   content: "\1001a";
 }
@@ -1147,6 +1303,10 @@
 
 .ti-circle-arrow-up-right:before {
   content: "\f701";
+}
+
+.ti-circle-asterisk:before {
+  content: "\10532";
 }
 
 .ti-circle-caret-down:before {
@@ -1203,6 +1363,14 @@
 
 .ti-circle-dot:before {
   content: "\f705";
+}
+
+.ti-circle-half-2:before {
+  content: "\10531";
+}
+
+.ti-circle-heart:before {
+  content: "\10530";
 }
 
 .ti-circle-key:before {
@@ -1313,6 +1481,10 @@
   content: "\fe66";
 }
 
+.ti-circle-minus:before {
+  content: "\1052f";
+}
+
 .ti-circle-number-0:before {
   content: "\f72f";
 }
@@ -1353,16 +1525,36 @@
   content: "\f738";
 }
 
+.ti-circle-pause:before {
+  content: "\1052e";
+}
+
 .ti-circle-percentage:before {
   content: "\fed5";
+}
+
+.ti-circle-play:before {
+  content: "\1052d";
 }
 
 .ti-circle-plus:before {
   content: "\fef9";
 }
 
+.ti-circle-plus-minus:before {
+  content: "\1052c";
+}
+
 .ti-circle-rectangle:before {
   content: "\ff63";
+}
+
+.ti-circle-stop:before {
+  content: "\1052b";
+}
+
+.ti-circle-triangle:before {
+  content: "\1052a";
 }
 
 .ti-circle-x:before {
@@ -1415,6 +1607,10 @@
 
 .ti-clock:before {
   content: "\f73a";
+}
+
+.ti-clock-2:before {
+  content: "\10529";
 }
 
 .ti-clock-hour-1:before {
@@ -1545,6 +1741,10 @@
   content: "\fd10";
 }
 
+.ti-components:before {
+  content: "\10528";
+}
+
 .ti-cone:before {
   content: "\fe58";
 }
@@ -1567,6 +1767,10 @@
 
 .ti-contrast-2:before {
   content: "\fe57";
+}
+
+.ti-cooker:before {
+  content: "\10527";
 }
 
 .ti-cookie:before {
@@ -1603,6 +1807,30 @@
 
 .ti-copyright:before {
   content: "\f73c";
+}
+
+.ti-creative-commons:before {
+  content: "\10521";
+}
+
+.ti-creative-commons-by:before {
+  content: "\10526";
+}
+
+.ti-creative-commons-nc:before {
+  content: "\10525";
+}
+
+.ti-creative-commons-nd:before {
+  content: "\10524";
+}
+
+.ti-creative-commons-sa:before {
+  content: "\10523";
+}
+
+.ti-creative-commons-zero:before {
+  content: "\10522";
 }
 
 .ti-credit-card:before {
@@ -1645,6 +1873,10 @@
   content: "\101c4";
 }
 
+.ti-cube-unfolded:before {
+  content: "\10520";
+}
+
 .ti-current-location:before {
   content: "\10125";
 }
@@ -1655,6 +1887,34 @@
 
 .ti-database:before {
   content: "\101e1";
+}
+
+.ti-decagram:before {
+  content: "\1051f";
+}
+
+.ti-dental:before {
+  content: "\1051d";
+}
+
+.ti-dental-broken:before {
+  content: "\1051e";
+}
+
+.ti-device-3d-camera:before {
+  content: "\1051c";
+}
+
+.ti-device-airpods:before {
+  content: "\1051a";
+}
+
+.ti-device-airpods-case:before {
+  content: "\1051b";
+}
+
+.ti-device-airtag:before {
+  content: "\10519";
 }
 
 .ti-device-cctv:before {
@@ -1693,12 +1953,48 @@
   content: "\10047";
 }
 
+.ti-device-ipad-horizontal:before {
+  content: "\10518";
+}
+
 .ti-device-mobile:before {
   content: "\fa39";
 }
 
+.ti-device-mobile-charging:before {
+  content: "\10517";
+}
+
+.ti-device-mobile-rotated:before {
+  content: "\10516";
+}
+
 .ti-device-remote:before {
   content: "\10046";
+}
+
+.ti-device-screen:before {
+  content: "\10515";
+}
+
+.ti-device-sd-card:before {
+  content: "\10514";
+}
+
+.ti-device-sim:before {
+  content: "\10510";
+}
+
+.ti-device-sim-1:before {
+  content: "\10513";
+}
+
+.ti-device-sim-2:before {
+  content: "\10512";
+}
+
+.ti-device-sim-3:before {
+  content: "\10511";
 }
 
 .ti-device-speaker:before {
@@ -1793,8 +2089,16 @@
   content: "\1003d";
 }
 
+.ti-door-hanger:before {
+  content: "\1050f";
+}
+
 .ti-dots:before {
   content: "\101dd";
+}
+
+.ti-dots-circle-horizontal:before {
+  content: "\1050e";
 }
 
 .ti-dots-vertical:before {
@@ -1833,6 +2137,10 @@
   content: "\10135";
 }
 
+.ti-e-passport:before {
+  content: "\1050d";
+}
+
 .ti-ease-in-control-point:before {
   content: "\10174";
 }
@@ -1863,6 +2171,14 @@
 
 .ti-elevator:before {
   content: "\1003c";
+}
+
+.ti-email-stamp:before {
+  content: "\1050c";
+}
+
+.ti-empathize:before {
+  content: "\1050b";
 }
 
 .ti-engine:before {
@@ -1945,8 +2261,28 @@
   content: "\f747";
 }
 
+.ti-file-alert:before {
+  content: "\1050a";
+}
+
 .ti-file-analytics:before {
   content: "\10171";
+}
+
+.ti-file-arrow-left:before {
+  content: "\10509";
+}
+
+.ti-file-arrow-right:before {
+  content: "\10508";
+}
+
+.ti-file-barcode:before {
+  content: "\10507";
+}
+
+.ti-file-chart:before {
+  content: "\10506";
 }
 
 .ti-file-check:before {
@@ -1997,6 +2333,10 @@
   content: "\1019a";
 }
 
+.ti-file-excel:before {
+  content: "\10505";
+}
+
 .ti-file-function:before {
   content: "\1016d";
 }
@@ -2041,6 +2381,10 @@
   content: "\10127";
 }
 
+.ti-file-plus:before {
+  content: "\10504";
+}
+
 .ti-file-power:before {
   content: "\10118";
 }
@@ -2069,6 +2413,10 @@
   content: "\10116";
 }
 
+.ti-file-spreadsheet:before {
+  content: "\10503";
+}
+
 .ti-file-star:before {
   content: "\10115";
 }
@@ -2095,6 +2443,10 @@
 
 .ti-file-vector:before {
   content: "\10191";
+}
+
+.ti-file-word:before {
+  content: "\10502";
 }
 
 .ti-file-x:before {
@@ -2145,6 +2497,10 @@
   content: "\fd12";
 }
 
+.ti-flip-flops:before {
+  content: "\10501";
+}
+
 .ti-flower:before {
   content: "\10010";
 }
@@ -2157,8 +2513,16 @@
   content: "\101c3";
 }
 
+.ti-folder-root:before {
+  content: "\10500";
+}
+
 .ti-folders:before {
   content: "\100c4";
+}
+
+.ti-footsteps:before {
+  content: "\104ff";
 }
 
 .ti-forbid:before {
@@ -2171,6 +2535,30 @@
 
 .ti-fountain:before {
   content: "\fc2a";
+}
+
+.ti-free-rights:before {
+  content: "\104fe";
+}
+
+.ti-freeze-column:before {
+  content: "\104fd";
+}
+
+.ti-freeze-row:before {
+  content: "\104fb";
+}
+
+.ti-freeze-row-column:before {
+  content: "\104fc";
+}
+
+.ti-fridge:before {
+  content: "\104fa";
+}
+
+.ti-frustum:before {
+  content: "\104f9";
 }
 
 .ti-function:before {
@@ -2187,6 +2575,10 @@
 
 .ti-gauge:before {
   content: "\fc2c";
+}
+
+.ti-gender-agender:before {
+  content: "\104f8";
 }
 
 .ti-ghost:before {
@@ -2299,6 +2691,10 @@
 
 .ti-hexagon:before {
   content: "\f67d";
+}
+
+.ti-hexagon-asterisk:before {
+  content: "\104f7";
 }
 
 .ti-hexagon-letter-a:before {
@@ -2453,6 +2849,14 @@
   content: "\fe2c";
 }
 
+.ti-hexagonal-pyramid:before {
+  content: "\104f6";
+}
+
+.ti-highlight:before {
+  content: "\104f5";
+}
+
 .ti-home:before {
   content: "\102b3";
 }
@@ -2461,12 +2865,36 @@
   content: "\101d7";
 }
 
+.ti-horseshoe:before {
+  content: "\104f4";
+}
+
+.ti-hospital:before {
+  content: "\104f3";
+}
+
 .ti-hospital-circle:before {
   content: "\fed2";
 }
 
+.ti-hotel-service:before {
+  content: "\104f2";
+}
+
 .ti-hourglass:before {
   content: "\f756";
+}
+
+.ti-hourglass-empty:before {
+  content: "\104f1";
+}
+
+.ti-hourglass-high:before {
+  content: "\104f0";
+}
+
+.ti-hourglass-low:before {
+  content: "\104ef";
 }
 
 .ti-icons:before {
@@ -2475,6 +2903,14 @@
 
 .ti-id:before {
   content: "\101d6";
+}
+
+.ti-id-badge:before {
+  content: "\104ee";
+}
+
+.ti-inbox:before {
+  content: "\104ed";
 }
 
 .ti-info-circle:before {
@@ -2553,6 +2989,10 @@
   content: "\1006c";
 }
 
+.ti-irregular-polyhedron:before {
+  content: "\104ec";
+}
+
 .ti-jetpack:before {
   content: "\fe29";
 }
@@ -2617,6 +3057,14 @@
   content: "\10167";
 }
 
+.ti-layers-difference:before {
+  content: "\104eb";
+}
+
+.ti-layers-union:before {
+  content: "\104ea";
+}
+
 .ti-layout:before {
   content: "\fe17";
 }
@@ -2669,8 +3117,20 @@
   content: "\fc36";
 }
 
+.ti-layout-bottombar-inactive:before {
+  content: "\104e9";
+}
+
 .ti-layout-cards:before {
   content: "\fe20";
+}
+
+.ti-layout-collage:before {
+  content: "\104e8";
+}
+
+.ti-layout-columns:before {
+  content: "\104e7";
 }
 
 .ti-layout-dashboard:before {
@@ -2709,8 +3169,20 @@
   content: "\fc39";
 }
 
+.ti-layout-navbar-inactive:before {
+  content: "\104e6";
+}
+
+.ti-layout-rows:before {
+  content: "\104e5";
+}
+
 .ti-layout-sidebar:before {
   content: "\fe18";
+}
+
+.ti-layout-sidebar-inactive:before {
+  content: "\104e4";
 }
 
 .ti-layout-sidebar-left-collapse:before {
@@ -2733,6 +3205,10 @@
   content: "\fc3e";
 }
 
+.ti-layout-sidebar-right-inactive:before {
+  content: "\104e3";
+}
+
 .ti-leaf:before {
   content: "\101c2";
 }
@@ -2745,8 +3221,20 @@
   content: "\100bf";
 }
 
+.ti-lens-concave:before {
+  content: "\104e2";
+}
+
+.ti-lens-convex:before {
+  content: "\104e1";
+}
+
 .ti-library:before {
   content: "\10180";
+}
+
+.ti-library-photo:before {
+  content: "\104e0";
 }
 
 .ti-library-plus:before {
@@ -2789,6 +3277,10 @@
   content: "\fe15";
 }
 
+.ti-lock-square:before {
+  content: "\104df";
+}
+
 .ti-lock-square-rounded:before {
   content: "\f6da";
 }
@@ -2821,12 +3313,48 @@
   content: "\fe10";
 }
 
+.ti-map:before {
+  content: "\104d9";
+}
+
+.ti-map-east:before {
+  content: "\104de";
+}
+
+.ti-map-north:before {
+  content: "\104dd";
+}
+
 .ti-map-pin:before {
   content: "\f680";
 }
 
+.ti-map-pins:before {
+  content: "\104dc";
+}
+
+.ti-map-route:before {
+  content: "\104db";
+}
+
+.ti-map-west:before {
+  content: "\104da";
+}
+
+.ti-markdown:before {
+  content: "\104d8";
+}
+
+.ti-mask:before {
+  content: "\104d7";
+}
+
 .ti-medical-cross:before {
   content: "\f681";
+}
+
+.ti-medical-cross-circle:before {
+  content: "\104d6";
 }
 
 .ti-meeple:before {
@@ -2839,6 +3367,10 @@
 
 .ti-menu-2:before {
   content: "\101d1";
+}
+
+.ti-mesh:before {
+  content: "\104d5";
 }
 
 .ti-message:before {
@@ -2855,6 +3387,22 @@
 
 .ti-message-circle:before {
   content: "\fecf";
+}
+
+.ti-message-dots:before {
+  content: "\104d4";
+}
+
+.ti-message-forward:before {
+  content: "\104d3";
+}
+
+.ti-message-language:before {
+  content: "\104d2";
+}
+
+.ti-message-reply:before {
+  content: "\104d1";
 }
 
 .ti-message-report:before {
@@ -2901,6 +3449,14 @@
   content: "\ff0a";
 }
 
+.ti-mood-annoyed:before {
+  content: "\104cf";
+}
+
+.ti-mood-annoyed-2:before {
+  content: "\104d0";
+}
+
 .ti-mood-confused:before {
   content: "\f7f2";
 }
@@ -2921,6 +3477,26 @@
   content: "\f7f5";
 }
 
+.ti-mood-look-down:before {
+  content: "\104ce";
+}
+
+.ti-mood-look-left:before {
+  content: "\104cd";
+}
+
+.ti-mood-look-right:before {
+  content: "\104cc";
+}
+
+.ti-mood-look-up:before {
+  content: "\104cb";
+}
+
+.ti-mood-nervous:before {
+  content: "\104ca";
+}
+
 .ti-mood-neutral:before {
   content: "\f7f6";
 }
@@ -2929,12 +3505,76 @@
   content: "\f7f7";
 }
 
+.ti-mood-sad-2:before {
+  content: "\104c9";
+}
+
+.ti-mood-sad-dizzy:before {
+  content: "\104c8";
+}
+
+.ti-mood-sad-squint:before {
+  content: "\104c7";
+}
+
+.ti-mood-sick:before {
+  content: "\104c6";
+}
+
+.ti-mood-silence:before {
+  content: "\104c5";
+}
+
+.ti-mood-sing:before {
+  content: "\104c4";
+}
+
 .ti-mood-smile:before {
   content: "\f7f8";
 }
 
+.ti-mood-smile-beam:before {
+  content: "\104c3";
+}
+
+.ti-mood-smile-dizzy:before {
+  content: "\104c2";
+}
+
+.ti-mood-surprised:before {
+  content: "\104c1";
+}
+
+.ti-mood-tongue:before {
+  content: "\104be";
+}
+
+.ti-mood-tongue-wink:before {
+  content: "\104bf";
+}
+
+.ti-mood-tongue-wink-2:before {
+  content: "\104c0";
+}
+
+.ti-mood-unamused:before {
+  content: "\104bd";
+}
+
+.ti-mood-wink:before {
+  content: "\104bb";
+}
+
+.ti-mood-wink-2:before {
+  content: "\104bc";
+}
+
 .ti-mood-wrrr:before {
   content: "\ff08";
+}
+
+.ti-mood-xd:before {
+  content: "\104ba";
 }
 
 .ti-moon:before {
@@ -2953,6 +3593,18 @@
   content: "\fb2f";
 }
 
+.ti-mouse-2:before {
+  content: "\104b9";
+}
+
+.ti-moustache:before {
+  content: "\104b8";
+}
+
+.ti-movie:before {
+  content: "\104b7";
+}
+
 .ti-mug:before {
   content: "\10009";
 }
@@ -2965,8 +3617,40 @@
   content: "\f685";
 }
 
+.ti-needle:before {
+  content: "\104b6";
+}
+
+.ti-nfc:before {
+  content: "\104b5";
+}
+
+.ti-no-copyright:before {
+  content: "\104b4";
+}
+
+.ti-no-creative-commons:before {
+  content: "\104b3";
+}
+
+.ti-no-derivatives:before {
+  content: "\104b2";
+}
+
+.ti-noise-reduction:before {
+  content: "\104b1";
+}
+
+.ti-notes:before {
+  content: "\104b0";
+}
+
 .ti-nurse:before {
   content: "\1009e";
+}
+
+.ti-nut:before {
+  content: "\104af";
 }
 
 .ti-octagon:before {
@@ -2981,12 +3665,28 @@
   content: "\1017e";
 }
 
+.ti-olympic-torch:before {
+  content: "\104ae";
+}
+
+.ti-opacity:before {
+  content: "\104ad";
+}
+
+.ti-outbound:before {
+  content: "\104ac";
+}
+
 .ti-oval:before {
   content: "\f687";
 }
 
 .ti-oval-vertical:before {
   content: "\f688";
+}
+
+.ti-package:before {
+  content: "\104ab";
 }
 
 .ti-pacman:before {
@@ -3021,8 +3721,24 @@
   content: "\f689";
 }
 
+.ti-peace:before {
+  content: "\104aa";
+}
+
 .ti-pencil:before {
   content: "\101cf";
+}
+
+.ti-pencil-cancel:before {
+  content: "\104a9";
+}
+
+.ti-pencil-pin:before {
+  content: "\104a8";
+}
+
+.ti-pencil-spark:before {
+  content: "\104a7";
 }
 
 .ti-pennant:before {
@@ -3035,6 +3751,54 @@
 
 .ti-pentagon:before {
   content: "\f68c";
+}
+
+.ti-pentagon-number-0:before {
+  content: "\104a6";
+}
+
+.ti-pentagon-number-1:before {
+  content: "\104a5";
+}
+
+.ti-pentagon-number-2:before {
+  content: "\104a4";
+}
+
+.ti-pentagon-number-3:before {
+  content: "\104a3";
+}
+
+.ti-pentagon-number-4:before {
+  content: "\104a2";
+}
+
+.ti-pentagon-number-5:before {
+  content: "\104a1";
+}
+
+.ti-pentagon-number-6:before {
+  content: "\104a0";
+}
+
+.ti-pentagon-number-7:before {
+  content: "\1049f";
+}
+
+.ti-pentagon-number-8:before {
+  content: "\1049e";
+}
+
+.ti-pentagon-number-9:before {
+  content: "\1049d";
+}
+
+.ti-pentagon-x:before {
+  content: "\1049c";
+}
+
+.ti-perspective:before {
+  content: "\1049b";
 }
 
 .ti-phone:before {
@@ -3061,8 +3825,28 @@
   content: "\fa4a";
 }
 
+.ti-photo-circle:before {
+  content: "\1049a";
+}
+
 .ti-photo-compare:before {
   content: "\1041b";
+}
+
+.ti-photo-hexagon:before {
+  content: "\10499";
+}
+
+.ti-photo-pentagon:before {
+  content: "\10498";
+}
+
+.ti-photo-square-rounded:before {
+  content: "\10497";
+}
+
+.ti-piano:before {
+  content: "\10496";
 }
 
 .ti-picture-in-picture:before {
@@ -3079,6 +3863,14 @@
 
 .ti-pill:before {
   content: "\ff07";
+}
+
+.ti-pillow:before {
+  content: "\10495";
+}
+
+.ti-pills:before {
+  content: "\10494";
 }
 
 .ti-pin:before {
@@ -3213,6 +4005,22 @@
   content: "\101b7";
 }
 
+.ti-playstation-circle:before {
+  content: "\10493";
+}
+
+.ti-playstation-square:before {
+  content: "\10492";
+}
+
+.ti-playstation-triangle:before {
+  content: "\10491";
+}
+
+.ti-playstation-x:before {
+  content: "\10490";
+}
+
 .ti-plus:before {
   content: "\101ce";
 }
@@ -3225,12 +4033,24 @@
   content: "\fb30";
 }
 
+.ti-pointer-2:before {
+  content: "\1048f";
+}
+
+.ti-pokeball:before {
+  content: "\1048e";
+}
+
 .ti-polaroid:before {
   content: "\fa4b";
 }
 
 .ti-poo:before {
   content: "\fec9";
+}
+
+.ti-premium-rights:before {
+  content: "\1048d";
 }
 
 .ti-presentation:before {
@@ -3245,6 +4065,10 @@
   content: "\f699";
 }
 
+.ti-puzzle-2:before {
+  content: "\1048c";
+}
+
 .ti-quote:before {
   content: "\1009c";
 }
@@ -3257,8 +4081,36 @@
   content: "\f760";
 }
 
+.ti-rating-12-plus:before {
+  content: "\1048b";
+}
+
+.ti-rating-14-plus:before {
+  content: "\1048a";
+}
+
+.ti-rating-16-plus:before {
+  content: "\10489";
+}
+
+.ti-rating-18-plus:before {
+  content: "\10488";
+}
+
+.ti-rating-21-plus:before {
+  content: "\10487";
+}
+
 .ti-receipt:before {
   content: "\ff06";
+}
+
+.ti-receipt-2:before {
+  content: "\10486";
+}
+
+.ti-receipt-bitcoin:before {
+  content: "\10485";
 }
 
 .ti-receipt-dollar:before {
@@ -3271,6 +4123,10 @@
 
 .ti-receipt-pound:before {
   content: "\1017b";
+}
+
+.ti-receipt-refund:before {
+  content: "\10484";
 }
 
 .ti-receipt-rupee:before {
@@ -3287,6 +4143,14 @@
 
 .ti-rectangle:before {
   content: "\f69a";
+}
+
+.ti-rectangle-rounded-bottom:before {
+  content: "\10483";
+}
+
+.ti-rectangle-rounded-top:before {
+  content: "\10482";
 }
 
 .ti-rectangle-vertical:before {
@@ -3321,6 +4185,14 @@
   content: "\101b5";
 }
 
+.ti-road-sign:before {
+  content: "\10481";
+}
+
+.ti-roller-skating:before {
+  content: "\10480";
+}
+
 .ti-rollercoaster:before {
   content: "\100f7";
 }
@@ -3329,12 +4201,68 @@
   content: "\f69d";
 }
 
+.ti-rosette-asterisk:before {
+  content: "\1047f";
+}
+
 .ti-rosette-discount:before {
   content: "\ff05";
 }
 
 .ti-rosette-discount-check:before {
   content: "\f746";
+}
+
+.ti-rosette-number-0:before {
+  content: "\1047e";
+}
+
+.ti-rosette-number-1:before {
+  content: "\1047d";
+}
+
+.ti-rosette-number-2:before {
+  content: "\1047c";
+}
+
+.ti-rosette-number-3:before {
+  content: "\1047b";
+}
+
+.ti-rosette-number-4:before {
+  content: "\1047a";
+}
+
+.ti-rosette-number-5:before {
+  content: "\10479";
+}
+
+.ti-rosette-number-6:before {
+  content: "\10478";
+}
+
+.ti-rosette-number-7:before {
+  content: "\10477";
+}
+
+.ti-rosette-number-8:before {
+  content: "\10476";
+}
+
+.ti-rosette-number-9:before {
+  content: "\10475";
+}
+
+.ti-ruler:before {
+  content: "\10472";
+}
+
+.ti-ruler-2:before {
+  content: "\10474";
+}
+
+.ti-ruler-3:before {
+  content: "\10473";
 }
 
 .ti-salad:before {
@@ -3349,6 +4277,10 @@
   content: "\101cd";
 }
 
+.ti-scale-outline:before {
+  content: "\10471";
+}
+
 .ti-school:before {
   content: "\101cc";
 }
@@ -3361,6 +4293,10 @@
   content: "\101cb";
 }
 
+.ti-secret-phrases:before {
+  content: "\10470";
+}
+
 .ti-section:before {
   content: "\fe09";
 }
@@ -3369,12 +4305,48 @@
   content: "\10006";
 }
 
+.ti-select:before {
+  content: "\1046f";
+}
+
 .ti-send:before {
   content: "\101ca";
 }
 
+.ti-send-2:before {
+  content: "\1046e";
+}
+
+.ti-server:before {
+  content: "\1046c";
+}
+
+.ti-server-2:before {
+  content: "\1046d";
+}
+
 .ti-settings:before {
   content: "\f69e";
+}
+
+.ti-settings-2:before {
+  content: "\1046b";
+}
+
+.ti-settings-ai:before {
+  content: "\1046a";
+}
+
+.ti-settings-automation:before {
+  content: "\10469";
+}
+
+.ti-shadow:before {
+  content: "\10468";
+}
+
+.ti-share-3:before {
+  content: "\10467";
 }
 
 .ti-shield:before {
@@ -3389,6 +4361,10 @@
   content: "\f762";
 }
 
+.ti-shield-chevron:before {
+  content: "\10466";
+}
+
 .ti-shield-half:before {
   content: "\f357";
 }
@@ -3399,6 +4375,10 @@
 
 .ti-shirt:before {
   content: "\f6a0";
+}
+
+.ti-shirt-sport:before {
+  content: "\10465";
 }
 
 .ti-shopping-cart:before {
@@ -3415,6 +4395,26 @@
 
 .ti-sitemap:before {
   content: "\1006b";
+}
+
+.ti-skew-x:before {
+  content: "\10464";
+}
+
+.ti-skew-y:before {
+  content: "\10463";
+}
+
+.ti-skull:before {
+  content: "\10462";
+}
+
+.ti-slice:before {
+  content: "\10461";
+}
+
+.ti-smart-home:before {
+  content: "\10460";
 }
 
 .ti-sort-ascending-2:before {
@@ -3441,6 +4441,14 @@
   content: "\f6a3";
 }
 
+.ti-sparkle:before {
+  content: "\1045e";
+}
+
+.ti-sparkle-2:before {
+  content: "\1045f";
+}
+
 .ti-sparkles:before {
   content: "\101b2";
 }
@@ -3451,6 +4459,14 @@
 
 .ti-speedboat:before {
   content: "\100f6";
+}
+
+.ti-sphere:before {
+  content: "\1045c";
+}
+
+.ti-sphere-2:before {
+  content: "\1045d";
 }
 
 .ti-spider:before {
@@ -3559,6 +4575,22 @@
 
 .ti-square-f9:before {
   content: "\f777";
+}
+
+.ti-square-forbid:before {
+  content: "\1045a";
+}
+
+.ti-square-forbid-2:before {
+  content: "\1045b";
+}
+
+.ti-square-half:before {
+  content: "\10459";
+}
+
+.ti-square-key:before {
+  content: "\10458";
 }
 
 .ti-square-letter-a:before {
@@ -3709,8 +4741,28 @@
   content: "\f76c";
 }
 
+.ti-square-percentage:before {
+  content: "\10457";
+}
+
+.ti-square-plus:before {
+  content: "\10456";
+}
+
 .ti-square-rotated:before {
   content: "\f6a4";
+}
+
+.ti-square-rotated-asterisk:before {
+  content: "\10455";
+}
+
+.ti-square-rotated-forbid:before {
+  content: "\10453";
+}
+
+.ti-square-rotated-forbid-2:before {
+  content: "\10454";
 }
 
 .ti-square-rounded:before {
@@ -3917,6 +4969,10 @@
   content: "\f781";
 }
 
+.ti-square-rounded-percentage:before {
+  content: "\10452";
+}
+
 .ti-square-rounded-plus:before {
   content: "\f6e8";
 }
@@ -3959,6 +5015,10 @@
 
 .ti-steering-wheel:before {
   content: "\ff03";
+}
+
+.ti-subtitles:before {
+  content: "\10451";
 }
 
 .ti-sun:before {
@@ -4009,12 +5069,60 @@
   content: "\f782";
 }
 
+.ti-table-column:before {
+  content: "\10450";
+}
+
+.ti-table-row:before {
+  content: "\1044f";
+}
+
 .ti-tag:before {
   content: "\ff02";
 }
 
+.ti-tag-starred:before {
+  content: "\1044e";
+}
+
 .ti-tags:before {
   content: "\ff01";
+}
+
+.ti-tags-chevron-down:before {
+  content: "\1044d";
+}
+
+.ti-tags-chevron-left:before {
+  content: "\1044c";
+}
+
+.ti-tags-chevron-right:before {
+  content: "\1044b";
+}
+
+.ti-tags-chevron-up:before {
+  content: "\1044a";
+}
+
+.ti-target:before {
+  content: "\10449";
+}
+
+.ti-tax:before {
+  content: "\10446";
+}
+
+.ti-tax-euro:before {
+  content: "\10448";
+}
+
+.ti-tax-pound:before {
+  content: "\10447";
+}
+
+.ti-temperature:before {
+  content: "\10445";
 }
 
 .ti-temperature-minus:before {
@@ -4027,6 +5135,10 @@
 
 .ti-template:before {
   content: "\10177";
+}
+
+.ti-terminal-2:before {
+  content: "\10444";
 }
 
 .ti-test-pipe-2:before {
@@ -4049,6 +5161,10 @@
   content: "\fec7";
 }
 
+.ti-time-duration-60:before {
+  content: "\10443";
+}
+
 .ti-timeline-event:before {
   content: "\fd18";
 }
@@ -4061,8 +5177,24 @@
   content: "\febf";
 }
 
+.ti-tool:before {
+  content: "\10442";
+}
+
 .ti-tools-kitchen-2:before {
   content: "\101c8";
+}
+
+.ti-tooltip:before {
+  content: "\10441";
+}
+
+.ti-tower:before {
+  content: "\10440";
+}
+
+.ti-traffic-lights:before {
+  content: "\1043f";
 }
 
 .ti-train:before {
@@ -4097,12 +5229,24 @@
   content: "\f784";
 }
 
+.ti-treasure-chest:before {
+  content: "\1043e";
+}
+
 .ti-triangle:before {
   content: "\f6ad";
 }
 
 .ti-triangle-inverted:before {
   content: "\f6ae";
+}
+
+.ti-triangle-minus:before {
+  content: "\1043d";
+}
+
+.ti-triangle-plus:before {
+  content: "\1043c";
 }
 
 .ti-triangle-square-circle:before {
@@ -4121,6 +5265,10 @@
   content: "\100f3";
 }
 
+.ti-typeface:before {
+  content: "\1043b";
+}
+
 .ti-ufo:before {
   content: "\10165";
 }
@@ -4131,6 +5279,30 @@
 
 .ti-user:before {
   content: "\fd19";
+}
+
+.ti-user-pentagon:before {
+  content: "\1043a";
+}
+
+.ti-user-square:before {
+  content: "\10438";
+}
+
+.ti-user-square-rounded:before {
+  content: "\10439";
+}
+
+.ti-ux-circle:before {
+  content: "\10437";
+}
+
+.ti-vacuum-cleaner:before {
+  content: "\10436";
+}
+
+.ti-vault:before {
+  content: "\10435";
 }
 
 .ti-versions:before {
@@ -4149,8 +5321,92 @@
   content: "\1018d";
 }
 
+.ti-viewfinder:before {
+  content: "\10434";
+}
+
+.ti-vignette:before {
+  content: "\10433";
+}
+
+.ti-vocabulary:before {
+  content: "\10432";
+}
+
+.ti-volume-4:before {
+  content: "\10431";
+}
+
+.ti-wall:before {
+  content: "\10430";
+}
+
+.ti-wand:before {
+  content: "\1042f";
+}
+
+.ti-wash-dry-1:before {
+  content: "\1042e";
+}
+
+.ti-wash-dry-2:before {
+  content: "\1042d";
+}
+
+.ti-wash-dry-3:before {
+  content: "\1042c";
+}
+
+.ti-wash-dry-a:before {
+  content: "\1042b";
+}
+
+.ti-wash-dry-dip:before {
+  content: "\1042a";
+}
+
+.ti-wash-dry-f:before {
+  content: "\10429";
+}
+
+.ti-wash-dry-flat:before {
+  content: "\10428";
+}
+
+.ti-wash-dry-hang:before {
+  content: "\10427";
+}
+
+.ti-wash-dry-p:before {
+  content: "\10426";
+}
+
+.ti-wash-dry-shade:before {
+  content: "\10425";
+}
+
+.ti-wash-dry-w:before {
+  content: "\10424";
+}
+
+.ti-wash-machine:before {
+  content: "\10423";
+}
+
+.ti-wash-tumble-dry:before {
+  content: "\10422";
+}
+
+.ti-wheel:before {
+  content: "\10421";
+}
+
 .ti-windmill:before {
   content: "\f6b2";
+}
+
+.ti-window:before {
+  content: "\10420";
 }
 
 .ti-windsock:before {
@@ -4165,6 +5421,10 @@
   content: "\101c7";
 }
 
+.ti-world-latitude:before {
+  content: "\1041f";
+}
+
 .ti-writing:before {
   content: "\1018b";
 }
@@ -4175,6 +5435,10 @@
 
 .ti-x:before {
   content: "\101c6";
+}
+
+.ti-x-mark:before {
+  content: "\1041e";
 }
 
 .ti-xbox-a:before {
@@ -4251,6 +5515,10 @@
 
 .ti-zoom-scan:before {
   content: "\fdbf";
+}
+
+.ti-zsh:before {
+  content: "\1041d";
 }
 
 .ti-discount-check:before {

@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.54.0
-// Icons: 6648 (5589 outline + 1059 filled)
+// Source: @tabler/icons-webfont v3.55.0
+// Icons: 6965 (5589 outline + 1376 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.54.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.55.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 6648 icons from [Tabler Icons](https://tabler.io/icons) v3.54.0.
+/// Contains 6965 icons from [Tabler Icons](https://tabler.io/icons) v3.55.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -480,6 +480,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "airConditioningDisabledFilled"
+  static const IconData airConditioningDisabledFilled = IconData(
+    0x10559,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "airpodsL"
   static const IconData airpodsL = IconData(
     0x102a0,
@@ -582,6 +589,13 @@ class TablerIcons {
   static const IconData album = IconData(
     0xf022,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "albumFilled"
+  static const IconData albumFilled = IconData(
+    0x10558,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -781,6 +795,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "alignBoxCenterBottomFilled"
+  static const IconData alignBoxCenterBottomFilled = IconData(
+    0x10557,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "alignBoxCenterMiddle"
   static const IconData alignBoxCenterMiddle = IconData(
     0xf79f,
@@ -802,10 +823,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "alignBoxCenterStretchFilled"
+  static const IconData alignBoxCenterStretchFilled = IconData(
+    0x10556,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "alignBoxCenterTop"
   static const IconData alignBoxCenterTop = IconData(
     0xfacd,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "alignBoxCenterTopFilled"
+  static const IconData alignBoxCenterTopFilled = IconData(
+    0x10555,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -841,6 +876,13 @@ class TablerIcons {
   static const IconData alignBoxLeftStretch = IconData(
     0xface,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "alignBoxLeftStretchFilled"
+  static const IconData alignBoxLeftStretchFilled = IconData(
+    0x10554,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -890,6 +932,13 @@ class TablerIcons {
   static const IconData alignBoxRightStretch = IconData(
     0xfacf,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "alignBoxRightStretchFilled"
+  static const IconData alignBoxRightStretchFilled = IconData(
+    0x10553,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -1254,6 +1303,13 @@ class TablerIcons {
   static const IconData aperture = IconData(
     0xeb58,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "apertureFilled"
+  static const IconData apertureFilled = IconData(
+    0x10552,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -3266,6 +3322,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "avocadoFilled"
+  static const IconData avocadoFilled = IconData(
+    0x10551,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "award"
   static const IconData award = IconData(
     0xea2c,
@@ -3392,6 +3455,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "badge2kFilled"
+  static const IconData badge2kFilled = IconData(
+    0x10550,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "badge3d"
   static const IconData badge3d = IconData(
     0xf555,
@@ -3431,6 +3501,13 @@ class TablerIcons {
   static const IconData badge5k = IconData(
     0x100b3,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "badge5kFilled"
+  static const IconData badge5kFilled = IconData(
+    0x1054f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -3630,6 +3707,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "ballAmericanFootballFilled"
+  static const IconData ballAmericanFootballFilled = IconData(
+    0x1054e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "ballAmericanFootballOff"
   static const IconData ballAmericanFootballOff = IconData(
     0xf3c3,
@@ -3648,6 +3732,13 @@ class TablerIcons {
   static const IconData ballBasketball = IconData(
     0xec28,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "ballBasketballFilled"
+  static const IconData ballBasketballFilled = IconData(
+    0x1054d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -3728,10 +3819,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "ballTennisFilled"
+  static const IconData ballTennisFilled = IconData(
+    0x1054c,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "ballVolleyball"
   static const IconData ballVolleyball = IconData(
     0xec2b,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "ballVolleyballFilled"
+  static const IconData ballVolleyballFilled = IconData(
+    0x1054b,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -3746,6 +3851,13 @@ class TablerIcons {
   static const IconData banana = IconData(
     0x10253,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "bananaFilled"
+  static const IconData bananaFilled = IconData(
+    0x10549,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -3767,6 +3879,13 @@ class TablerIcons {
   static const IconData bandageOff = IconData(
     0xf3c4,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "banFilled"
+  static const IconData banFilled = IconData(
+    0x1054a,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -4057,6 +4176,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "batFilled"
+  static const IconData batFilled = IconData(
+    0x10548,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "bath"
   static const IconData bath = IconData(
     0xef48,
@@ -4278,6 +4404,13 @@ class TablerIcons {
   static const IconData batteryVerticalCharging2 = IconData(
     0xff18,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "batteryVerticalChargingFilled"
+  static const IconData batteryVerticalChargingFilled = IconData(
+    0x10547,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -4785,6 +4918,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "bleachChlorineFilled"
+  static const IconData bleachChlorineFilled = IconData(
+    0x10546,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "bleachNoChlorine"
   static const IconData bleachNoChlorine = IconData(
     0xf2f1,
@@ -4894,6 +5034,13 @@ class TablerIcons {
   static const IconData blur = IconData(
     0xef8c,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "blurFilled"
+  static const IconData blurFilled = IconData(
+    0x10545,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -5020,6 +5167,13 @@ class TablerIcons {
   static const IconData book2 = IconData(
     0xefc5,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "book2Filled"
+  static const IconData book2Filled = IconData(
+    0x10544,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -5674,6 +5828,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "boxFilled"
+  static const IconData boxFilled = IconData(
+    0x10542,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "boxMargin"
   static const IconData boxMargin = IconData(
     0xee0b,
@@ -5692,6 +5853,13 @@ class TablerIcons {
   static const IconData boxModel2 = IconData(
     0xef23,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "boxModel2Filled"
+  static const IconData boxModel2Filled = IconData(
+    0x10543,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -8894,6 +9062,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "brightness2Filled"
+  static const IconData brightness2Filled = IconData(
+    0x10541,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "brightnessAuto"
   static const IconData brightnessAuto = IconData(
     0xfd99,
@@ -8933,6 +9108,13 @@ class TablerIcons {
   static const IconData brightnessHalf = IconData(
     0xee1a,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "brightnessHalfFilled"
+  static const IconData brightnessHalfFilled = IconData(
+    0x10540,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -8985,6 +9167,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "browserCheckFilled"
+  static const IconData browserCheckFilled = IconData(
+    0x1053f,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "browserFilled"
+  static const IconData browserFilled = IconData(
+    0x1053d,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "browserMaximize"
   static const IconData browserMaximize = IconData(
     0x100b0,
@@ -9024,6 +9220,13 @@ class TablerIcons {
   static const IconData browserX = IconData(
     0xefd8,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "browserXFilled"
+  static const IconData browserXFilled = IconData(
+    0x1053e,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -9241,6 +9444,13 @@ class TablerIcons {
   static const IconData buildingCastle = IconData(
     0xed88,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "buildingCastleFilled"
+  static const IconData buildingCastleFilled = IconData(
+    0x1053c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -10126,6 +10336,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "cameraRotateFilled"
+  static const IconData cameraRotateFilled = IconData(
+    0x1053b,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "cameraSearch"
   static const IconData cameraSearch = IconData(
     0xf83f,
@@ -10137,6 +10354,13 @@ class TablerIcons {
   static const IconData cameraSelfie = IconData(
     0xee23,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cameraSelfieFilled"
+  static const IconData cameraSelfieFilled = IconData(
+    0x1053a,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -10424,6 +10648,13 @@ class TablerIcons {
   static const IconData carDoor = IconData(
     0x10250,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "carDoorFilled"
+  static const IconData carDoorFilled = IconData(
+    0x10539,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -11071,6 +11302,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "category2Filled"
+  static const IconData category2Filled = IconData(
+    0x10538,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "categoryFilled"
   static const IconData categoryFilled = IconData(
     0xfb2e,
@@ -11110,6 +11348,13 @@ class TablerIcons {
   static const IconData cellSignal1 = IconData(
     0xf083,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cellSignal1Filled"
+  static const IconData cellSignal1Filled = IconData(
+    0x10537,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -11372,10 +11617,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "chartDonut2Filled"
+  static const IconData chartDonut2Filled = IconData(
+    0x10536,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "chartDonut3"
   static const IconData chartDonut3 = IconData(
     0xee2d,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartDonut3Filled"
+  static const IconData chartDonut3Filled = IconData(
+    0x10535,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -11593,6 +11852,13 @@ class TablerIcons {
   static const IconData chartTreemap = IconData(
     0xf381,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartTreemapFilled"
+  static const IconData chartTreemapFilled = IconData(
+    0x10534,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -11946,6 +12212,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "chocolateFilled"
+  static const IconData chocolateFilled = IconData(
+    0x10533,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "christmasBall"
   static const IconData christmasBall = IconData(
     0xfd31,
@@ -12167,6 +12440,13 @@ class TablerIcons {
   static const IconData circleAsterisk = IconData(
     0x101ad,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circleAsteriskFilled"
+  static const IconData circleAsteriskFilled = IconData(
+    0x10532,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -12877,6 +13157,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circleHalf2Filled"
+  static const IconData circleHalf2Filled = IconData(
+    0x10531,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circleHalfVertical"
   static const IconData circleHalfVertical = IconData(
     0xee3e,
@@ -12888,6 +13175,13 @@ class TablerIcons {
   static const IconData circleHeart = IconData(
     0x102bf,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circleHeartFilled"
+  static const IconData circleHeartFilled = IconData(
+    0x10530,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -13283,6 +13577,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circleMinusFilled"
+  static const IconData circleMinusFilled = IconData(
+    0x1052f,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circleNumber0"
   static const IconData circleNumber0 = IconData(
     0xee34,
@@ -13465,6 +13766,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circlePauseFilled"
+  static const IconData circlePauseFilled = IconData(
+    0x1052e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circlePercentage"
   static const IconData circlePercentage = IconData(
     0xfd7b,
@@ -13483,6 +13791,13 @@ class TablerIcons {
   static const IconData circlePlay = IconData(
     0x102bd,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circlePlayFilled"
+  static const IconData circlePlayFilled = IconData(
+    0x1052d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -13511,6 +13826,13 @@ class TablerIcons {
   static const IconData circlePlusMinus = IconData(
     0x10205,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circlePlusMinusFilled"
+  static const IconData circlePlusMinusFilled = IconData(
+    0x1052c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -13570,10 +13892,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circleStopFilled"
+  static const IconData circleStopFilled = IconData(
+    0x1052b,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circleTriangle"
   static const IconData circleTriangle = IconData(
     0xf011,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circleTriangleFilled"
+  static const IconData circleTriangleFilled = IconData(
+    0x1052a,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -13952,6 +14288,13 @@ class TablerIcons {
   static const IconData clock24 = IconData(
     0xfc57,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "clock2Filled"
+  static const IconData clock2Filled = IconData(
+    0x10529,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -15110,6 +15453,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "componentsFilled"
+  static const IconData componentsFilled = IconData(
+    0x10528,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "componentsOff"
   static const IconData componentsOff = IconData(
     0xf0d6,
@@ -15275,6 +15625,13 @@ class TablerIcons {
   static const IconData cooker = IconData(
     0xf57a,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cookerFilled"
+  static const IconData cookerFilled = IconData(
+    0x10527,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -15593,6 +15950,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "creativeCommonsByFilled"
+  static const IconData creativeCommonsByFilled = IconData(
+    0x10526,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "creativeCommonsFilled"
+  static const IconData creativeCommonsFilled = IconData(
+    0x10521,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "creativeCommonsNc"
   static const IconData creativeCommonsNc = IconData(
     0xf220,
@@ -15600,10 +15971,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "creativeCommonsNcFilled"
+  static const IconData creativeCommonsNcFilled = IconData(
+    0x10525,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "creativeCommonsNd"
   static const IconData creativeCommonsNd = IconData(
     0xf221,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "creativeCommonsNdFilled"
+  static const IconData creativeCommonsNdFilled = IconData(
+    0x10524,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -15621,10 +16006,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "creativeCommonsSaFilled"
+  static const IconData creativeCommonsSaFilled = IconData(
+    0x10523,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "creativeCommonsZero"
   static const IconData creativeCommonsZero = IconData(
     0xf223,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "creativeCommonsZeroFilled"
+  static const IconData creativeCommonsZeroFilled = IconData(
+    0x10522,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -15919,6 +16318,13 @@ class TablerIcons {
   static const IconData cubeUnfolded = IconData(
     0xf61c,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cubeUnfoldedFilled"
+  static const IconData cubeUnfoldedFilled = IconData(
+    0x10520,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -16734,6 +17140,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "decagramFilled"
+  static const IconData decagramFilled = IconData(
+    0x1051f,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "decimal"
   static const IconData decimal = IconData(
     0xfa26,
@@ -16766,6 +17179,20 @@ class TablerIcons {
   static const IconData dentalBroken = IconData(
     0xf286,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "dentalBrokenFilled"
+  static const IconData dentalBrokenFilled = IconData(
+    0x1051e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "dentalFilled"
+  static const IconData dentalFilled = IconData(
+    0x1051d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -16811,6 +17238,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "device3dCameraFilled"
+  static const IconData device3dCameraFilled = IconData(
+    0x1051c,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "device3dLens"
   static const IconData device3dLens = IconData(
     0x1022c,
@@ -16832,10 +17266,31 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "deviceAirpodsCaseFilled"
+  static const IconData deviceAirpodsCaseFilled = IconData(
+    0x1051b,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "deviceAirpodsFilled"
+  static const IconData deviceAirpodsFilled = IconData(
+    0x1051a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "deviceAirtag"
   static const IconData deviceAirtag = IconData(
     0xfae6,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "deviceAirtagFilled"
+  static const IconData deviceAirtagFilled = IconData(
+    0x10519,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -17476,6 +17931,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "deviceIpadHorizontalFilled"
+  static const IconData deviceIpadHorizontalFilled = IconData(
+    0x10518,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "deviceIpadHorizontalFlame"
   static const IconData deviceIpadHorizontalFlame = IconData(
     0x10397,
@@ -17721,6 +18183,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "deviceMobileChargingFilled"
+  static const IconData deviceMobileChargingFilled = IconData(
+    0x10517,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "deviceMobileCheck"
   static const IconData deviceMobileCheck = IconData(
     0xf8af,
@@ -17844,6 +18313,13 @@ class TablerIcons {
   static const IconData deviceMobileRotated = IconData(
     0xecdb,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "deviceMobileRotatedFilled"
+  static const IconData deviceMobileRotatedFilled = IconData(
+    0x10516,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -17987,10 +18463,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "deviceScreenFilled"
+  static const IconData deviceScreenFilled = IconData(
+    0x10515,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "deviceSdCard"
   static const IconData deviceSdCard = IconData(
     0xf384,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "deviceSdCardFilled"
+  static const IconData deviceSdCardFilled = IconData(
+    0x10514,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -18043,6 +18533,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "deviceSim1Filled"
+  static const IconData deviceSim1Filled = IconData(
+    0x10513,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "deviceSim2"
   static const IconData deviceSim2 = IconData(
     0xf4b0,
@@ -18050,10 +18547,31 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "deviceSim2Filled"
+  static const IconData deviceSim2Filled = IconData(
+    0x10512,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "deviceSim3"
   static const IconData deviceSim3 = IconData(
     0xf4b1,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "deviceSim3Filled"
+  static const IconData deviceSim3Filled = IconData(
+    0x10511,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "deviceSimFilled"
+  static const IconData deviceSimFilled = IconData(
+    0x10510,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -19072,6 +19590,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "doorHangerFilled"
+  static const IconData doorHangerFilled = IconData(
+    0x1050f,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "doorOff"
   static const IconData doorOff = IconData(
     0xf11b,
@@ -19090,6 +19615,13 @@ class TablerIcons {
   static const IconData dotsCircleHorizontal = IconData(
     0xea91,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "dotsCircleHorizontalFilled"
+  static const IconData dotsCircleHorizontalFilled = IconData(
+    0x1050e,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -19681,6 +20213,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "emailStampFilled"
+  static const IconData emailStampFilled = IconData(
+    0x1050c,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "emergencyBed"
   static const IconData emergencyBed = IconData(
     0xef5d,
@@ -19692,6 +20231,13 @@ class TablerIcons {
   static const IconData empathize = IconData(
     0xf29b,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "empathizeFilled"
+  static const IconData empathizeFilled = IconData(
+    0x1050b,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -19734,6 +20280,13 @@ class TablerIcons {
   static const IconData ePassport = IconData(
     0xf4df,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "ePassportFilled"
+  static const IconData ePassportFilled = IconData(
+    0x1050d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -20395,6 +20948,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "fileAlertFilled"
+  static const IconData fileAlertFilled = IconData(
+    0x1050a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "fileAnalytics"
   static const IconData fileAnalytics = IconData(
     0xede7,
@@ -20416,6 +20976,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "fileArrowLeftFilled"
+  static const IconData fileArrowLeftFilled = IconData(
+    0x10509,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "fileArrowRight"
   static const IconData fileArrowRight = IconData(
     0xf034,
@@ -20423,10 +20990,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "fileArrowRightFilled"
+  static const IconData fileArrowRightFilled = IconData(
+    0x10508,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "fileBarcode"
   static const IconData fileBarcode = IconData(
     0xf035,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "fileBarcodeFilled"
+  static const IconData fileBarcodeFilled = IconData(
+    0x10507,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -20455,6 +21036,13 @@ class TablerIcons {
   static const IconData fileChart = IconData(
     0xf036,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "fileChartFilled"
+  static const IconData fileChartFilled = IconData(
+    0x10506,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -20644,6 +21232,13 @@ class TablerIcons {
   static const IconData fileExcel = IconData(
     0xfef3,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "fileExcelFilled"
+  static const IconData fileExcelFilled = IconData(
+    0x10505,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -20871,6 +21466,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "filePlusFilled"
+  static const IconData filePlusFilled = IconData(
+    0x10504,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "filePower"
   static const IconData filePower = IconData(
     0xf03a,
@@ -21022,6 +21624,13 @@ class TablerIcons {
   static const IconData fileSpreadsheet = IconData(
     0xf03e,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "fileSpreadsheetFilled"
+  static const IconData fileSpreadsheetFilled = IconData(
+    0x10503,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -21456,6 +22065,13 @@ class TablerIcons {
   static const IconData fileWord = IconData(
     0xfef2,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "fileWordFilled"
+  static const IconData fileWordFilled = IconData(
+    0x10502,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -22278,6 +22894,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "flipFlopsFilled"
+  static const IconData flipFlopsFilled = IconData(
+    0x10501,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "flipHorizontal"
   static const IconData flipHorizontal = IconData(
     0xeaa7,
@@ -22565,6 +23188,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "folderRootFilled"
+  static const IconData folderRootFilled = IconData(
+    0x10500,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "folders"
   static const IconData folders = IconData(
     0xeaae,
@@ -22677,6 +23307,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "footstepsFilled"
+  static const IconData footstepsFilled = IconData(
+    0x104ff,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "forbid"
   static const IconData forbid = IconData(
     0xebd5,
@@ -22761,10 +23398,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "freeRightsFilled"
+  static const IconData freeRightsFilled = IconData(
+    0x104fe,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "freezeColumn"
   static const IconData freezeColumn = IconData(
     0xfa63,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "freezeColumnFilled"
+  static const IconData freezeColumnFilled = IconData(
+    0x104fd,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -22782,10 +23433,31 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "freezeRowColumnFilled"
+  static const IconData freezeRowColumnFilled = IconData(
+    0x104fc,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "freezeRowFilled"
+  static const IconData freezeRowFilled = IconData(
+    0x104fb,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "fridge"
   static const IconData fridge = IconData(
     0xf1fa,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "fridgeFilled"
+  static const IconData fridgeFilled = IconData(
+    0x104fa,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -22814,6 +23486,13 @@ class TablerIcons {
   static const IconData frustum = IconData(
     0xfa9f,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "frustumFilled"
+  static const IconData frustumFilled = IconData(
+    0x104f9,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -22940,6 +23619,13 @@ class TablerIcons {
   static const IconData genderAgender = IconData(
     0xf0e1,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "genderAgenderFilled"
+  static const IconData genderAgenderFilled = IconData(
+    0x104f8,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -24455,6 +25141,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "hexagonalPyramidFilled"
+  static const IconData hexagonalPyramidFilled = IconData(
+    0x104f6,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "hexagonalPyramidOff"
   static const IconData hexagonalPyramidOff = IconData(
     0xfaa6,
@@ -24473,6 +25166,13 @@ class TablerIcons {
   static const IconData hexagonAsterisk = IconData(
     0x101ab,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "hexagonAsteriskFilled"
+  static const IconData hexagonAsteriskFilled = IconData(
+    0x104f7,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -25085,6 +25785,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "highlightFilled"
+  static const IconData highlightFilled = IconData(
+    0x104f5,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "highlightOff"
   static const IconData highlightOff = IconData(
     0xf144,
@@ -25393,6 +26100,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "horseshoeFilled"
+  static const IconData horseshoeFilled = IconData(
+    0x104f4,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "horseToy"
   static const IconData horseToy = IconData(
     0xf28a,
@@ -25421,10 +26135,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "hospitalFilled"
+  static const IconData hospitalFilled = IconData(
+    0x104f3,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "hotelService"
   static const IconData hotelService = IconData(
     0xef80,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "hotelServiceFilled"
+  static const IconData hotelServiceFilled = IconData(
+    0x104f2,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -25442,6 +26170,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "hourglassEmptyFilled"
+  static const IconData hourglassEmptyFilled = IconData(
+    0x104f1,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "hourglassFilled"
   static const IconData hourglassFilled = IconData(
     0xf756,
@@ -25456,10 +26191,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "hourglassHighFilled"
+  static const IconData hourglassHighFilled = IconData(
+    0x104f0,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "hourglassLow"
   static const IconData hourglassLow = IconData(
     0xf093,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "hourglassLowFilled"
+  static const IconData hourglassLowFilled = IconData(
+    0x104ef,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -25785,6 +26534,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "idBadgeFilled"
+  static const IconData idBadgeFilled = IconData(
+    0x104ee,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "idBadgeOff"
   static const IconData idBadgeOff = IconData(
     0xf3fd,
@@ -25831,6 +26587,13 @@ class TablerIcons {
   static const IconData inbox = IconData(
     0xeac4,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "inboxFilled"
+  static const IconData inboxFilled = IconData(
+    0x104ed,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -26209,6 +26972,13 @@ class TablerIcons {
   static const IconData irregularPolyhedron = IconData(
     0xfaab,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "irregularPolyhedronFilled"
+  static const IconData irregularPolyhedronFilled = IconData(
+    0x104ec,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -26702,6 +27472,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "layersDifferenceFilled"
+  static const IconData layersDifferenceFilled = IconData(
+    0x104eb,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "layersIntersect"
   static const IconData layersIntersect = IconData(
     0xeac9,
@@ -26755,6 +27532,13 @@ class TablerIcons {
   static const IconData layersUnion = IconData(
     0xeacb,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "layersUnionFilled"
+  static const IconData layersUnionFilled = IconData(
+    0x104ea,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -26940,6 +27724,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "layoutBottombarInactiveFilled"
+  static const IconData layoutBottombarInactiveFilled = IconData(
+    0x104e9,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "layoutCards"
   static const IconData layoutCards = IconData(
     0xec13,
@@ -26961,10 +27752,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "layoutCollageFilled"
+  static const IconData layoutCollageFilled = IconData(
+    0x104e8,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "layoutColumns"
   static const IconData layoutColumns = IconData(
     0xead4,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "layoutColumnsFilled"
+  static const IconData layoutColumnsFilled = IconData(
+    0x104e7,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -27122,6 +27927,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "layoutNavbarInactiveFilled"
+  static const IconData layoutNavbarInactiveFilled = IconData(
+    0x104e6,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "layoutOff"
   static const IconData layoutOff = IconData(
     0xf151,
@@ -27133,6 +27945,13 @@ class TablerIcons {
   static const IconData layoutRows = IconData(
     0xead8,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "layoutRowsFilled"
+  static const IconData layoutRowsFilled = IconData(
+    0x104e5,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -27154,6 +27973,13 @@ class TablerIcons {
   static const IconData layoutSidebarInactive = IconData(
     0xfd47,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "layoutSidebarInactiveFilled"
+  static const IconData layoutSidebarInactiveFilled = IconData(
+    0x104e4,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -27231,6 +28057,13 @@ class TablerIcons {
   static const IconData layoutSidebarRightInactive = IconData(
     0xfd48,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "layoutSidebarRightInactiveFilled"
+  static const IconData layoutSidebarRightInactiveFilled = IconData(
+    0x104e3,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -27318,10 +28151,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "lensConcaveFilled"
+  static const IconData lensConcaveFilled = IconData(
+    0x104e2,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "lensConvex"
   static const IconData lensConvex = IconData(
     0x102b8,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "lensConvexFilled"
+  static const IconData lensConvexFilled = IconData(
+    0x104e1,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -27749,6 +28596,13 @@ class TablerIcons {
   static const IconData libraryPhoto = IconData(
     0xfd4a,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "libraryPhotoFilled"
+  static const IconData libraryPhotoFilled = IconData(
+    0x104e0,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -28543,6 +29397,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "lockSquareFilled"
+  static const IconData lockSquareFilled = IconData(
+    0x104df,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "lockSquareRounded"
   static const IconData lockSquareRounded = IconData(
     0xf636,
@@ -29110,10 +29971,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "mapEastFilled"
+  static const IconData mapEastFilled = IconData(
+    0x104de,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "mapExclamation"
   static const IconData mapExclamation = IconData(
     0xfbcb,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "mapFilled"
+  static const IconData mapFilled = IconData(
+    0x104d9,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -29156,6 +30031,13 @@ class TablerIcons {
   static const IconData mapNorth = IconData(
     0xfc5e,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "mapNorthFilled"
+  static const IconData mapNorthFilled = IconData(
+    0x104dd,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -29334,6 +30216,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "mapPinsFilled"
+  static const IconData mapPinsFilled = IconData(
+    0x104dc,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "mapPinShare"
   static const IconData mapPinShare = IconData(
     0xf795,
@@ -29397,6 +30286,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "mapRouteFilled"
+  static const IconData mapRouteFilled = IconData(
+    0x104db,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "mapSearch"
   static const IconData mapSearch = IconData(
     0xef82,
@@ -29453,6 +30349,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "mapWestFilled"
+  static const IconData mapWestFilled = IconData(
+    0x104da,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "mapX"
   static const IconData mapX = IconData(
     0xfbd4,
@@ -29464,6 +30367,13 @@ class TablerIcons {
   static const IconData markdown = IconData(
     0xec41,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "markdownFilled"
+  static const IconData markdownFilled = IconData(
+    0x104d8,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -29506,6 +30416,13 @@ class TablerIcons {
   static const IconData mask = IconData(
     0xeeb0,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "maskFilled"
+  static const IconData maskFilled = IconData(
+    0x104d7,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -29880,6 +30797,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "medicalCrossCircleFilled"
+  static const IconData medicalCrossCircleFilled = IconData(
+    0x104d6,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "medicalCrossFilled"
   static const IconData medicalCrossFilled = IconData(
     0xf681,
@@ -29996,6 +30920,13 @@ class TablerIcons {
   static const IconData mesh = IconData(
     0x10201,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "meshFilled"
+  static const IconData meshFilled = IconData(
+    0x104d5,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -30461,6 +31392,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "messageDotsFilled"
+  static const IconData messageDotsFilled = IconData(
+    0x104d4,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "messageDown"
   static const IconData messageDown = IconData(
     0xf985,
@@ -30496,6 +31434,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "messageForwardFilled"
+  static const IconData messageForwardFilled = IconData(
+    0x104d3,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "messageHeart"
   static const IconData messageHeart = IconData(
     0xf987,
@@ -30514,6 +31459,13 @@ class TablerIcons {
   static const IconData messageLanguage = IconData(
     0xefae,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "messageLanguageFilled"
+  static const IconData messageLanguageFilled = IconData(
+    0x104d2,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -30563,6 +31515,13 @@ class TablerIcons {
   static const IconData messageReply = IconData(
     0xfd4d,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "messageReplyFilled"
+  static const IconData messageReplyFilled = IconData(
+    0x104d1,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31021,6 +31980,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodAnnoyed2Filled"
+  static const IconData moodAnnoyed2Filled = IconData(
+    0x104d0,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodAnnoyedFilled"
+  static const IconData moodAnnoyedFilled = IconData(
+    0x104cf,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodBitcoin"
   static const IconData moodBitcoin = IconData(
     0xff32,
@@ -31161,10 +32134,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodLookDownFilled"
+  static const IconData moodLookDownFilled = IconData(
+    0x104ce,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodLookLeft"
   static const IconData moodLookLeft = IconData(
     0xf2c5,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodLookLeftFilled"
+  static const IconData moodLookLeftFilled = IconData(
+    0x104cd,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31175,10 +32162,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodLookRightFilled"
+  static const IconData moodLookRightFilled = IconData(
+    0x104cc,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodLookUp"
   static const IconData moodLookUp = IconData(
     0xfd38,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodLookUpFilled"
+  static const IconData moodLookUpFilled = IconData(
+    0x104cb,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31200,6 +32201,13 @@ class TablerIcons {
   static const IconData moodNervous = IconData(
     0xef96,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodNervousFilled"
+  static const IconData moodNervousFilled = IconData(
+    0x104ca,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31259,10 +32267,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodSad2Filled"
+  static const IconData moodSad2Filled = IconData(
+    0x104c9,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodSadDizzy"
   static const IconData moodSadDizzy = IconData(
     0xf2e3,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodSadDizzyFilled"
+  static const IconData moodSadDizzyFilled = IconData(
+    0x104c8,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31277,6 +32299,13 @@ class TablerIcons {
   static const IconData moodSadSquint = IconData(
     0xf2e4,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodSadSquintFilled"
+  static const IconData moodSadSquintFilled = IconData(
+    0x104c7,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31301,6 +32330,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodSickFilled"
+  static const IconData moodSickFilled = IconData(
+    0x104c6,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodSilence"
   static const IconData moodSilence = IconData(
     0xf2e6,
@@ -31308,10 +32344,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodSilenceFilled"
+  static const IconData moodSilenceFilled = IconData(
+    0x104c5,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodSing"
   static const IconData moodSing = IconData(
     0xf2c7,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodSingFilled"
+  static const IconData moodSingFilled = IconData(
+    0x104c4,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31329,10 +32379,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodSmileBeamFilled"
+  static const IconData moodSmileBeamFilled = IconData(
+    0x104c3,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodSmileDizzy"
   static const IconData moodSmileDizzy = IconData(
     0xf2e8,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodSmileDizzyFilled"
+  static const IconData moodSmileDizzyFilled = IconData(
+    0x104c2,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31364,10 +32428,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodSurprisedFilled"
+  static const IconData moodSurprisedFilled = IconData(
+    0x104c1,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodTongue"
   static const IconData moodTongue = IconData(
     0xeb95,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodTongueFilled"
+  static const IconData moodTongueFilled = IconData(
+    0x104be,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31385,10 +32463,31 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moodTongueWink2Filled"
+  static const IconData moodTongueWink2Filled = IconData(
+    0x104c0,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodTongueWinkFilled"
+  static const IconData moodTongueWinkFilled = IconData(
+    0x104bf,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moodUnamused"
   static const IconData moodUnamused = IconData(
     0xf2eb,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodUnamusedFilled"
+  static const IconData moodUnamusedFilled = IconData(
+    0x104bd,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31410,6 +32509,20 @@ class TablerIcons {
   static const IconData moodWink2 = IconData(
     0xf2ec,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodWink2Filled"
+  static const IconData moodWink2Filled = IconData(
+    0x104bc,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodWinkFilled"
+  static const IconData moodWinkFilled = IconData(
+    0x104bb,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31438,6 +32551,13 @@ class TablerIcons {
   static const IconData moodXd = IconData(
     0xf2ef,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moodXdFilled"
+  static const IconData moodXdFilled = IconData(
+    0x104ba,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -31539,6 +32659,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "mouse2Filled"
+  static const IconData mouse2Filled = IconData(
+    0x104b9,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "mouseFilled"
   static const IconData mouseFilled = IconData(
     0xfb2f,
@@ -31560,10 +32687,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moustacheFilled"
+  static const IconData moustacheFilled = IconData(
+    0x104b8,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "movie"
   static const IconData movie = IconData(
     0xeafa,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "movieFilled"
+  static const IconData movieFilled = IconData(
+    0x104b7,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -32043,6 +33184,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "needleFilled"
+  static const IconData needleFilled = IconData(
+    0x104b6,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "needleThread"
   static const IconData needleThread = IconData(
     0xf507,
@@ -32092,6 +33240,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "nfcFilled"
+  static const IconData nfcFilled = IconData(
+    0x104b5,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "nfcOff"
   static const IconData nfcOff = IconData(
     0xf168,
@@ -32106,10 +33261,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "noCopyrightFilled"
+  static const IconData noCopyrightFilled = IconData(
+    0x104b4,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "noCreativeCommons"
   static const IconData noCreativeCommons = IconData(
     0xefba,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "noCreativeCommonsFilled"
+  static const IconData noCreativeCommonsFilled = IconData(
+    0x104b3,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -32120,10 +33289,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "noDerivativesFilled"
+  static const IconData noDerivativesFilled = IconData(
+    0x104b2,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "noiseReduction"
   static const IconData noiseReduction = IconData(
     0x10263,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "noiseReductionFilled"
+  static const IconData noiseReductionFilled = IconData(
+    0x104b1,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -32173,6 +33356,13 @@ class TablerIcons {
   static const IconData notes = IconData(
     0xeb6e,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "notesFilled"
+  static const IconData notesFilled = IconData(
+    0x104b0,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33030,6 +34220,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "nutFilled"
+  static const IconData nutFilled = IconData(
+    0x104af,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "objectScan"
   static const IconData objectScan = IconData(
     0xfef1,
@@ -33149,6 +34346,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "olympicTorchFilled"
+  static const IconData olympicTorchFilled = IconData(
+    0x104ae,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "om"
   static const IconData om = IconData(
     0xf58d,
@@ -33167,6 +34371,13 @@ class TablerIcons {
   static const IconData opacity = IconData(
     0x102cb,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "opacityFilled"
+  static const IconData opacityFilled = IconData(
+    0x104ad,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33202,6 +34413,13 @@ class TablerIcons {
   static const IconData outbound = IconData(
     0xf249,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "outboundFilled"
+  static const IconData outboundFilled = IconData(
+    0x104ac,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33258,6 +34476,13 @@ class TablerIcons {
   static const IconData packageExport = IconData(
     0xf07a,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "packageFilled"
+  static const IconData packageFilled = IconData(
+    0x104ab,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33562,6 +34787,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "peaceFilled"
+  static const IconData peaceFilled = IconData(
+    0x104aa,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pencil"
   static const IconData pencil = IconData(
     0xeb04,
@@ -33587,6 +34819,13 @@ class TablerIcons {
   static const IconData pencilCancel = IconData(
     0xfbfe,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pencilCancelFilled"
+  static const IconData pencilCancelFilled = IconData(
+    0x104a9,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33695,6 +34934,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pencilPinFilled"
+  static const IconData pencilPinFilled = IconData(
+    0x104a8,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pencilPlus"
   static const IconData pencilPlus = IconData(
     0xf1ec,
@@ -33734,6 +34980,13 @@ class TablerIcons {
   static const IconData pencilSpark = IconData(
     0x1033f,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pencilSparkFilled"
+  static const IconData pencilSparkFilled = IconData(
+    0x104a7,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33828,10 +35081,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pentagonNumber0Filled"
+  static const IconData pentagonNumber0Filled = IconData(
+    0x104a6,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pentagonNumber1"
   static const IconData pentagonNumber1 = IconData(
     0xfc7f,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pentagonNumber1Filled"
+  static const IconData pentagonNumber1Filled = IconData(
+    0x104a5,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33842,10 +35109,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pentagonNumber2Filled"
+  static const IconData pentagonNumber2Filled = IconData(
+    0x104a4,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pentagonNumber3"
   static const IconData pentagonNumber3 = IconData(
     0xfc81,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pentagonNumber3Filled"
+  static const IconData pentagonNumber3Filled = IconData(
+    0x104a3,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33856,10 +35137,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pentagonNumber4Filled"
+  static const IconData pentagonNumber4Filled = IconData(
+    0x104a2,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pentagonNumber5"
   static const IconData pentagonNumber5 = IconData(
     0xfc83,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pentagonNumber5Filled"
+  static const IconData pentagonNumber5Filled = IconData(
+    0x104a1,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33870,10 +35165,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pentagonNumber6Filled"
+  static const IconData pentagonNumber6Filled = IconData(
+    0x104a0,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pentagonNumber7"
   static const IconData pentagonNumber7 = IconData(
     0xfc85,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pentagonNumber7Filled"
+  static const IconData pentagonNumber7Filled = IconData(
+    0x1049f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33884,10 +35193,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pentagonNumber8Filled"
+  static const IconData pentagonNumber8Filled = IconData(
+    0x1049e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pentagonNumber9"
   static const IconData pentagonNumber9 = IconData(
     0xfc87,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pentagonNumber9Filled"
+  static const IconData pentagonNumber9Filled = IconData(
+    0x1049d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -33909,6 +35232,13 @@ class TablerIcons {
   static const IconData pentagonX = IconData(
     0xfc88,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pentagonXFilled"
+  static const IconData pentagonXFilled = IconData(
+    0x1049c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -34056,6 +35386,13 @@ class TablerIcons {
   static const IconData perspective = IconData(
     0xeebd,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "perspectiveFilled"
+  static const IconData perspectiveFilled = IconData(
+    0x1049b,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -34262,6 +35599,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "photoCircleFilled"
+  static const IconData photoCircleFilled = IconData(
+    0x1049a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "photoCircleMinus"
   static const IconData photoCircleMinus = IconData(
     0xfc62,
@@ -34360,6 +35704,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "photoHexagonFilled"
+  static const IconData photoHexagonFilled = IconData(
+    0x10499,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "photoKey"
   static const IconData photoKey = IconData(
     0x102df,
@@ -34392,6 +35743,13 @@ class TablerIcons {
   static const IconData photoPentagon = IconData(
     0xfc4c,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "photoPentagonFilled"
+  static const IconData photoPentagonFilled = IconData(
+    0x10498,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -34479,6 +35837,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "photoSquareRoundedFilled"
+  static const IconData photoSquareRoundedFilled = IconData(
+    0x10497,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "photoStar"
   static const IconData photoStar = IconData(
     0xf366,
@@ -34525,6 +35890,13 @@ class TablerIcons {
   static const IconData piano = IconData(
     0xfad3,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pianoFilled"
+  static const IconData pianoFilled = IconData(
+    0x10496,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -34661,10 +36033,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pillowFilled"
+  static const IconData pillowFilled = IconData(
+    0x10495,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pills"
   static const IconData pills = IconData(
     0xef66,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pillsFilled"
+  static const IconData pillsFilled = IconData(
+    0x10494,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -35312,10 +36698,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "playstationCircleFilled"
+  static const IconData playstationCircleFilled = IconData(
+    0x10493,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "playstationSquare"
   static const IconData playstationSquare = IconData(
     0xf2ae,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "playstationSquareFilled"
+  static const IconData playstationSquareFilled = IconData(
+    0x10492,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -35326,10 +36726,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "playstationTriangleFilled"
+  static const IconData playstationTriangleFilled = IconData(
+    0x10491,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "playstationX"
   static const IconData playstationX = IconData(
     0xf2b0,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "playstationXFilled"
+  static const IconData playstationXFilled = IconData(
+    0x10490,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -35449,6 +36863,13 @@ class TablerIcons {
   static const IconData pointer2 = IconData(
     0x10261,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "pointer2Filled"
+  static const IconData pointer2Filled = IconData(
+    0x1048f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -35655,6 +37076,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pokeballFilled"
+  static const IconData pokeballFilled = IconData(
+    0x1048e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pokeballOff"
   static const IconData pokeballOff = IconData(
     0xf41c,
@@ -35743,6 +37171,13 @@ class TablerIcons {
   static const IconData premiumRights = IconData(
     0xefbd,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "premiumRightsFilled"
+  static const IconData premiumRightsFilled = IconData(
+    0x1048d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -35939,6 +37374,13 @@ class TablerIcons {
   static const IconData puzzle2 = IconData(
     0xef83,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "puzzle2Filled"
+  static const IconData puzzle2Filled = IconData(
+    0x1048c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -36159,10 +37601,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rating12PlusFilled"
+  static const IconData rating12PlusFilled = IconData(
+    0x1048b,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rating14Plus"
   static const IconData rating14Plus = IconData(
     0xf267,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rating14PlusFilled"
+  static const IconData rating14PlusFilled = IconData(
+    0x1048a,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -36173,6 +37629,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rating16PlusFilled"
+  static const IconData rating16PlusFilled = IconData(
+    0x10489,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rating18Plus"
   static const IconData rating18Plus = IconData(
     0xf269,
@@ -36180,10 +37643,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rating18PlusFilled"
+  static const IconData rating18PlusFilled = IconData(
+    0x10488,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rating21Plus"
   static const IconData rating21Plus = IconData(
     0xf26a,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rating21PlusFilled"
+  static const IconData rating21PlusFilled = IconData(
+    0x10487,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -36215,10 +37692,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "receipt2Filled"
+  static const IconData receipt2Filled = IconData(
+    0x10486,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "receiptBitcoin"
   static const IconData receiptBitcoin = IconData(
     0xfd66,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "receiptBitcoinFilled"
+  static const IconData receiptBitcoinFilled = IconData(
+    0x10485,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -36282,6 +37773,13 @@ class TablerIcons {
   static const IconData receiptRefund = IconData(
     0xedfc,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "receiptRefundFilled"
+  static const IconData receiptRefundFilled = IconData(
+    0x10484,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -36376,10 +37874,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rectangleRoundedBottomFilled"
+  static const IconData rectangleRoundedBottomFilled = IconData(
+    0x10483,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rectangleRoundedTop"
   static const IconData rectangleRoundedTop = IconData(
     0xfaee,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rectangleRoundedTopFilled"
+  static const IconData rectangleRoundedTopFilled = IconData(
+    0x10482,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -36866,6 +38378,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "roadSignFilled"
+  static const IconData roadSignFilled = IconData(
+    0x10481,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "robot"
   static const IconData robot = IconData(
     0xf00b,
@@ -36936,6 +38455,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rollerSkatingFilled"
+  static const IconData rollerSkatingFilled = IconData(
+    0x10480,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rosette"
   static const IconData rosette = IconData(
     0xf599,
@@ -36947,6 +38473,13 @@ class TablerIcons {
   static const IconData rosetteAsterisk = IconData(
     0x101a8,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rosetteAsteriskFilled"
+  static const IconData rosetteAsteriskFilled = IconData(
+    0x1047f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37006,10 +38539,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rosetteNumber0Filled"
+  static const IconData rosetteNumber0Filled = IconData(
+    0x1047e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rosetteNumber1"
   static const IconData rosetteNumber1 = IconData(
     0xf590,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rosetteNumber1Filled"
+  static const IconData rosetteNumber1Filled = IconData(
+    0x1047d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37020,10 +38567,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rosetteNumber2Filled"
+  static const IconData rosetteNumber2Filled = IconData(
+    0x1047c,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rosetteNumber3"
   static const IconData rosetteNumber3 = IconData(
     0xf592,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rosetteNumber3Filled"
+  static const IconData rosetteNumber3Filled = IconData(
+    0x1047b,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37034,10 +38595,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rosetteNumber4Filled"
+  static const IconData rosetteNumber4Filled = IconData(
+    0x1047a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rosetteNumber5"
   static const IconData rosetteNumber5 = IconData(
     0xf594,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rosetteNumber5Filled"
+  static const IconData rosetteNumber5Filled = IconData(
+    0x10479,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37048,10 +38623,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rosetteNumber6Filled"
+  static const IconData rosetteNumber6Filled = IconData(
+    0x10478,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rosetteNumber7"
   static const IconData rosetteNumber7 = IconData(
     0xf596,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rosetteNumber7Filled"
+  static const IconData rosetteNumber7Filled = IconData(
+    0x10477,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37062,10 +38651,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rosetteNumber8Filled"
+  static const IconData rosetteNumber8Filled = IconData(
+    0x10476,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rosetteNumber9"
   static const IconData rosetteNumber9 = IconData(
     0xf598,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rosetteNumber9Filled"
+  static const IconData rosetteNumber9Filled = IconData(
+    0x10475,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37279,6 +38882,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "ruler2Filled"
+  static const IconData ruler2Filled = IconData(
+    0x10474,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "ruler2Off"
   static const IconData ruler2Off = IconData(
     0xf195,
@@ -37290,6 +38900,20 @@ class TablerIcons {
   static const IconData ruler3 = IconData(
     0xf290,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "ruler3Filled"
+  static const IconData ruler3Filled = IconData(
+    0x10473,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "rulerFilled"
+  static const IconData rulerFilled = IconData(
+    0x10472,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37437,6 +39061,13 @@ class TablerIcons {
   static const IconData scaleOutline = IconData(
     0xef53,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "scaleOutlineFilled"
+  static const IconData scaleOutlineFilled = IconData(
+    0x10471,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37713,6 +39344,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "secretPhrasesFilled"
+  static const IconData secretPhrasesFilled = IconData(
+    0x10470,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "section"
   static const IconData section = IconData(
     0xeed5,
@@ -37797,6 +39435,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "selectFilled"
+  static const IconData selectFilled = IconData(
+    0x1046f,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "selector"
   static const IconData selector = IconData(
     0xeb1d,
@@ -37822,6 +39467,13 @@ class TablerIcons {
   static const IconData send2 = IconData(
     0xfd5d,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "send2Filled"
+  static const IconData send2Filled = IconData(
+    0x1046e,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37881,6 +39533,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "server2Filled"
+  static const IconData server2Filled = IconData(
+    0x1046d,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "serverBolt"
   static const IconData serverBolt = IconData(
     0xf320,
@@ -37892,6 +39551,13 @@ class TablerIcons {
   static const IconData serverCog = IconData(
     0xf321,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "serverFilled"
+  static const IconData serverFilled = IconData(
+    0x1046c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -37937,6 +39603,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "settings2Filled"
+  static const IconData settings2Filled = IconData(
+    0x1046b,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "settingsAi"
   static const IconData settingsAi = IconData(
     0x101a7,
@@ -37944,10 +39617,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "settingsAiFilled"
+  static const IconData settingsAiFilled = IconData(
+    0x1046a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "settingsAutomation"
   static const IconData settingsAutomation = IconData(
     0xeed6,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "settingsAutomationFilled"
+  static const IconData settingsAutomationFilled = IconData(
+    0x10469,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -38126,6 +39813,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "shadowFilled"
+  static const IconData shadowFilled = IconData(
+    0x10468,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "shadowOff"
   static const IconData shadowOff = IconData(
     0xeed7,
@@ -38179,6 +39873,13 @@ class TablerIcons {
   static const IconData share3 = IconData(
     0xf7bd,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "share3Filled"
+  static const IconData share3Filled = IconData(
+    0x10467,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -38249,6 +39950,13 @@ class TablerIcons {
   static const IconData shieldChevron = IconData(
     0xef9b,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "shieldChevronFilled"
+  static const IconData shieldChevronFilled = IconData(
+    0x10466,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -38473,6 +40181,13 @@ class TablerIcons {
   static const IconData shirtSport = IconData(
     0xf26c,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "shirtSportFilled"
+  static const IconData shirtSportFilled = IconData(
+    0x10465,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -39043,10 +40758,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "skewXFilled"
+  static const IconData skewXFilled = IconData(
+    0x10464,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "skewY"
   static const IconData skewY = IconData(
     0xfd3c,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "skewYFilled"
+  static const IconData skewYFilled = IconData(
+    0x10463,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -39061,6 +40790,13 @@ class TablerIcons {
   static const IconData skull = IconData(
     0xf292,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "skullFilled"
+  static const IconData skullFilled = IconData(
+    0x10462,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -39092,6 +40828,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "sliceFilled"
+  static const IconData sliceFilled = IconData(
+    0x10461,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "slideshow"
   static const IconData slideshow = IconData(
     0xebc9,
@@ -39103,6 +40846,13 @@ class TablerIcons {
   static const IconData smartHome = IconData(
     0xecde,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "smartHomeFilled"
+  static const IconData smartHomeFilled = IconData(
+    0x10460,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -39498,6 +41248,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "sparkle2Filled"
+  static const IconData sparkle2Filled = IconData(
+    0x1045f,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "sparkleFilled"
+  static const IconData sparkleFilled = IconData(
+    0x1045e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "sparkleHighlight"
   static const IconData sparkleHighlight = IconData(
     0x1025a,
@@ -39572,6 +41336,20 @@ class TablerIcons {
   static const IconData sphere2 = IconData(
     0x10258,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "sphere2Filled"
+  static const IconData sphere2Filled = IconData(
+    0x1045d,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "sphereFilled"
+  static const IconData sphereFilled = IconData(
+    0x1045c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -40128,6 +41906,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "squareForbid2Filled"
+  static const IconData squareForbid2Filled = IconData(
+    0x1045b,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareForbidFilled"
+  static const IconData squareForbidFilled = IconData(
+    0x1045a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "squareHalf"
   static const IconData squareHalf = IconData(
     0xeffb,
@@ -40135,10 +41927,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "squareHalfFilled"
+  static const IconData squareHalfFilled = IconData(
+    0x10459,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "squareKey"
   static const IconData squareKey = IconData(
     0xf638,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareKeyFilled"
+  static const IconData squareKeyFilled = IconData(
+    0x10458,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -40681,6 +42487,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "squarePercentageFilled"
+  static const IconData squarePercentageFilled = IconData(
+    0x10457,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "squarePlus"
   static const IconData squarePlus = IconData(
     0xeb2a,
@@ -40692,6 +42505,13 @@ class TablerIcons {
   static const IconData squarePlus2 = IconData(
     0xfc96,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squarePlusFilled"
+  static const IconData squarePlusFilled = IconData(
+    0x10456,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -40723,6 +42543,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "squareRotatedAsteriskFilled"
+  static const IconData squareRotatedAsteriskFilled = IconData(
+    0x10455,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "squareRotatedFilled"
   static const IconData squareRotatedFilled = IconData(
     0xf6a4,
@@ -40741,6 +42568,20 @@ class TablerIcons {
   static const IconData squareRotatedForbid2 = IconData(
     0xf01b,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareRotatedForbid2Filled"
+  static const IconData squareRotatedForbid2Filled = IconData(
+    0x10454,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareRotatedForbidFilled"
+  static const IconData squareRotatedForbidFilled = IconData(
+    0x10453,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -41479,6 +43320,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "squareRoundedPercentageFilled"
+  static const IconData squareRoundedPercentageFilled = IconData(
+    0x10452,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "squareRoundedPlus"
   static const IconData squareRoundedPlus = IconData(
     0xf63f,
@@ -41990,6 +43838,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "subtitlesFilled"
+  static const IconData subtitlesFilled = IconData(
+    0x10451,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "subtitlesOff"
   static const IconData subtitlesOff = IconData(
     0x101a2,
@@ -42340,6 +44195,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "tableColumnFilled"
+  static const IconData tableColumnFilled = IconData(
+    0x10450,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "tableDashed"
   static const IconData tableDashed = IconData(
     0x100ba,
@@ -42449,6 +44311,13 @@ class TablerIcons {
   static const IconData tableRow = IconData(
     0xfb00,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "tableRowFilled"
+  static const IconData tableRowFilled = IconData(
+    0x1044f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -42641,10 +44510,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "tagsChevronDownFilled"
+  static const IconData tagsChevronDownFilled = IconData(
+    0x1044d,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "tagsChevronLeft"
   static const IconData tagsChevronLeft = IconData(
     0x10285,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "tagsChevronLeftFilled"
+  static const IconData tagsChevronLeftFilled = IconData(
+    0x1044c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -42655,10 +44538,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "tagsChevronRightFilled"
+  static const IconData tagsChevronRightFilled = IconData(
+    0x1044b,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "tagsChevronUp"
   static const IconData tagsChevronUp = IconData(
     0x10283,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "tagsChevronUpFilled"
+  static const IconData tagsChevronUpFilled = IconData(
+    0x1044a,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -42701,6 +44598,13 @@ class TablerIcons {
   static const IconData tagStarred = IconData(
     0xfc99,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "tagStarredFilled"
+  static const IconData tagStarredFilled = IconData(
+    0x1044e,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -42788,6 +44692,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "targetFilled"
+  static const IconData targetFilled = IconData(
+    0x10449,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "targetOff"
   static const IconData targetOff = IconData(
     0xf1ad,
@@ -42809,10 +44720,31 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "taxEuroFilled"
+  static const IconData taxEuroFilled = IconData(
+    0x10448,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "taxFilled"
+  static const IconData taxFilled = IconData(
+    0x10446,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "taxPound"
   static const IconData taxPound = IconData(
     0xfeef,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "taxPoundFilled"
+  static const IconData taxPoundFilled = IconData(
+    0x10447,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -42855,6 +44787,13 @@ class TablerIcons {
   static const IconData temperatureFahrenheit = IconData(
     0xeb37,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "temperatureFilled"
+  static const IconData temperatureFilled = IconData(
+    0x10445,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -42960,6 +44899,13 @@ class TablerIcons {
   static const IconData terminal2 = IconData(
     0xebef,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "terminal2Filled"
+  static const IconData terminal2Filled = IconData(
+    0x10444,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -43376,6 +45322,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "timeDuration60Filled"
+  static const IconData timeDuration60Filled = IconData(
+    0x10443,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "timeDuration90"
   static const IconData timeDuration90 = IconData(
     0xfadb,
@@ -43537,6 +45490,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "toolFilled"
+  static const IconData toolFilled = IconData(
+    0x10442,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "tools"
   static const IconData tools = IconData(
     0xebca,
@@ -43604,6 +45564,13 @@ class TablerIcons {
   static const IconData tooltip = IconData(
     0xf2dd,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "tooltipFilled"
+  static const IconData tooltipFilled = IconData(
+    0x10441,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -43726,6 +45693,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "towerFilled"
+  static const IconData towerFilled = IconData(
+    0x10440,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "towerOff"
   static const IconData towerOff = IconData(
     0xf2ca,
@@ -43772,6 +45746,13 @@ class TablerIcons {
   static const IconData trafficLights = IconData(
     0xed39,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "trafficLightsFilled"
+  static const IconData trafficLightsFilled = IconData(
+    0x1043f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -44027,6 +46008,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "treasureChestFilled"
+  static const IconData treasureChestFilled = IconData(
+    0x1043e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "tree"
   static const IconData tree = IconData(
     0xef01,
@@ -44146,6 +46134,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "triangleMinusFilled"
+  static const IconData triangleMinusFilled = IconData(
+    0x1043d,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "triangleOff"
   static const IconData triangleOff = IconData(
     0xef02,
@@ -44164,6 +46159,13 @@ class TablerIcons {
   static const IconData trianglePlus2 = IconData(
     0xfc9c,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "trianglePlusFilled"
+  static const IconData trianglePlusFilled = IconData(
+    0x1043c,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -44304,6 +46306,13 @@ class TablerIcons {
   static const IconData typeface = IconData(
     0xfdab,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "typefaceFilled"
+  static const IconData typefaceFilled = IconData(
+    0x1043b,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -44594,6 +46603,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "userPentagonFilled"
+  static const IconData userPentagonFilled = IconData(
+    0x1043a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "userPin"
   static const IconData userPin = IconData(
     0xf7ce,
@@ -44769,10 +46785,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "userSquareFilled"
+  static const IconData userSquareFilled = IconData(
+    0x10438,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "userSquareRounded"
   static const IconData userSquareRounded = IconData(
     0xfc50,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "userSquareRoundedFilled"
+  static const IconData userSquareRoundedFilled = IconData(
+    0x10439,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -44874,6 +46904,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "uxCircleFilled"
+  static const IconData uxCircleFilled = IconData(
+    0x10437,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "vaccine"
   static const IconData vaccine = IconData(
     0xef04,
@@ -44909,6 +46946,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "vacuumCleanerFilled"
+  static const IconData vacuumCleanerFilled = IconData(
+    0x10436,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "variable"
   static const IconData variable = IconData(
     0xef05,
@@ -44941,6 +46985,13 @@ class TablerIcons {
   static const IconData vault = IconData(
     0x1027d,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "vaultFilled"
+  static const IconData vaultFilled = IconData(
+    0x10435,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45119,6 +47170,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "viewfinderFilled"
+  static const IconData viewfinderFilled = IconData(
+    0x10434,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "viewfinderOff"
   static const IconData viewfinderOff = IconData(
     0xf1c2,
@@ -45158,6 +47216,13 @@ class TablerIcons {
   static const IconData vignette = IconData(
     0x10256,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "vignetteFilled"
+  static const IconData vignetteFilled = IconData(
+    0x10433,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45224,6 +47289,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "vocabularyFilled"
+  static const IconData vocabularyFilled = IconData(
+    0x10432,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "vocabularyOff"
   static const IconData vocabularyOff = IconData(
     0xf43b,
@@ -45280,6 +47352,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "volume4Filled"
+  static const IconData volume4Filled = IconData(
+    0x10431,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "volumeOff"
   static const IconData volumeOff = IconData(
     0xf1c3,
@@ -45322,6 +47401,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "wallFilled"
+  static const IconData wallFilled = IconData(
+    0x10430,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "wallOff"
   static const IconData wallOff = IconData(
     0xf43c,
@@ -45347,6 +47433,13 @@ class TablerIcons {
   static const IconData wand = IconData(
     0xebcb,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "wandFilled"
+  static const IconData wandFilled = IconData(
+    0x1042f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45378,10 +47471,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "washDry1Filled"
+  static const IconData washDry1Filled = IconData(
+    0x1042e,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "washDry2"
   static const IconData washDry2 = IconData(
     0xf2fb,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "washDry2Filled"
+  static const IconData washDry2Filled = IconData(
+    0x1042d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45392,10 +47499,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "washDry3Filled"
+  static const IconData washDry3Filled = IconData(
+    0x1042c,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "washDryA"
   static const IconData washDryA = IconData(
     0xf2fd,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "washDryAFilled"
+  static const IconData washDryAFilled = IconData(
+    0x1042b,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45420,10 +47541,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "washDryDipFilled"
+  static const IconData washDryDipFilled = IconData(
+    0x1042a,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "washDryF"
   static const IconData washDryF = IconData(
     0xf2ff,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "washDryFFilled"
+  static const IconData washDryFFilled = IconData(
+    0x10429,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45434,10 +47569,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "washDryFlatFilled"
+  static const IconData washDryFlatFilled = IconData(
+    0x10428,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "washDryHang"
   static const IconData washDryHang = IconData(
     0xf300,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "washDryHangFilled"
+  static const IconData washDryHangFilled = IconData(
+    0x10427,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45455,6 +47604,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "washDryPFilled"
+  static const IconData washDryPFilled = IconData(
+    0x10426,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "washDryShade"
   static const IconData washDryShade = IconData(
     0xf303,
@@ -45462,10 +47618,24 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "washDryShadeFilled"
+  static const IconData washDryShadeFilled = IconData(
+    0x10425,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "washDryW"
   static const IconData washDryW = IconData(
     0xf322,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "washDryWFilled"
+  static const IconData washDryWFilled = IconData(
+    0x10424,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45494,6 +47664,13 @@ class TablerIcons {
   static const IconData washMachine = IconData(
     0xf25e,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "washMachineFilled"
+  static const IconData washMachineFilled = IconData(
+    0x10423,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45557,6 +47734,13 @@ class TablerIcons {
   static const IconData washTumbleDry = IconData(
     0xf30f,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "washTumbleDryFilled"
+  static const IconData washTumbleDryFilled = IconData(
+    0x10422,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45665,6 +47849,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "wheelFilled"
+  static const IconData wheelFilled = IconData(
+    0x10421,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "whirl"
   static const IconData whirl = IconData(
     0xf51d,
@@ -45760,6 +47951,13 @@ class TablerIcons {
   static const IconData window = IconData(
     0xef06,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "windowFilled"
+  static const IconData windowFilled = IconData(
+    0x10420,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -45935,6 +48133,13 @@ class TablerIcons {
   static const IconData worldLatitude = IconData(
     0xed2e,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "worldLatitudeFilled"
+  static const IconData worldLatitudeFilled = IconData(
+    0x1041f,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -46187,6 +48392,13 @@ class TablerIcons {
   static const IconData xMark = IconData(
     0x10220,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "xMarkFilled"
+  static const IconData xMarkFilled = IconData(
+    0x1041e,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -46551,6 +48763,13 @@ class TablerIcons {
   static const IconData zsh = IconData(
     0x102c7,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "zshFilled"
+  static const IconData zshFilled = IconData(
+    0x1041d,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
