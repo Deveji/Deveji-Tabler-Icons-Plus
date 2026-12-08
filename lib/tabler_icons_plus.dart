@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.55.0
-// Icons: 6965 (5589 outline + 1376 filled)
+// Source: @tabler/icons-webfont v3.56.0
+// Icons: 6983 (5607 outline + 1376 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.55.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.56.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 6965 icons from [Tabler Icons](https://tabler.io/icons) v3.55.0.
+/// Contains 6983 icons from [Tabler Icons](https://tabler.io/icons) v3.56.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -5989,6 +5989,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "bracesIf"
+  static const IconData bracesIf = IconData(
+    0x1056b,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "bracesOff"
   static const IconData bracesOff = IconData(
     0xf0bf,
@@ -6251,6 +6258,13 @@ class TablerIcons {
   /// Tabler icon: "brandAnsible"
   static const IconData brandAnsible = IconData(
     0xfa70,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "brandAnthropic"
+  static const IconData brandAnthropic = IconData(
+    0x1056a,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -6570,6 +6584,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "brandClaude"
+  static const IconData brandClaude = IconData(
+    0x10569,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "brandCloudflare"
   static const IconData brandCloudflare = IconData(
     0xfa4e,
@@ -6594,6 +6615,13 @@ class TablerIcons {
   /// Tabler icon: "brandCodesandbox"
   static const IconData brandCodesandbox = IconData(
     0xed6a,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "brandCohere"
+  static const IconData brandCohere = IconData(
+    0x10568,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -6734,6 +6762,13 @@ class TablerIcons {
   /// Tabler icon: "brandDebian"
   static const IconData brandDebian = IconData(
     0xef57,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "brandDeepseek"
+  static const IconData brandDeepseek = IconData(
+    0x10567,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -7158,6 +7193,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "brandGoogleGemini"
+  static const IconData brandGoogleGemini = IconData(
+    0x10566,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "brandGoogleHome"
   static const IconData brandGoogleHome = IconData(
     0xf601,
@@ -7228,6 +7270,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "brandGrok"
+  static const IconData brandGrok = IconData(
+    0x10565,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "brandGuardian"
   static const IconData brandGuardian = IconData(
     0xf4fb,
@@ -7280,6 +7329,13 @@ class TablerIcons {
   /// Tabler icon: "brandHtml5"
   static const IconData brandHtml5 = IconData(
     0xed6c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "brandHuggingFace"
+  static const IconData brandHuggingFace = IconData(
+    0x10564,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -7560,6 +7616,13 @@ class TablerIcons {
   /// Tabler icon: "brandMetabrainz"
   static const IconData brandMetabrainz = IconData(
     0xff12,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "brandMidjourney"
+  static const IconData brandMidjourney = IconData(
+    0x10563,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -7970,6 +8033,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "brandQwen"
+  static const IconData brandQwen = IconData(
+    0x10562,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "brandRadixUi"
   static const IconData brandRadixUi = IconData(
     0xf790,
@@ -8205,6 +8275,13 @@ class TablerIcons {
   static const IconData brandSpotifyFilled = IconData(
     0xfe86,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "brandStabilityAi"
+  static const IconData brandStabilityAi = IconData(
+    0x10561,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
@@ -13864,6 +13941,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circlesDots"
+  static const IconData circlesDots = IconData(
+    0x10560,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circlesFilled"
   static const IconData circlesFilled = IconData(
     0xf672,
@@ -14035,6 +14119,13 @@ class TablerIcons {
   /// Tabler icon: "circuitResistor"
   static const IconData circuitResistor = IconData(
     0xf280,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitResistorIec"
+  static const IconData circuitResistorIec = IconData(
+    0x1055f,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -23853,6 +23944,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "giftOpen"
+  static const IconData giftOpen = IconData(
+    0x1055e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "gitBranch"
   static const IconData gitBranch = IconData(
     0xeab2,
@@ -33422,6 +33520,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "number100Dots"
+  static const IconData number100Dots = IconData(
+    0x1055d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "number100Small"
   static const IconData number100Small = IconData(
     0x10005,
@@ -38721,6 +38826,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rotateKey"
+  static const IconData rotateKey = IconData(
+    0x1055c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rotateRectangle"
   static const IconData rotateRectangle = IconData(
     0xec15,
@@ -43873,6 +43985,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "sunArrowUp"
+  static const IconData sunArrowUp = IconData(
+    0x1055b,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "sunElectricity"
   static const IconData sunElectricity = IconData(
     0xfcc2,
@@ -47089,6 +47208,13 @@ class TablerIcons {
   /// Tabler icon: "video"
   static const IconData video = IconData(
     0xed22,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "videoConference"
+  static const IconData videoConference = IconData(
+    0x1055a,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );

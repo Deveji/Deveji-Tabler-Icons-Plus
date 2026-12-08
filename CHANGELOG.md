@@ -1,5 +1,33 @@
 # Changelog
 
+## 3.56.0
+
+- 6,983 icons (5,607 outline + 1,376 filled)
+- Added 18 new icons
+
+### Tabler Icons release notes
+
+### 18 new icons:
+
+- `outline/braces-if`
+- `outline/brand-anthropic`
+- `outline/brand-claude`
+- `outline/brand-cohere`
+- `outline/brand-deepseek`
+- `outline/brand-google-gemini`
+- `outline/brand-grok`
+- `outline/brand-hugging-face`
+- `outline/brand-midjourney`
+- `outline/brand-qwen`
+- `outline/brand-stability-ai`
+- `outline/circles-dots`
+- `outline/circuit-resistor-iec`
+- `outline/gift-open`
+- `outline/number-100-dots`
+- `outline/rotate-key`
+- `outline/sun-arrow-up`
+- `outline/video-conference`
+
 ## 3.55.0
 
 - 6,965 icons (5,589 outline + 1,376 filled)
