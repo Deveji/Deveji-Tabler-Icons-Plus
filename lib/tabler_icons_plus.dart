@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.56.0
-// Icons: 6983 (5607 outline + 1376 filled)
+// Source: @tabler/icons-webfont v3.57.0
+// Icons: 7001 (5625 outline + 1376 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.56.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.57.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 6983 icons from [Tabler Icons](https://tabler.io/icons) v3.56.0.
+/// Contains 7001 icons from [Tabler Icons](https://tabler.io/icons) v3.57.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -5436,6 +5436,48 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "borderAllOpenBottom"
+  static const IconData borderAllOpenBottom = IconData(
+    0x1057d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "borderAllOpenLeft"
+  static const IconData borderAllOpenLeft = IconData(
+    0x1057c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "borderAllOpenRight"
+  static const IconData borderAllOpenRight = IconData(
+    0x1057b,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "borderAllOpenTop"
+  static const IconData borderAllOpenTop = IconData(
+    0x1057a,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "borderAllSplitHorizontal"
+  static const IconData borderAllSplitHorizontal = IconData(
+    0x10579,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "borderAllSplitVertical"
+  static const IconData borderAllSplitVertical = IconData(
+    0x10578,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "borderBottom"
   static const IconData borderBottom = IconData(
     0xea3c,
@@ -5978,6 +6020,13 @@ class TablerIcons {
   /// Tabler icon: "boxSeam"
   static const IconData boxSeam = IconData(
     0xeaff,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "boxShapes"
+  static const IconData boxShapes = IconData(
+    0x10577,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -9632,6 +9681,13 @@ class TablerIcons {
   /// Tabler icon: "buildingFortress"
   static const IconData buildingFortress = IconData(
     0xed89,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "buildingGarage"
+  static const IconData buildingGarage = IconData(
+    0x10576,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -23699,6 +23755,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "gaussianDistribution"
+  static const IconData gaussianDistribution = IconData(
+    0x10575,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "gavel"
   static const IconData gavel = IconData(
     0xef90,
@@ -36215,6 +36278,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "pinOff"
+  static const IconData pinOff = IconData(
+    0x10574,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "pipeline"
   static const IconData pipeline = IconData(
     0x10225,
@@ -38511,6 +38581,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "robotUser"
+  static const IconData robotUser = IconData(
+    0x10573,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rocket"
   static const IconData rocket = IconData(
     0xec45,
@@ -38913,6 +38990,13 @@ class TablerIcons {
   /// Tabler icon: "routeSquare2"
   static const IconData routeSquare2 = IconData(
     0xfcab,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "routeText"
+  static const IconData routeText = IconData(
+    0x10572,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -41819,6 +41903,34 @@ class TablerIcons {
   static const IconData squareChevronUpFilled = IconData(
     0xfb39,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareCornerBottomLeft"
+  static const IconData squareCornerBottomLeft = IconData(
+    0x10571,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareCornerBottomRight"
+  static const IconData squareCornerBottomRight = IconData(
+    0x10570,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareCornerTopLeft"
+  static const IconData squareCornerTopLeft = IconData(
+    0x1056f,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "squareCornerTopRight"
+  static const IconData squareCornerTopRight = IconData(
+    0x1056e,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
@@ -46309,6 +46421,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "triangularDistribution"
+  static const IconData triangularDistribution = IconData(
+    0x1056d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "trident"
   static const IconData trident = IconData(
     0xecc5,
@@ -46536,6 +46655,13 @@ class TablerIcons {
   /// Tabler icon: "unicycle"
   static const IconData unicycle = IconData(
     0x10244,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "uniformDistribution"
+  static const IconData uniformDistribution = IconData(
+    0x1056c,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
