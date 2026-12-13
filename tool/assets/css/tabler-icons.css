@@ -1,5 +1,5 @@
 /*!
- * Tabler Icons 3.57.0 by tabler - https://tabler.io
+ * Tabler Icons 3.58.0 by tabler - https://tabler.io
  * License - https://github.com/tabler/tabler-icons/blob/main/LICENSE
  */
 @font-face {
@@ -27,8 +27,8 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.buildings.woff2?hc48c4c17") format("woff2");
-  unicode-range: U+EA49-EA4D, U+EBF7, U+ED26, U+ED87-ED8A, U+EE1B-EE1C, U+EF06, U+EF2A, U+EF48, U+EF4C-EF4E, U+EF7A, U+EF80, U+EF9E, U+EFAF, U+EFDF, U+EFE7, U+F05E, U+F0FF, U+F11B, U+F129, U+F145, U+F1A7, U+F1C9, U+F1D8, U+F2CA-F2CB, U+F336-F347, U+F350-F356, U+F3BD-F3BE, U+F3E8, U+F41B, U+F42C, U+F43C, U+F4BE-F4C0, U+F504-F505, U+F5A5-F5A6, U+F641, U+F64A, U+FA57, U+FC77, U+FCA1, U+FD35, U+FEFD, U+FF3A, U+FF50, U+FFA9, U+FFB5, U+10060-10062, U+10160, U+10204, U+10226, U+10234, U+1023B, U+10251, U+1028A, U+102E3-102E4, U+103D1-103E0, U+10401, U+10406-10407, U+10576;
+  src: url("./fonts/tabler-icons.buildings.woff2?h9d9c26e3") format("woff2");
+  unicode-range: U+EA49-EA4D, U+EBF7, U+ED26, U+ED87-ED8A, U+EE1B-EE1C, U+EF06, U+EF2A, U+EF48, U+EF4C-EF4E, U+EF7A, U+EF80, U+EF9E, U+EFAF, U+EFDF, U+EFE7, U+F05E, U+F0FF, U+F11B, U+F129, U+F145, U+F1A7, U+F1C9, U+F1D8, U+F2CA-F2CB, U+F336-F347, U+F350-F356, U+F3BD-F3BE, U+F3E8, U+F41B, U+F42C, U+F43C, U+F4BE-F4C0, U+F504-F505, U+F5A5-F5A6, U+F641, U+F64A, U+FA57, U+FC77, U+FCA1, U+FD35, U+FEFD, U+FF3A, U+FF50, U+FFA9, U+FFB5, U+10060-10062, U+10160, U+10204, U+10226, U+10234, U+1023B, U+10251, U+1028A, U+102E3-102E4, U+103D1-103E0, U+10401, U+10406-10407, U+10576, U+10587;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -76,15 +76,15 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.brand-1.woff2?hed70a17e") format("woff2");
-  unicode-range: U+EC18-EC19, U+EC1B, U+EC1D-EC1E, U+EC21-EC25, U+EC27, U+EC6E-EC72, U+EC8D-EC8F, U+EC93, U+ECA1, U+ECD8, U+ECE3, U+ECFB-ED06, U+ED24-ED25, U+ED68-ED73, U+EDC5-EDD9, U+EF0C, U+EF24, U+EF3E, U+EF49, U+EF57-EF59, U+EF6A-EF76, U+EF7B, U+EF8D, U+EFA2, U+EFB0, U+F001-F003, U+F072, U+F0DC-F0E0, U+F1CF, U+F1E6-F1E7, U+F205-F21A, U+F230-F232, U+F24E-F255, U+F260-F262, U+F297-F298, U+F2D2-F2D3, U+F324-F335, U+F348-F34C, U+F35A, U+F37F-F380, U+F390-F39B, U+F39D-F39F;
+  src: url("./fonts/tabler-icons.brand-1.woff2?h8fa8cc5e") format("woff2");
+  unicode-range: U+EC18-EC19, U+EC1B, U+EC1D-EC1E, U+EC21-EC25, U+EC27, U+EC6E-EC72, U+EC8D-EC8F, U+EC93, U+ECA1, U+ECD8, U+ECE3, U+ECFB-ED06, U+ED24-ED25, U+ED68-ED73, U+EDC5-EDD9, U+EF0C, U+EF24, U+EF3E, U+EF49, U+EF57-EF59, U+EF6A-EF76, U+EF7B, U+EF8D, U+EFA2, U+EFB0, U+F001-F003, U+F072, U+F0DC-F0E0, U+F1CF, U+F1E6-F1E7, U+F205-F21A, U+F230-F232, U+F24E-F255, U+F260-F262, U+F297-F298, U+F2D2-F2D3, U+F324-F335, U+F348-F34C, U+F35A, U+F37F-F380, U+F390-F39B, U+F39D-F3A1, U+F3A8, U+F494;
 }
 @font-face {
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.brand-2.woff2?h234dcb2a") format("woff2");
-  unicode-range: U+F3A0-F3A1, U+F3A8, U+F494-F49F, U+F4A8, U+F4CF-F4DE, U+F4FB-F4FC, U+F50C-F50E, U+F562, U+F568-F569, U+F5A0-F5A4, U+F5D5-F5D8, U+F5E8-F5F3, U+F5F9-F60A, U+F60F-F617, U+F653-F658, U+F6D2-F6D3, U+F78B-F790, U+F7A2-F7A5, U+F7AF-F7B0, U+F7E3, U+F7E8, U+FA22-FA24, U+FA4C-FA56, U+FA70-FA76, U+FA78-FA7A, U+FAD0-FAD1, U+FADF-FAE1, U+FAEF, U+FB02, U+FC10, U+FC41-FC42, U+FC6A, U+FCB3, U+FD1B-FD1C, U+FD2D, U+FD75-FD79, U+FDB9, U+FEAE, U+FF12, U+FF23-FF2A, U+FFAA-FFAB, U+10099, U+1018A, U+101AE, U+1020A, U+10231, U+10242-10243, U+10252, U+10275, U+102D4-102D5, U+10561-1056A;
+  src: url("./fonts/tabler-icons.brand-2.woff2?h368b03a1") format("woff2");
+  unicode-range: U+F495-F49F, U+F4A8, U+F4CF-F4DE, U+F4FB-F4FC, U+F50C-F50E, U+F562, U+F568-F569, U+F5A0-F5A4, U+F5D5-F5D8, U+F5E8-F5F3, U+F5F9-F60A, U+F60F-F617, U+F653-F658, U+F6D2-F6D3, U+F78B-F790, U+F7A2-F7A5, U+F7AF-F7B0, U+F7E3, U+F7E8, U+FA22-FA24, U+FA4C-FA56, U+FA70-FA76, U+FA78-FA7A, U+FAD0-FAD1, U+FADF-FAE1, U+FAEF, U+FB02, U+FC10, U+FC41-FC42, U+FC6A, U+FCB3, U+FD1B-FD1C, U+FD2D, U+FD75-FD79, U+FDB9, U+FEAE, U+FF12, U+FF23-FF2A, U+FFAA-FFAB, U+10099, U+1018A, U+101AE, U+1020A, U+10231, U+10242-10243, U+10252, U+10275, U+102D4-102D5, U+10561-1056A, U+10589-1058F;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -125,15 +125,15 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.devices-1.woff2?hece112b8") format("woff2");
-  unicode-range: U+EA2F-EA34, U+EA37, U+EA8B-EA8D, U+EA90, U+EAF9, U+EB06-EB08, U+EB0D, U+EB18, U+EB1F, U+EB63, U+EB86-EB87, U+EBA3-EBA5, U+EBB7, U+EBD6, U+EBD9, U+EBF3-EBF4, U+EBF9, U+EC05-EC07, U+EC43, U+EC7E-EC7F, U+ECC7-ECCB, U+ECDB, U+ECEA-ECEB, U+ECF5, U+ECFA, U+ED17-ED18, U+ED1A-ED1C, U+ED29, U+ED74, U+EE72-EE7A, U+EEA0, U+EEB7, U+EEDF, U+EF3B-EF3C, U+EF7C-EF7D, U+EFD6-EFD8, U+F00A, U+F00C-F00D, U+F026, U+F060-F065, U+F067, U+F075, U+F07C, U+F081, U+F083-F088, U+F094, U+F0A0-F0A1, U+F0AA, U+F0C1, U+F0C4, U+F0C8, U+F108, U+F111-F114, U+F118, U+F163, U+F168, U+F180, U+F184, U+F19E, U+F1D3, U+F1D7, U+F1E8-F1E9, U+F1EE-F1F0, U+F1FA, U+F224, U+F233, U+F259, U+F25E, U+F2AD-F2B0, U+F2B6-F2B7, U+F2B9, U+F320-F321, U+F384, U+F3A2, U+F3BB, U+F3E3-F3E4, U+F3EF, U+F41E, U+F424, U+F4AF-F4B2, U+F542, U+F5A9, U+F646-F649, U+F792, U+F79A, U+F7A7, U+F85E-F882;
+  src: url("./fonts/tabler-icons.devices-1.woff2?h199c745c") format("woff2");
+  unicode-range: U+EA2F-EA34, U+EA37, U+EA8B-EA8D, U+EA90, U+EAF9, U+EB06-EB08, U+EB0D, U+EB18, U+EB1F, U+EB63, U+EB86-EB87, U+EBA3-EBA5, U+EBB7, U+EBD6, U+EBD9, U+EBF3-EBF4, U+EBF9, U+EC05-EC07, U+EC43, U+EC7E-EC7F, U+ECC7-ECCB, U+ECDB, U+ECEA-ECEB, U+ECF5, U+ECFA, U+ED17-ED18, U+ED1A-ED1C, U+ED29, U+ED74, U+EE72-EE7A, U+EEA0, U+EEB7, U+EEDF, U+EF3B-EF3C, U+EF7C-EF7D, U+EFD6-EFD8, U+F00A, U+F00C-F00D, U+F026, U+F060-F065, U+F067, U+F075, U+F07C, U+F081, U+F083-F088, U+F094, U+F0A0-F0A1, U+F0AA, U+F0C1, U+F0C4, U+F0C8, U+F108, U+F111-F114, U+F118, U+F163, U+F168, U+F180, U+F184, U+F19E, U+F1D3, U+F1D7, U+F1E8-F1E9, U+F1EE-F1F0, U+F1FA, U+F224, U+F233, U+F259, U+F25E, U+F2AD-F2B0, U+F2B6-F2B7, U+F2B9, U+F320-F321, U+F384, U+F3A2, U+F3BB, U+F3E3-F3E4, U+F3EF, U+F41E, U+F424, U+F4AF-F4B2, U+F542, U+F5A9, U+F646-F649, U+F792, U+F79A, U+F7A7, U+F85E-F883;
 }
 @font-face {
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.devices-2.woff2?h29146240") format("woff2");
-  unicode-range: U+F883-F8F8, U+F9F8-F9FD, U+FA59, U+FAE6-FAE7, U+FC11, U+FC58-FC59, U+FCA2, U+FEF4, U+FF13-FF1D, U+FFAF, U+FFB1, U+FFBD, U+100AE-100B0, U+100B6, U+1022B-1022D, U+10236, U+10238, U+1023A, U+1023C, U+10273-10274, U+1028B, U+10299-1029A, U+1029F-102A0, U+102B7, U+10387-1039E, U+103FE;
+  src: url("./fonts/tabler-icons.devices-2.woff2?h80473d0b") format("woff2");
+  unicode-range: U+F884-F8F8, U+F9F8-F9FD, U+FA59, U+FAE6-FAE7, U+FC11, U+FC58-FC59, U+FCA2, U+FEF4, U+FF13-FF1D, U+FFAF, U+FFB1, U+FFBD, U+100AE-100B0, U+100B6, U+1022B-1022D, U+10236, U+10238, U+1023A, U+1023C, U+10273-10274, U+1028B, U+10299-1029A, U+1029F-102A0, U+102B7, U+10387-1039E, U+103FE, U+1057F;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -307,6 +307,13 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
+  src: url("./fonts/tabler-icons.zodiac.woff2?hf7627a2e") format("woff2");
+  unicode-range: U+ECAC-ECB7, U+1057E, U+10580-10586, U+10588;
+}
+@font-face {
+  font-family: "tabler-icons";
+  font-style: normal;
+  font-weight: 400;
   src: url("./fonts/tabler-icons.gender.woff2?h891004dc") format("woff2");
   unicode-range: U+EAE6, U+EB53, U+F0E1-F0F2;
 }
@@ -316,13 +323,6 @@
   font-weight: 400;
   src: url("./fonts/tabler-icons.mood.woff2?hf43fb61f") format("woff2");
   unicode-range: U+EAF3-EAF6, U+EB3B, U+EB95, U+EC03-EC04, U+ECBB, U+ED2D, U+ED90, U+EEB5, U+EF96, U+F161, U+F258, U+F2C5-F2C7, U+F2DE-F2EF, U+F436-F437, U+F7B3-F7BC, U+FA05-FA06, U+FD37-FD39, U+FF32, U+FFB2;
-}
-@font-face {
-  font-family: "tabler-icons";
-  font-style: normal;
-  font-weight: 400;
-  src: url("./fonts/tabler-icons.zodiac.woff2?h52f52310") format("woff2");
-  unicode-range: U+ECAC-ECB7;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -3218,6 +3218,10 @@
   content: "\feae";
 }
 
+.ti-brand-arch-linux:before {
+  content: "\1058f";
+}
+
 .ti-brand-asana:before {
   content: "\edc5";
 }
@@ -3260,6 +3264,10 @@
 
 .ti-brand-bandlab:before {
   content: "\f5fa";
+}
+
+.ti-brand-bash:before {
+  content: "\1058e";
 }
 
 .ti-brand-beats:before {
@@ -3574,6 +3582,10 @@
   content: "\ec1a";
 }
 
+.ti-brand-fedora:before {
+  content: "\1058d";
+}
+
 .ti-brand-feedly:before {
   content: "\fa75";
 }
@@ -3806,6 +3818,10 @@
   content: "\fd2d";
 }
 
+.ti-brand-kali-linux:before {
+  content: "\1058c";
+}
+
 .ti-brand-kbin:before {
   content: "\fad0";
 }
@@ -3852,6 +3868,14 @@
 
 .ti-brand-linqpad:before {
   content: "\f562";
+}
+
+.ti-brand-linux:before {
+  content: "\1058a";
+}
+
+.ti-brand-linux-mint:before {
+  content: "\1058b";
 }
 
 .ti-brand-livewire:before {
@@ -3976,6 +4000,10 @@
 
 .ti-brand-nextjs:before {
   content: "\f0dd";
+}
+
+.ti-brand-nginx:before {
+  content: "\10589";
 }
 
 .ti-brand-nodejs:before {
@@ -7510,6 +7538,10 @@
   content: "\ffa3";
 }
 
+.ti-conjunction:before {
+  content: "\10588";
+}
+
 .ti-connection:before {
   content: "\101f3";
 }
@@ -10032,6 +10064,10 @@
 
 .ti-fall:before {
   content: "\ecb9";
+}
+
+.ti-faucet:before {
+  content: "\10587";
 }
 
 .ti-favicon:before {
@@ -12766,6 +12802,10 @@
   content: "\ed8f";
 }
 
+.ti-jupiter:before {
+  content: "\10586";
+}
+
 .ti-karate:before {
   content: "\ed32";
 }
@@ -13886,6 +13926,10 @@
   content: "\f158";
 }
 
+.ti-lunar-node:before {
+  content: "\10585";
+}
+
 .ti-lungs:before {
   content: "\ef62";
 }
@@ -14572,6 +14616,10 @@
 
 .ti-menu-order:before {
   content: "\f5f5";
+}
+
+.ti-mercury:before {
+  content: "\10584";
 }
 
 .ti-mesh:before {
@@ -15610,6 +15658,10 @@
   content: "\f507";
 }
 
+.ti-neptune:before {
+  content: "\10583";
+}
+
 .ti-network:before {
   content: "\f09f";
 }
@@ -16236,6 +16288,10 @@
 
 .ti-opacity:before {
   content: "\102cb";
+}
+
+.ti-opposition:before {
+  content: "\10582";
 }
 
 .ti-option:before {
@@ -17282,6 +17338,10 @@
   content: "\f7ae";
 }
 
+.ti-pluto:before {
+  content: "\10581";
+}
+
 .ti-png:before {
   content: "\f3ad";
 }
@@ -18322,6 +18382,10 @@
   content: "\f197";
 }
 
+.ti-saturn:before {
+  content: "\10580";
+}
+
 .ti-sausage:before {
   content: "\ef17";
 }
@@ -18512,6 +18576,10 @@
 
 .ti-selector:before {
   content: "\eb1d";
+}
+
+.ti-self-hosting:before {
+  content: "\1057f";
 }
 
 .ti-semi-trailer:before {
@@ -21508,6 +21576,10 @@
 
 .ti-upload:before {
   content: "\eb47";
+}
+
+.ti-uranus:before {
+  content: "\1057e";
 }
 
 .ti-urgent:before {

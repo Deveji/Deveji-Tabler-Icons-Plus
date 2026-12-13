@@ -1,5 +1,33 @@
 # Changelog
 
+## 3.58.0
+
+- 7,019 icons (5,643 outline + 1,376 filled)
+- Added 18 new icons
+
+### Tabler Icons release notes
+
+### 18 new icons:
+
+- `outline/brand-arch-linux`
+- `outline/brand-bash`
+- `outline/brand-fedora`
+- `outline/brand-kali-linux`
+- `outline/brand-linux-mint`
+- `outline/brand-linux`
+- `outline/brand-nginx`
+- `outline/conjunction`
+- `outline/faucet`
+- `outline/jupiter`
+- `outline/lunar-node`
+- `outline/mercury`
+- `outline/neptune`
+- `outline/opposition`
+- `outline/pluto`
+- `outline/saturn`
+- `outline/self-hosting`
+- `outline/uranus`
+
 ## 3.57.0
 
 - 7,001 icons (5,625 outline + 1,376 filled)
