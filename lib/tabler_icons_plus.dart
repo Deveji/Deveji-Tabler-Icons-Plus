@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.58.0
-// Icons: 7019 (5643 outline + 1376 filled)
+// Source: @tabler/icons-webfont v3.59.0
+// Icons: 7059 (5683 outline + 1376 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.58.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.59.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 7019 icons from [Tabler Icons](https://tabler.io/icons) v3.58.0.
+/// Contains 7059 icons from [Tabler Icons](https://tabler.io/icons) v3.59.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -14123,6 +14123,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitAntenna"
+  static const IconData circuitAntenna = IconData(
+    0x105b7,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitBattery"
   static const IconData circuitBattery = IconData(
     0xf272,
@@ -14130,9 +14137,23 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitBreaker"
+  static const IconData circuitBreaker = IconData(
+    0x105b6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitBulb"
   static const IconData circuitBulb = IconData(
     0xf273,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitBuzzer"
+  static const IconData circuitBuzzer = IconData(
+    0x105b5,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -14147,6 +14168,13 @@ class TablerIcons {
   /// Tabler icon: "circuitCapacitorPolarized"
   static const IconData circuitCapacitorPolarized = IconData(
     0xf274,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitCapacitorVariable"
+  static const IconData circuitCapacitorVariable = IconData(
+    0x105b4,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -14172,9 +14200,23 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitCrystal"
+  static const IconData circuitCrystal = IconData(
+    0x105b3,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitDiode"
   static const IconData circuitDiode = IconData(
     0xf27a,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitDiodeSchottky"
+  static const IconData circuitDiodeSchottky = IconData(
+    0x105b2,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -14186,9 +14228,37 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitFuse"
+  static const IconData circuitFuse = IconData(
+    0x105b1,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitGalvanometer"
+  static const IconData circuitGalvanometer = IconData(
+    0x105b0,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitGenerator"
+  static const IconData circuitGenerator = IconData(
+    0x105af,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitGround"
   static const IconData circuitGround = IconData(
     0xf27c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitGroundChassis"
+  static const IconData circuitGroundChassis = IconData(
+    0x105ae,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -14200,9 +14270,58 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitHeater"
+  static const IconData circuitHeater = IconData(
+    0x105ad,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitInductor"
   static const IconData circuitInductor = IconData(
     0xf27d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitInductorCore"
+  static const IconData circuitInductorCore = IconData(
+    0x105ac,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitJunction"
+  static const IconData circuitJunction = IconData(
+    0x105ab,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitLed"
+  static const IconData circuitLed = IconData(
+    0x105aa,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitMicrophone"
+  static const IconData circuitMicrophone = IconData(
+    0x105a9,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitMosfetN"
+  static const IconData circuitMosfetN = IconData(
+    0x105a8,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitMosfetP"
+  static const IconData circuitMosfetP = IconData(
+    0x105a7,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -14214,9 +14333,65 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitOhmmeter"
+  static const IconData circuitOhmmeter = IconData(
+    0x105a6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitOpamp"
+  static const IconData circuitOpamp = IconData(
+    0x105a5,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitOscilloscope"
+  static const IconData circuitOscilloscope = IconData(
+    0x105a4,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitPhotodiode"
+  static const IconData circuitPhotodiode = IconData(
+    0x105a3,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitPhotoresistor"
+  static const IconData circuitPhotoresistor = IconData(
+    0x105a2,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitPotentiometer"
+  static const IconData circuitPotentiometer = IconData(
+    0x105a1,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitPushbutton"
   static const IconData circuitPushbutton = IconData(
     0xf27f,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitPushbuttonNc"
+  static const IconData circuitPushbuttonNc = IconData(
+    0x105a0,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitRelay"
+  static const IconData circuitRelay = IconData(
+    0x1059f,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -14235,9 +14410,51 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitResistorVariable"
+  static const IconData circuitResistorVariable = IconData(
+    0x1059e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitSourceAc"
+  static const IconData circuitSourceAc = IconData(
+    0x1059d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitSourceCurrent"
+  static const IconData circuitSourceCurrent = IconData(
+    0x1059c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitSourceDc"
+  static const IconData circuitSourceDc = IconData(
+    0x1059b,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitSpeaker"
+  static const IconData circuitSpeaker = IconData(
+    0x1059a,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitSwitchClosed"
   static const IconData circuitSwitchClosed = IconData(
     0xf281,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitSwitchDpst"
+  static const IconData circuitSwitchDpst = IconData(
+    0x10599,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -14249,9 +14466,72 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "circuitTerminal"
+  static const IconData circuitTerminal = IconData(
+    0x10598,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitThermistor"
+  static const IconData circuitThermistor = IconData(
+    0x10597,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitThyristor"
+  static const IconData circuitThyristor = IconData(
+    0x10596,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitTransformer"
+  static const IconData circuitTransformer = IconData(
+    0x10595,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitTransistorNpn"
+  static const IconData circuitTransistorNpn = IconData(
+    0x10594,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitTransistorPnp"
+  static const IconData circuitTransistorPnp = IconData(
+    0x10593,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitTriac"
+  static const IconData circuitTriac = IconData(
+    0x10592,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "circuitVoltmeter"
   static const IconData circuitVoltmeter = IconData(
     0xf283,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitWattmeter"
+  static const IconData circuitWattmeter = IconData(
+    0x10591,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "circuitWireCrossing"
+  static const IconData circuitWireCrossing = IconData(
+    0x10590,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -35223,7 +35503,7 @@ class TablerIcons {
 
   /// Tabler icon: "pencilRuler"
   static const IconData pencilRuler = IconData(
-    0x102ca,
+    0xebca,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );

@@ -1,5 +1,5 @@
 /*!
- * Tabler Icons 3.58.0 by tabler - https://tabler.io
+ * Tabler Icons 3.59.0 by tabler - https://tabler.io
  * License - https://github.com/tabler/tabler-icons/blob/main/LICENSE
  */
 @font-face {
@@ -223,15 +223,15 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.design-1.woff2?h26e1afb5") format("woff2");
-  unicode-range: U+EA02, U+EA2A, U+EA3B-EA44, U+EA47, U+EA50, U+EA85-EA86, U+EAA7-EAA8, U+EAAF, U+EABC, U+EAC8-EAD9, U+EADB, U+EAE3, U+EB00, U+EB1A-EB1B, U+EB2D, U+EB2F, U+EB39, U+EB61, U+EB7C, U+EB88-EB89, U+EB9C, U+EBB8, U+EBCA, U+EBDB, U+EBE6, U+EC13-EC14, U+EC3F-EC40, U+ECA8-ECA9, U+ECC5, U+ECEC, U+EDB9, U+EE0A-EE0C, U+EE17-EE18, U+EE46-EE47, U+EE50, U+EE7B, U+EE81-EE83, U+EE85, U+EE92, U+EE9D-EE9E, U+EEA1, U+EEA7-EEA8, U+EEAF-EEB0, U+EEC6-EEC9, U+EECF, U+EED2, U+EED5, U+EED9-EEDA, U+EEF3-EEF6, U+EF1D, U+EF1F-EF20, U+EF22-EF23, U+EF87, U+EF8C, U+EF91, U+EF94-EF95, U+EF9D, U+EFA5, U+EFAB-EFAC, U+EFC6, U+EFD0, U+EFF8, U+EFFB, U+F006-F007, U+F00E, U+F02B, U+F05F, U+F09E, U+F0AE, U+F0B4-F0B5, U+F0C2, U+F0D2-F0D3, U+F0D6, U+F0FE, U+F102-F103, U+F107, U+F11D-F11E, U+F135, U+F13C, U+F14B, U+F14D, U+F14F-F151, U+F159, U+F16D-F16E, U+F173, U+F182, U+F195-F196, U+F19B, U+F1A0, U+F1A3, U+F1B0, U+F1B7, U+F1BE-F1BF, U+F1D9, U+F1EB-F1EC, U+F234-F235, U+F289, U+F28B-F28E, U+F290-F291, U+F2A3, U+F2A8-F2AB, U+F2CE-F2D1, U+F2D5, U+F369, U+F383, U+F388;
+  src: url("./fonts/tabler-icons.design-1.woff2?h40337d0f") format("woff2");
+  unicode-range: U+EA02, U+EA2A, U+EA3B-EA44, U+EA47, U+EA50, U+EA85-EA86, U+EAA7-EAA8, U+EAAF, U+EABC, U+EAC8-EAD9, U+EADB, U+EAE3, U+EB00, U+EB1A-EB1B, U+EB2D, U+EB2F, U+EB39, U+EB61, U+EB7C, U+EB88-EB89, U+EB9C, U+EBB8, U+EBCA, U+EBDB, U+EBE6, U+EC13-EC14, U+EC3F-EC40, U+ECA8-ECA9, U+ECC5, U+ECEC, U+EDB9, U+EE0A-EE0C, U+EE17-EE18, U+EE46-EE47, U+EE50, U+EE7B, U+EE81-EE83, U+EE85, U+EE92, U+EE9D-EE9E, U+EEA1, U+EEA7-EEA8, U+EEAF-EEB0, U+EEC6-EEC9, U+EECF, U+EED2, U+EED5, U+EED9-EEDA, U+EEF3-EEF6, U+EF1D, U+EF1F-EF20, U+EF22-EF23, U+EF87, U+EF8C, U+EF91, U+EF94-EF95, U+EF9D, U+EFA5, U+EFAB-EFAC, U+EFC6, U+EFD0, U+EFF8, U+EFFB, U+F006-F007, U+F00E, U+F02B, U+F05F, U+F09E, U+F0AE, U+F0B4-F0B5, U+F0C2, U+F0D2-F0D3, U+F0D6, U+F0FE, U+F102-F103, U+F107, U+F11D-F11E, U+F135, U+F13C, U+F14B, U+F14D, U+F14F-F151, U+F159, U+F16D-F16E, U+F173, U+F182, U+F195-F196, U+F19B, U+F1A0, U+F1A3, U+F1B0, U+F1B7, U+F1BE-F1BF, U+F1D9, U+F1EB-F1EC, U+F234-F235, U+F289, U+F28B-F28E, U+F290-F291, U+F2A3, U+F2A8-F2AB, U+F2CE-F2D1, U+F2D5, U+F369, U+F383;
 }
 @font-face {
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.design-2.woff2?hd73942ae") format("woff2");
-  unicode-range: U+F389, U+F38E, U+F3A7, U+F3AB, U+F3B7, U+F3C6-F3C7, U+F3C9-F3CA, U+F3CC, U+F3D9, U+F3FA, U+F4BD, U+F4C6, U+F4C9, U+F4CD-F4CE, U+F507-F508, U+F510, U+F51E-F525, U+F565, U+F56A, U+F570-F575, U+F579, U+F586, U+F59C-F59E, U+F5A8, U+F626, U+F659-F65A, U+F7A0-F7A1, U+F8F9-F90B, U+FA63-FA65, U+FA7D, U+FBFD-FC0E, U+FC14, U+FC64, U+FCA4-FCA6, U+FCB1-FCB2, U+FCB9, U+FD2C, U+FD31, U+FD3A-FD3D, U+FD50-FD56, U+FD62-FD65, U+FDA1, U+FDA5-FDA9, U+FDAB, U+FDB2, U+FDBA-FDBE, U+FEA9-FEAA, U+FEB0, U+FEC6, U+FEFE, U+FF0F, U+FF20-FF22, U+FF45-FF48, U+FF4A-FF4C, U+101FC-101FE, U+10201, U+10256, U+10259, U+1025C, U+10263, U+1027C, U+10288, U+10291, U+10293, U+1029D, U+102A1-102A5, U+102CA-102CB, U+102D3, U+1033F-10341, U+10384-10386, U+10408, U+1056E-10571, U+10577-1057D;
+  src: url("./fonts/tabler-icons.design-2.woff2?hc335f73a") format("woff2");
+  unicode-range: U+F388-F389, U+F38E, U+F3A7, U+F3AB, U+F3B7, U+F3C6-F3C7, U+F3C9-F3CA, U+F3CC, U+F3D9, U+F3FA, U+F4BD, U+F4C6, U+F4C9, U+F4CD-F4CE, U+F507-F508, U+F510, U+F51E-F525, U+F565, U+F56A, U+F570-F575, U+F579, U+F586, U+F59C-F59E, U+F5A8, U+F626, U+F659-F65A, U+F7A0-F7A1, U+F8F9-F90B, U+FA63-FA65, U+FA7D, U+FBFD-FC0E, U+FC14, U+FC64, U+FCA4-FCA6, U+FCB1-FCB2, U+FCB9, U+FD2C, U+FD31, U+FD3A-FD3D, U+FD50-FD56, U+FD62-FD65, U+FDA1, U+FDA5-FDA9, U+FDAB, U+FDB2, U+FDBA-FDBE, U+FEA9-FEAA, U+FEB0, U+FEC6, U+FEFE, U+FF0F, U+FF20-FF22, U+FF45-FF48, U+FF4A-FF4C, U+101FC-101FE, U+10201, U+10256, U+10259, U+1025C, U+10263, U+1027C, U+10288, U+10291, U+10293, U+1029D, U+102A1-102A5, U+102CB, U+102D3, U+1033F-10341, U+10384-10386, U+10408, U+1056E-10571, U+10577-1057D;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -300,8 +300,8 @@
   font-family: "tabler-icons";
   font-style: normal;
   font-weight: 400;
-  src: url("./fonts/tabler-icons.electrical.woff2?h030c0d15") format("woff2");
-  unicode-range: U+F271-F283, U+F7BE-F7BF, U+FCC1, U+1055F;
+  src: url("./fonts/tabler-icons.electrical.woff2?ha21475ef") format("woff2");
+  unicode-range: U+F271-F283, U+F7BE-F7BF, U+FCC1, U+1055F, U+10590-105B7;
 }
 @font-face {
   font-family: "tabler-icons";
@@ -6810,12 +6810,24 @@
   content: "\f271";
 }
 
+.ti-circuit-antenna:before {
+  content: "\105b7";
+}
+
 .ti-circuit-battery:before {
   content: "\f272";
 }
 
+.ti-circuit-breaker:before {
+  content: "\105b6";
+}
+
 .ti-circuit-bulb:before {
   content: "\f273";
+}
+
+.ti-circuit-buzzer:before {
+  content: "\105b5";
 }
 
 .ti-circuit-capacitor:before {
@@ -6824,6 +6836,10 @@
 
 .ti-circuit-capacitor-polarized:before {
   content: "\f274";
+}
+
+.ti-circuit-capacitor-variable:before {
+  content: "\105b4";
 }
 
 .ti-circuit-cell:before {
@@ -6838,32 +6854,116 @@
   content: "\f278";
 }
 
+.ti-circuit-crystal:before {
+  content: "\105b3";
+}
+
 .ti-circuit-diode:before {
   content: "\f27a";
+}
+
+.ti-circuit-diode-schottky:before {
+  content: "\105b2";
 }
 
 .ti-circuit-diode-zener:before {
   content: "\f279";
 }
 
+.ti-circuit-fuse:before {
+  content: "\105b1";
+}
+
+.ti-circuit-galvanometer:before {
+  content: "\105b0";
+}
+
+.ti-circuit-generator:before {
+  content: "\105af";
+}
+
 .ti-circuit-ground:before {
   content: "\f27c";
+}
+
+.ti-circuit-ground-chassis:before {
+  content: "\105ae";
 }
 
 .ti-circuit-ground-digital:before {
   content: "\f27b";
 }
 
+.ti-circuit-heater:before {
+  content: "\105ad";
+}
+
 .ti-circuit-inductor:before {
   content: "\f27d";
+}
+
+.ti-circuit-inductor-core:before {
+  content: "\105ac";
+}
+
+.ti-circuit-junction:before {
+  content: "\105ab";
+}
+
+.ti-circuit-led:before {
+  content: "\105aa";
+}
+
+.ti-circuit-microphone:before {
+  content: "\105a9";
+}
+
+.ti-circuit-mosfet-n:before {
+  content: "\105a8";
+}
+
+.ti-circuit-mosfet-p:before {
+  content: "\105a7";
 }
 
 .ti-circuit-motor:before {
   content: "\f27e";
 }
 
+.ti-circuit-ohmmeter:before {
+  content: "\105a6";
+}
+
+.ti-circuit-opamp:before {
+  content: "\105a5";
+}
+
+.ti-circuit-oscilloscope:before {
+  content: "\105a4";
+}
+
+.ti-circuit-photodiode:before {
+  content: "\105a3";
+}
+
+.ti-circuit-photoresistor:before {
+  content: "\105a2";
+}
+
+.ti-circuit-potentiometer:before {
+  content: "\105a1";
+}
+
 .ti-circuit-pushbutton:before {
   content: "\f27f";
+}
+
+.ti-circuit-pushbutton-nc:before {
+  content: "\105a0";
+}
+
+.ti-circuit-relay:before {
+  content: "\1059f";
 }
 
 .ti-circuit-resistor:before {
@@ -6874,16 +6974,76 @@
   content: "\1055f";
 }
 
+.ti-circuit-resistor-variable:before {
+  content: "\1059e";
+}
+
+.ti-circuit-source-ac:before {
+  content: "\1059d";
+}
+
+.ti-circuit-source-current:before {
+  content: "\1059c";
+}
+
+.ti-circuit-source-dc:before {
+  content: "\1059b";
+}
+
+.ti-circuit-speaker:before {
+  content: "\1059a";
+}
+
 .ti-circuit-switch-closed:before {
   content: "\f281";
+}
+
+.ti-circuit-switch-dpst:before {
+  content: "\10599";
 }
 
 .ti-circuit-switch-open:before {
   content: "\f282";
 }
 
+.ti-circuit-terminal:before {
+  content: "\10598";
+}
+
+.ti-circuit-thermistor:before {
+  content: "\10597";
+}
+
+.ti-circuit-thyristor:before {
+  content: "\10596";
+}
+
+.ti-circuit-transformer:before {
+  content: "\10595";
+}
+
+.ti-circuit-transistor-npn:before {
+  content: "\10594";
+}
+
+.ti-circuit-transistor-pnp:before {
+  content: "\10593";
+}
+
+.ti-circuit-triac:before {
+  content: "\10592";
+}
+
 .ti-circuit-voltmeter:before {
   content: "\f283";
+}
+
+.ti-circuit-wattmeter:before {
+  content: "\10591";
+}
+
+.ti-circuit-wire-crossing:before {
+  content: "\10590";
 }
 
 .ti-clear-all:before {
@@ -16558,10 +16718,6 @@
   content: "\fc09";
 }
 
-.ti-pencil-ruler:before {
-  content: "\102ca";
-}
-
 .ti-pencil-search:before {
   content: "\fc0a";
 }
@@ -22928,4 +23084,8 @@
 
 .ti-align-justified:before {
   content: "\ea08";
+}
+
+.ti-pencil-ruler:before {
+  content: "\ebca";
 }

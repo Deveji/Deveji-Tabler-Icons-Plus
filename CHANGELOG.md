@@ -1,5 +1,68 @@
 # Changelog
 
+## 3.59.0
+
+- 7,059 icons (5,683 outline + 1,376 filled)
+- Added 40 new icons
+
+### Tabler Icons release notes
+
+### 40 new icons:
+
+- `outline/circuit-antenna`
+- `outline/circuit-breaker`
+- `outline/circuit-buzzer`
+- `outline/circuit-capacitor-variable`
+- `outline/circuit-crystal`
+- `outline/circuit-diode-schottky`
+- `outline/circuit-fuse`
+- `outline/circuit-galvanometer`
+- `outline/circuit-generator`
+- `outline/circuit-ground-chassis`
+- `outline/circuit-heater`
+- `outline/circuit-inductor-core`
+- `outline/circuit-junction`
+- `outline/circuit-led`
+- `outline/circuit-microphone`
+- `outline/circuit-mosfet-n`
+- `outline/circuit-mosfet-p`
+- `outline/circuit-ohmmeter`
+- `outline/circuit-opamp`
+- `outline/circuit-oscilloscope`
+- `outline/circuit-photodiode`
+- `outline/circuit-photoresistor`
+- `outline/circuit-potentiometer`
+- `outline/circuit-pushbutton-nc`
+- `outline/circuit-relay`
+- `outline/circuit-resistor-variable`
+- `outline/circuit-source-ac`
+- `outline/circuit-source-current`
+- `outline/circuit-source-dc`
+- `outline/circuit-speaker`
+- `outline/circuit-switch-dpst`
+- `outline/circuit-terminal`
+- `outline/circuit-thermistor`
+- `outline/circuit-thyristor`
+- `outline/circuit-transformer`
+- `outline/circuit-transistor-npn`
+- `outline/circuit-transistor-pnp`
+- `outline/circuit-triac`
+- `outline/circuit-wattmeter`
+- `outline/circuit-wire-crossing`
+
+### New features
+
+- Added old icon names (aliases) as SVG, PNG, PDF and EPS files, sprite symbols and Svelte and React Native per-icon modules. (#1886)
+- **Preact:** Added the `createPreactComponent` export to `@tabler/icons-preact`; the misspelled `createPeactComponent` is deprecated. (#1885)
+
+### Fixes and improvements
+
+- Removed duplicate `pencil-ruler` icon as an alias of `tools`, and retagged `tools` and `tools-off` as pencil and ruler. (#1867)
+- **Angular, Astro, Hono, Preact, React, SolidJS, Svelte, Svelte Runes, Vue:** Fixed the `color` prop not reaching icon parts filled with `currentColor`, like the dots in outline icons. (#1885)
+- **React Native, SolidJS, Vue:** Fixed types: numeric `stroke` in `@tabler/icons-solidjs` and `icons-vue`, `title` in `icons-vue`, `ref` in `icons-react-native`. (#1885)
+- **SolidJS:** Fixed `stroke` and `strokeWidth` not updating when a signal changes in `@tabler/icons-solidjs`. (#1885)
+- **Angular:** Fixed `icon="icons"` and `icon="IconHome"` lookup, stale `svgAttributes` and a stray `key` attribute in `@tabler/icons-angular`. (#1885)
+
 ## 3.58.0
 
 - 7,019 icons (5,643 outline + 1,376 filled)
