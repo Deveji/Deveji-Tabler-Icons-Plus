@@ -1,5 +1,37 @@
 # Changelog
 
+## 3.60.0
+
+- 7,077 icons (7,077 outline + 1,376 filled)
+- Added 18 new icons
+
+### Tabler Icons release notes
+
+### 18 new icons:
+
+- `outline/barcode-bars`
+- `outline/book-ai`
+- `outline/calendar-ai`
+- `outline/database-ai`
+- `outline/eye-file`
+- `outline/file-eye`
+- `outline/list-ai`
+- `outline/muscle-bicep`
+- `outline/music-ai`
+- `outline/notes-ai`
+- `outline/qr-code-frame`
+- `outline/robot-ai`
+- `outline/selector-off`
+- `outline/table-ai`
+- `outline/terminal-ai`
+- `outline/user-ai`
+- `outline/users-ai`
+- `outline/world-ai`
+
+### New features
+
+- **Webfont:** Fixed filled icons missing from `tabler-icons.css` and added outline-only `tabler-icons-outline.css` to `@tabler/icons-webfont`. (#1511)
+
 ## 3.59.0
 
 - 7,059 icons (5,683 outline + 1,376 filled)

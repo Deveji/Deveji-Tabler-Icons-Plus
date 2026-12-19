@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.59.0
-// Icons: 7059 (5683 outline + 1376 filled)
+// Source: @tabler/icons-webfont v3.60.0
+// Icons: 7077 (7077 outline + 1376 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.59.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.60.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 7059 icons from [Tabler Icons](https://tabler.io/icons) v3.59.0.
+/// Contains 7077 icons from [Tabler Icons](https://tabler.io/icons) v3.60.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -3917,6 +3917,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "barcodeBars"
+  static const IconData barcodeBars = IconData(
+    0x105c9,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "barcodeOff"
   static const IconData barcodeOff = IconData(
     0xf0b3,
@@ -5174,6 +5181,13 @@ class TablerIcons {
   static const IconData book2Filled = IconData(
     0x10544,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "bookAi"
+  static const IconData bookAi = IconData(
+    0x105c8,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
@@ -10080,6 +10094,13 @@ class TablerIcons {
   /// Tabler icon: "calendar"
   static const IconData calendar = IconData(
     0xea53,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "calendarAi"
+  static const IconData calendarAi = IconData(
+    0x105c7,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -17427,6 +17448,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "databaseAi"
+  static const IconData databaseAi = IconData(
+    0x105c6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "databaseBolt"
   static const IconData databaseBolt = IconData(
     0x103a7,
@@ -21116,6 +21144,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "eyeFile"
+  static const IconData eyeFile = IconData(
+    0x105c5,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "eyeFilled"
   static const IconData eyeFilled = IconData(
     0xf679,
@@ -21735,6 +21770,13 @@ class TablerIcons {
   /// Tabler icon: "fileExport"
   static const IconData fileExport = IconData(
     0xede9,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "fileEye"
+  static const IconData fileEye = IconData(
+    0x105c4,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -29369,6 +29411,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "listAi"
+  static const IconData listAi = IconData(
+    0x105c3,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "listCheck"
   static const IconData listCheck = IconData(
     0xeb6a,
@@ -33289,6 +33338,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "muscleBicep"
+  static const IconData muscleBicep = IconData(
+    0x105c2,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "mushroom"
   static const IconData mushroom = IconData(
     0xef14,
@@ -33313,6 +33369,13 @@ class TablerIcons {
   /// Tabler icon: "music"
   static const IconData music = IconData(
     0xeafc,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "musicAi"
+  static const IconData musicAi = IconData(
+    0x105c1,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -33887,6 +33950,13 @@ class TablerIcons {
   /// Tabler icon: "notes"
   static const IconData notes = IconData(
     0xeb6e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "notesAi"
+  static const IconData notesAi = IconData(
+    0x105c0,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -37986,6 +38056,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "qrCodeFrame"
+  static const IconData qrCodeFrame = IconData(
+    0x105bf,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "qrcodeOff"
   static const IconData qrcodeOff = IconData(
     0xf41e,
@@ -38948,6 +39025,13 @@ class TablerIcons {
   /// Tabler icon: "robot"
   static const IconData robot = IconData(
     0xf00b,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "robotAi"
+  static const IconData robotAi = IconData(
+    0x105be,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -40033,6 +40117,13 @@ class TablerIcons {
   /// Tabler icon: "selector"
   static const IconData selector = IconData(
     0xeb1d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "selectorOff"
+  static const IconData selectorOff = IconData(
+    0x105bd,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -44776,6 +44867,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "tableAi"
+  static const IconData tableAi = IconData(
+    0x105bc,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "tableAlias"
   static const IconData tableAlias = IconData(
     0xf25b,
@@ -45536,6 +45634,13 @@ class TablerIcons {
   static const IconData terminal2Filled = IconData(
     0x10444,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "terminalAi"
+  static const IconData terminalAi = IconData(
+    0x105bb,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
@@ -47114,6 +47219,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "userAi"
+  static const IconData userAi = IconData(
+    0x105ba,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "userBitcoin"
   static const IconData userBitcoin = IconData(
     0xff30,
@@ -47285,6 +47397,13 @@ class TablerIcons {
   /// Tabler icon: "users"
   static const IconData users = IconData(
     0xebf2,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "usersAi"
+  static const IconData usersAi = IconData(
+    0x105b9,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -48692,6 +48811,13 @@ class TablerIcons {
   /// Tabler icon: "world"
   static const IconData world = IconData(
     0xeb54,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "worldAi"
+  static const IconData worldAi = IconData(
+    0x105b8,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
