@@ -1,5 +1,36 @@
 # Changelog
 
+## 3.61.0
+
+- 7,095 icons (7,095 outline + 1,376 filled)
+
+### Tabler Icons release notes
+
+### 18 new icons:
+
+- `outline/brush-paint`
+- `outline/creditcard-numbers`
+- `outline/loader-dense`
+- `outline/loader-slow`
+- `outline/moon-first-quarter`
+- `outline/moon-full`
+- `outline/moon-last-quarter`
+- `outline/moon-new`
+- `outline/moon-waning-crescent`
+- `outline/moon-waning-gibbous`
+- `outline/moon-waxing-crescent`
+- `outline/moon-waxing-gibbous`
+- `outline/person-mind-body`
+- `outline/starburst`
+- `outline/tray-arrow-down`
+- `outline/tray-arrow-up`
+- `outline/tray-empty`
+- `outline/tray-filled`
+
+### Fixes and improvements
+
+- Updated `history` and `history-off` icons with a counterclockwise arrow and `clock` hands. (#1704)
+
 ## 3.60.0
 
 - 7,077 icons (7,077 outline + 1,376 filled)

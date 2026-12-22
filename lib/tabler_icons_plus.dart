@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.60.0
-// Icons: 7077 (7077 outline + 1376 filled)
+// Source: @tabler/icons-webfont v3.61.0
+// Icons: 7095 (7095 outline + 1376 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.60.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.61.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 7077 icons from [Tabler Icons](https://tabler.io/icons) v3.60.0.
+/// Contains 7095 icons from [Tabler Icons](https://tabler.io/icons) v3.61.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -9433,6 +9433,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "brushPaint"
+  static const IconData brushPaint = IconData(
+    0x105db,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "bubble"
   static const IconData bubble = IconData(
     0xfeba,
@@ -16548,6 +16555,13 @@ class TablerIcons {
   /// Tabler icon: "creditCardHand"
   static const IconData creditCardHand = IconData(
     0x1022e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "creditcardNumbers"
+  static const IconData creditcardNumbers = IconData(
+    0x105da,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -29551,9 +29565,23 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "loaderDense"
+  static const IconData loaderDense = IconData(
+    0x105d9,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "loaderQuarter"
   static const IconData loaderQuarter = IconData(
     0xeca2,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "loaderSlow"
+  static const IconData loaderSlow = IconData(
+    0x105d8,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -33156,6 +33184,34 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moonFirstQuarter"
+  static const IconData moonFirstQuarter = IconData(
+    0x105d7,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonFull"
+  static const IconData moonFull = IconData(
+    0x105d6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonLastQuarter"
+  static const IconData moonLastQuarter = IconData(
+    0x105d5,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonNew"
+  static const IconData moonNew = IconData(
+    0x105d4,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moonOff"
   static const IconData moonOff = IconData(
     0xf162,
@@ -33166,6 +33222,34 @@ class TablerIcons {
   /// Tabler icon: "moonStars"
   static const IconData moonStars = IconData(
     0xece7,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonWaningCrescent"
+  static const IconData moonWaningCrescent = IconData(
+    0x105d3,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonWaningGibbous"
+  static const IconData moonWaningGibbous = IconData(
+    0x105d2,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonWaxingCrescent"
+  static const IconData moonWaxingCrescent = IconData(
+    0x105d1,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonWaxingGibbous"
+  static const IconData moonWaxingGibbous = IconData(
+    0x105d0,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -35994,6 +36078,13 @@ class TablerIcons {
   /// Tabler icon: "perfume"
   static const IconData perfume = IconData(
     0xf509,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "personMindBody"
+  static const IconData personMindBody = IconData(
+    0x105cf,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -44279,6 +44370,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "starburst"
+  static const IconData starburst = IconData(
+    0x105ce,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "starFilled"
   static const IconData starFilled = IconData(
     0xf6a6,
@@ -46726,6 +46824,34 @@ class TablerIcons {
   static const IconData trashXFilled = IconData(
     0xf784,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "trayArrowDown"
+  static const IconData trayArrowDown = IconData(
+    0x105cd,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "trayArrowUp"
+  static const IconData trayArrowUp = IconData(
+    0x105cc,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "trayEmpty"
+  static const IconData trayEmpty = IconData(
+    0x105cb,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "trayFilled"
+  static const IconData trayFilled = IconData(
+    0x105ca,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
