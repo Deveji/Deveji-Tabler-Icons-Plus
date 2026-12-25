@@ -1,5 +1,57 @@
 # Changelog
 
+## 3.62.0
+
+- 7,129 icons (7,129 outline + 1,379 filled)
+
+### Tabler Icons release notes
+
+### 29 new icons:
+
+- `outline/chart-bar-ascending`
+- `outline/chart-bar-descending`
+- `outline/chart-bar-x-axis`
+- `outline/chart-bar-y-axis`
+- `outline/chart-line-dots`
+- `outline/chart-trend-down`
+- `outline/chart-trend-flat`
+- `outline/chart-trend-up`
+- `outline/clipboard-chart-line`
+- `outline/crosshair-circle`
+- `outline/cube-glass`
+- `outline/current-direct`
+- `outline/keyboard-alt`
+- `outline/keyboard-backspace-right`
+- `outline/keyboard-caps-lock`
+- `outline/keyboard-enter`
+- `outline/keyboard-escape`
+- `outline/keyboard-keypad-enter`
+- `outline/keyboard-shift`
+- `outline/list-numbers-increment`
+- `outline/person-walk-arrival`
+- `outline/person-walk-departure`
+- `outline/scan-exclamation`
+- `outline/waves-3-down`
+- `outline/waves-3-left`
+- `outline/waves-3-right`
+- `outline/waves-3-up`
+- `filled/keyboard-caps-lock`
+- `filled/keyboard-shift`
+
+Renamed icons:
+
+- `filled/backspace` renamed to `filled/keyboard-backspace`
+- `outline/backspace` renamed to `outline/keyboard-backspace`
+- `outline/command-off` renamed to `outline/keyboard-command-off`
+- `outline/command` renamed to `outline/keyboard-command`
+- `outline/option` renamed to `outline/keyboard-option`
+
+### Fixes and improvements
+
+- Updated `backspace`, `command`, `command-off` and `option` icons to use the `keyboard-` name prefix. (#1938)
+- Updated the `description` in the `package.json` of every package to say what the package contains. (#1933)
+- Updated the `README.md` of every package with a new header, clearer wording and notes on requirements and accessibility. (#1933)
+
 ## 3.61.0
 
 - 7,095 icons (7,095 outline + 1,376 filled)

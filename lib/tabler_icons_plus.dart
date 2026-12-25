@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.61.0
-// Icons: 7095 (7095 outline + 1376 filled)
+// Source: @tabler/icons-webfont v3.62.0
+// Icons: 7129 (7129 outline + 1379 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.61.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.62.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 7095 icons from [Tabler Icons](https://tabler.io/icons) v3.61.0.
+/// Contains 7129 icons from [Tabler Icons](https://tabler.io/icons) v3.62.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -11743,6 +11743,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "chartBarAscending"
+  static const IconData chartBarAscending = IconData(
+    0x105f6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartBarDescending"
+  static const IconData chartBarDescending = IconData(
+    0x105f5,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "chartBarOff"
   static const IconData chartBarOff = IconData(
     0xf3d2,
@@ -11753,6 +11767,20 @@ class TablerIcons {
   /// Tabler icon: "chartBarPopular"
   static const IconData chartBarPopular = IconData(
     0xfef7,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartBarXAxis"
+  static const IconData chartBarXAxis = IconData(
+    0x105f4,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartBarYAxis"
+  static const IconData chartBarYAxis = IconData(
+    0x105f3,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -11960,6 +11988,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "chartLineDots"
+  static const IconData chartLineDots = IconData(
+    0x105f2,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "chartPie"
   static const IconData chartPie = IconData(
     0xea5d,
@@ -12069,6 +12104,27 @@ class TablerIcons {
   static const IconData chartTreemapFilled = IconData(
     0x10534,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartTrendDown"
+  static const IconData chartTrendDown = IconData(
+    0x105f1,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartTrendFlat"
+  static const IconData chartTrendFlat = IconData(
+    0x105f0,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "chartTrendUp"
+  static const IconData chartTrendUp = IconData(
+    0x105ef,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
@@ -14620,6 +14676,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "clipboardChartLine"
+  static const IconData clipboardChartLine = IconData(
+    0x105ee,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "clipboardCheck"
   static const IconData clipboardCheck = IconData(
     0xea6c,
@@ -16727,6 +16790,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "crosshairCircle"
+  static const IconData crosshairCircle = IconData(
+    0x105ed,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "crossOff"
   static const IconData crossOff = IconData(
     0xf10b,
@@ -16800,6 +16870,13 @@ class TablerIcons {
   /// Tabler icon: "cube3dSphereOff"
   static const IconData cube3dSphereOff = IconData(
     0xf3b5,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cubeGlass"
+  static const IconData cubeGlass = IconData(
+    0x105ec,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -17367,6 +17444,13 @@ class TablerIcons {
   /// Tabler icon: "currencyZloty"
   static const IconData currencyZloty = IconData(
     0xee6c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "currentDirect"
+  static const IconData currentDirect = IconData(
+    0x105eb,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -27710,6 +27794,76 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "keyboardAlt"
+  static const IconData keyboardAlt = IconData(
+    0x105ea,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardBackspace"
+  static const IconData keyboardBackspace = IconData(
+    0xea2d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardBackspaceFilled"
+  static const IconData keyboardBackspaceFilled = IconData(
+    0xf7dc,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardBackspaceRight"
+  static const IconData keyboardBackspaceRight = IconData(
+    0x105e9,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardCapsLock"
+  static const IconData keyboardCapsLock = IconData(
+    0x105e8,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardCapsLockFilled"
+  static const IconData keyboardCapsLockFilled = IconData(
+    0x105f8,
+    fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardCommand"
+  static const IconData keyboardCommand = IconData(
+    0xea78,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardCommandOff"
+  static const IconData keyboardCommandOff = IconData(
+    0xf3d7,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardEnter"
+  static const IconData keyboardEnter = IconData(
+    0x105e7,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardEscape"
+  static const IconData keyboardEscape = IconData(
+    0x105e6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "keyboardFilled"
   static const IconData keyboardFilled = IconData(
     0x100a2,
@@ -27724,10 +27878,38 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "keyboardKeypadEnter"
+  static const IconData keyboardKeypadEnter = IconData(
+    0x105e5,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "keyboardOff"
   static const IconData keyboardOff = IconData(
     0xeea0,
     fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardOption"
+  static const IconData keyboardOption = IconData(
+    0x1019f,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardShift"
+  static const IconData keyboardShift = IconData(
+    0x105e4,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "keyboardShiftFilled"
+  static const IconData keyboardShiftFilled = IconData(
+    0x105f7,
+    fontFamily: _kFontFamFilled,
     fontPackage: _kFontPkg,
   );
 
@@ -29477,6 +29659,13 @@ class TablerIcons {
   /// Tabler icon: "listNumbers"
   static const IconData listNumbers = IconData(
     0xef11,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "listNumbersIncrement"
+  static const IconData listNumbersIncrement = IconData(
+    0x105e3,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -36089,6 +36278,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "personWalkArrival"
+  static const IconData personWalkArrival = IconData(
+    0x105e2,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "personWalkDeparture"
+  static const IconData personWalkDeparture = IconData(
+    0x105e1,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "perspective"
   static const IconData perspective = IconData(
     0xeebd,
@@ -39851,6 +40054,13 @@ class TablerIcons {
   /// Tabler icon: "scanCube"
   static const IconData scanCube = IconData(
     0x1025d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "scanExclamation"
+  static const IconData scanExclamation = IconData(
+    0x105e0,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -48664,6 +48874,34 @@ class TablerIcons {
   /// Tabler icon: "waveform"
   static const IconData waveform = IconData(
     0x102c6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "waves3Down"
+  static const IconData waves3Down = IconData(
+    0x105df,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "waves3Left"
+  static const IconData waves3Left = IconData(
+    0x105de,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "waves3Right"
+  static const IconData waves3Right = IconData(
+    0x105dd,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "waves3Up"
+  static const IconData waves3Up = IconData(
+    0x105dc,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
