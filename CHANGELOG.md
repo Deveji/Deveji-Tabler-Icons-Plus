@@ -1,5 +1,32 @@
 # Changelog
 
+## 3.63.0
+
+- 7,147 icons (7,147 outline + 1,379 filled)
+
+### Tabler Icons release notes
+
+### 18 new icons:
+
+- `outline/archive-box`
+- `outline/basket-box`
+- `outline/building-store-box`
+- `outline/building-warehouse-box`
+- `outline/calendar-box`
+- `outline/clock-box`
+- `outline/file-box`
+- `outline/folder-box`
+- `outline/home-box`
+- `outline/map-pin-box`
+- `outline/moonrise`
+- `outline/moonset`
+- `outline/shopping-bag-box`
+- `outline/shopping-cart-box`
+- `outline/truck-box`
+- `outline/truck-delivery-box`
+- `outline/user-box`
+- `outline/users-box`
+
 ## 3.62.0
 
 - 7,129 icons (7,129 outline + 1,379 filled)
