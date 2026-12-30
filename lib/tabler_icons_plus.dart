@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.63.0
-// Icons: 7147 (7147 outline + 1379 filled)
+// Source: @tabler/icons-webfont v3.64.0
+// Icons: 7169 (7169 outline + 1379 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.63.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.64.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 7147 icons from [Tabler Icons](https://tabler.io/icons) v3.63.0.
+/// Contains 7169 icons from [Tabler Icons](https://tabler.io/icons) v3.64.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -15320,6 +15320,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "cloudBoltRain"
+  static const IconData cloudBoltRain = IconData(
+    0x1060b,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "cloudCancel"
   static const IconData cloudCancel = IconData(
     0xf84c,
@@ -15397,6 +15404,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "cloudDrizzle"
+  static const IconData cloudDrizzle = IconData(
+    0x1060c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "cloudExclamation"
   static const IconData cloudExclamation = IconData(
     0xf852,
@@ -15421,6 +15435,13 @@ class TablerIcons {
   /// Tabler icon: "cloudFog"
   static const IconData cloudFog = IconData(
     0xecd9,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudHail"
+  static const IconData cloudHail = IconData(
+    0x1060d,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -15456,6 +15477,27 @@ class TablerIcons {
   /// Tabler icon: "cloudMinus"
   static const IconData cloudMinus = IconData(
     0xf854,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudMoon"
+  static const IconData cloudMoon = IconData(
+    0x10610,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudMoonBolt"
+  static const IconData cloudMoonBolt = IconData(
+    0x1060e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudMoonRain"
+  static const IconData cloudMoonRain = IconData(
+    0x1060f,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -15509,6 +15551,20 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "cloudRainbow"
+  static const IconData cloudRainbow = IconData(
+    0x10612,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudRainHeavy"
+  static const IconData cloudRainHeavy = IconData(
+    0x10611,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "cloudSearch"
   static const IconData cloudSearch = IconData(
     0xf859,
@@ -15519,6 +15575,13 @@ class TablerIcons {
   /// Tabler icon: "cloudShare"
   static const IconData cloudShare = IconData(
     0xf85a,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudSleet"
+  static const IconData cloudSleet = IconData(
+    0x10613,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -15547,6 +15610,27 @@ class TablerIcons {
   /// Tabler icon: "cloudStorm"
   static const IconData cloudStorm = IconData(
     0xea74,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudSun"
+  static const IconData cloudSun = IconData(
+    0x10616,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudSunBolt"
+  static const IconData cloudSunBolt = IconData(
+    0x10614,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "cloudSunRain"
+  static const IconData cloudSunRain = IconData(
+    0x10615,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -33436,6 +33520,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "moonDust"
+  static const IconData moonDust = IconData(
+    0x10617,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "moonFilled"
   static const IconData moonFilled = IconData(
     0xf684,
@@ -33474,6 +33565,13 @@ class TablerIcons {
   /// Tabler icon: "moonOff"
   static const IconData moonOff = IconData(
     0xf162,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonPeak"
+  static const IconData moonPeak = IconData(
+    0x10618,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -33523,6 +33621,13 @@ class TablerIcons {
   /// Tabler icon: "moonWaxingGibbous"
   static const IconData moonWaxingGibbous = IconData(
     0x105d0,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "moonZzz"
+  static const IconData moonZzz = IconData(
+    0x10619,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -35623,6 +35728,13 @@ class TablerIcons {
   /// Tabler icon: "parachuteOff"
   static const IconData parachuteOff = IconData(
     0xf170,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "parasol"
+  static const IconData parasol = IconData(
+    0x1061a,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -39137,6 +39249,20 @@ class TablerIcons {
   /// Tabler icon: "replaceUser"
   static const IconData replaceUser = IconData(
     0x100f0,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "reply"
+  static const IconData reply = IconData(
+    0x1061c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "replyAll"
+  static const IconData replyAll = IconData(
+    0x1061b,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -45000,6 +45126,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "sunDust"
+  static const IconData sunDust = IconData(
+    0x1061d,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "sunElectricity"
   static const IconData sunElectricity = IconData(
     0xfcc2,
@@ -45070,6 +45203,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "sunRain"
+  static const IconData sunRain = IconData(
+    0x1061e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "sunrise"
   static const IconData sunrise = IconData(
     0xef1c,
@@ -45109,6 +45249,13 @@ class TablerIcons {
   static const IconData sunsetFilled = IconData(
     0x10104,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "sunSnow"
+  static const IconData sunSnow = IconData(
+    0x1061f,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
@@ -49245,6 +49392,13 @@ class TablerIcons {
   /// Tabler icon: "windowOff"
   static const IconData windowOff = IconData(
     0xf1c9,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "windSnow"
+  static const IconData windSnow = IconData(
+    0x10620,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );

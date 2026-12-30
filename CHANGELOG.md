@@ -1,5 +1,44 @@
 # Changelog
 
+## 3.64.0
+
+- 7,169 icons (7,169 outline + 1,379 filled)
+
+### Tabler Icons release notes
+
+### 22 new icons:
+
+- `outline/cloud-bolt-rain`
+- `outline/cloud-drizzle`
+- `outline/cloud-hail`
+- `outline/cloud-moon-bolt`
+- `outline/cloud-moon-rain`
+- `outline/cloud-moon`
+- `outline/cloud-rain-heavy`
+- `outline/cloud-rainbow`
+- `outline/cloud-sleet`
+- `outline/cloud-sun-bolt`
+- `outline/cloud-sun-rain`
+- `outline/cloud-sun`
+- `outline/moon-dust`
+- `outline/moon-peak`
+- `outline/moon-zzz`
+- `outline/parasol`
+- `outline/reply-all`
+- `outline/reply`
+- `outline/sun-dust`
+- `outline/sun-rain`
+- `outline/sun-snow`
+- `outline/wind-snow`
+
+### Fixes and improvements
+
+- Removed `reply-all` tag from the `share-3` icon. (#1922)
+- **Angular, Astro, Hono, Preact, React, React Native, Vue:** Updated the React, Preact, Vue, Astro, Hono, React Native and Angular packages to ship smaller icon modules in `dist`. (#1939)
+- **Svelte Runes:** Updated `@tabler/icons-svelte-runes` icon components and their type declarations to be smaller. (#1939)
+- **React:** Updated `@tabler/icons-react` type declarations to be smaller, with the icon previews kept. (#1939)
+- **Astro:** Removed the repeated JSDoc block of every icon from the `@tabler/icons-astro` type declarations. (#1939)
+
 ## 3.63.0
 
 - 7,147 icons (7,147 outline + 1,379 filled)
