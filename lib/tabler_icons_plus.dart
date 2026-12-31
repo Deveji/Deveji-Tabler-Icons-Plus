@@ -1,7 +1,7 @@
 // GENERATED — do not edit by hand.
 // Run: cd tool && npm run build
-// Source: @tabler/icons-webfont v3.64.0
-// Icons: 7169 (7169 outline + 1379 filled)
+// Source: @tabler/icons-webfont v3.65.0
+// Icons: 7187 (7187 outline + 1379 filled)
 
 /// Tabler Icons for Flutter.
 ///
@@ -15,14 +15,14 @@
 ///
 /// Browse the full icon set at [tabler.io/icons](https://tabler.io/icons).
 ///
-/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.64.0.
+/// Generated from [@tabler/icons-webfont](https://www.npmjs.com/package/@tabler/icons-webfont) v3.65.0.
 library;
 
 import 'package:flutter/widgets.dart';
 
 /// Identifiers for the icons available in the Tabler Icons font.
 ///
-/// Contains 7169 icons from [Tabler Icons](https://tabler.io/icons) v3.64.0.
+/// Contains 7187 icons from [Tabler Icons](https://tabler.io/icons) v3.65.0.
 ///
 /// Outline icons use the default name (e.g. [home], [star]).
 /// Filled variants are suffixed with `Filled` (e.g. [homeFilled], [starFilled]).
@@ -448,6 +448,13 @@ class TablerIcons {
   /// Tabler icon: "aiGateway"
   static const IconData aiGateway = IconData(
     0x101f7,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "aiOff"
+  static const IconData aiOff = IconData(
+    0x10621,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -19128,6 +19135,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "deviceProjectorOff"
+  static const IconData deviceProjectorOff = IconData(
+    0x10622,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "deviceRemote"
   static const IconData deviceRemote = IconData(
     0xf792,
@@ -21550,6 +21564,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "faceIdOff"
+  static const IconData faceIdOff = IconData(
+    0x10623,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "faceMask"
   static const IconData faceMask = IconData(
     0xefb5,
@@ -23755,6 +23776,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "focusAutoOff"
+  static const IconData focusAutoOff = IconData(
+    0x10624,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "focusCentered"
   static const IconData focusCentered = IconData(
     0xf02a,
@@ -24903,6 +24931,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "gpsOff"
+  static const IconData gpsOff = IconData(
+    0x10625,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "gpu"
   static const IconData gpu = IconData(
     0x10299,
@@ -25340,6 +25375,13 @@ class TablerIcons {
   /// Tabler icon: "hdr"
   static const IconData hdr = IconData(
     0xfa7b,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "hdrOff"
+  static const IconData hdrOff = IconData(
+    0x10626,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -29866,6 +29908,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "liveViewOff"
+  static const IconData liveViewOff = IconData(
+    0x10627,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "loadBalancer"
   static const IconData loadBalancer = IconData(
     0xfa5c,
@@ -32103,6 +32152,13 @@ class TablerIcons {
   static const IconData messageChatbotFilled = IconData(
     0xfed0,
     fontFamily: _kFontFamFilled,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "messageChatbotOff"
+  static const IconData messageChatbotOff = IconData(
+    0x10628,
+    fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
 
@@ -39547,6 +39603,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "robotFaceOff"
+  static const IconData robotFaceOff = IconData(
+    0x10629,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "robotOff"
   static const IconData robotOff = IconData(
     0xf192,
@@ -40016,6 +40079,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "rssOff"
+  static const IconData rssOff = IconData(
+    0x1062a,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "rubberStamp"
   static const IconData rubberStamp = IconData(
     0xf5ab,
@@ -40411,6 +40481,13 @@ class TablerIcons {
   /// Tabler icon: "screenshot"
   static const IconData screenshot = IconData(
     0xf201,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "screenshotOff"
+  static const IconData screenshotOff = IconData(
+    0x1062b,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -42515,9 +42592,23 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "sparklesOff"
+  static const IconData sparklesOff = IconData(
+    0x1062c,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "speakerphone"
   static const IconData speakerphone = IconData(
     0xed61,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "speakerphoneOff"
+  static const IconData speakerphoneOff = IconData(
+    0x1062d,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -46197,6 +46288,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "terminalOff"
+  static const IconData terminalOff = IconData(
+    0x1062e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "testPipe"
   static const IconData testPipe = IconData(
     0xeb3a,
@@ -47807,6 +47905,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "usbOff"
+  static const IconData usbOff = IconData(
+    0x1062f,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "user"
   static const IconData user = IconData(
     0xeb4d,
@@ -48125,6 +48230,13 @@ class TablerIcons {
   /// Tabler icon: "usersMinus"
   static const IconData usersMinus = IconData(
     0xfa0e,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "usersOff"
+  static const IconData usersOff = IconData(
+    0x10630,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );
@@ -48703,6 +48815,13 @@ class TablerIcons {
     fontPackage: _kFontPkg,
   );
 
+  /// Tabler icon: "voiceOff"
+  static const IconData voiceOff = IconData(
+    0x10631,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
   /// Tabler icon: "volcano"
   static const IconData volcano = IconData(
     0xf79c,
@@ -49147,6 +49266,13 @@ class TablerIcons {
   /// Tabler icon: "waveform"
   static const IconData waveform = IconData(
     0x102c6,
+    fontFamily: _kFontFam,
+    fontPackage: _kFontPkg,
+  );
+
+  /// Tabler icon: "waveformOff"
+  static const IconData waveformOff = IconData(
+    0x10632,
     fontFamily: _kFontFam,
     fontPackage: _kFontPkg,
   );

@@ -1,5 +1,37 @@
 # Changelog
 
+## 3.65.0
+
+- 7,187 icons (7,187 outline + 1,379 filled)
+
+### Tabler Icons release notes
+
+### 18 new icons:
+
+- `outline/ai-off`
+- `outline/device-projector-off`
+- `outline/face-id-off`
+- `outline/focus-auto-off`
+- `outline/gps-off`
+- `outline/hdr-off`
+- `outline/live-view-off`
+- `outline/message-chatbot-off`
+- `outline/robot-face-off`
+- `outline/rss-off`
+- `outline/screenshot-off`
+- `outline/sparkles-off`
+- `outline/speakerphone-off`
+- `outline/terminal-off`
+- `outline/usb-off`
+- `outline/users-off`
+- `outline/voice-off`
+- `outline/waveform-off`
+
+### Fixes and improvements
+
+- Updated `user`, `users` and their badge variants to have a closed body with rounded bottom corners. (#1951)
+- **Astro:** Added `keywords` to the `@tabler/icons-astro` `package.json` and pointed `homepage` to the Astro docs. (#1952)
+
 ## 3.64.0
 
 - 7,169 icons (7,169 outline + 1,379 filled)
